@@ -1,0 +1,1201 @@
+﻿customer_id,snapshot_date,wiek,płeć,województwo,wielkość_miejscowości,typ_umowy,staż_miesiące,opłata_miesięczna_pln,średnie_użycie_h_mies,opóźnienia_płatności_6m,kontakty_z_obsługą_3m,reklamacje_6m,satysfakcja_1_5,zgoda_marketingowa,kanał_pozyskania,rabat_proc,dni_od_ostatniego_logowania,dochód_miesięczny_pln,udział_opłaty_w_dochodzie_proc,odejście_90d,odejście_90d_bin
+NT4-00001,2027-01-15,47,M,Mazowieckie,średnie miasto,12 miesięcy,59,68.18,54.7,0,3,0,5,tak,partner,26.6,1,7619.0,0.89,nie,0
+NT4-00002,2027-01-15,34,K,Małopolskie,duże miasto,miesięczna,21,71.42,53.0,3,3,1,5,nie,online,10.0,9,4926.0,1.45,tak,1
+NT4-00003,2027-01-15,48,K,Pomorskie,duże miasto,24 miesiące,15,82.84,48.8,1,1,0,4,nie,partner,10.0,7,5761.0,1.44,nie,0
+NT4-00004,2027-01-15,54,K,Śląskie,średnie miasto,miesięczna,51,131.19,23.8,0,1,0,3,nie,salon,24.1,7,4561.0,2.88,nie,0
+NT4-00005,2027-01-15,46,M,Małopolskie,średnie miasto,miesięczna,20,86.8,60.0,1,3,0,5,nie,online,19.2,10,10955.0,0.79,nie,0
+NT4-00006,2027-01-15,42,M,Śląskie,średnie miasto,miesięczna,76,75.37,60.2,1,4,0,3,nie,salon,11.8,0,5396.0,1.4,nie,0
+NT4-00007,2027-01-15,46,M,Mazowieckie,wieś,miesięczna,33,67.14,34.1,0,0,1,4,nie,online,3.3,46,4929.0,1.36,nie,0
+NT4-00008,2027-01-15,60,K,Mazowieckie,małe miasto,12 miesięcy,26,79.35,53.2,1,2,0,4,nie,partner,12.7,16,5492.0,1.44,nie,0
+NT4-00009,2027-01-15,23,K,Pomorskie,duże miasto,24 miesiące,76,83.3,58.7,0,0,0,5,nie,salon,18.2,64,3308.0,2.52,nie,0
+NT4-00010,2027-01-15,63,K,Wielkopolskie,wieś,12 miesięcy,20,131.13,7.6,1,0,0,1,nie,online,14.6,3,6917.0,1.9,nie,0
+NT4-00011,2027-01-15,35,K,Małopolskie,małe miasto,miesięczna,96,86.64,93.6,0,4,0,3,nie,partner,2.8,12,3899.0,2.22,nie,0
+NT4-00012,2027-01-15,39,M,Mazowieckie,małe miasto,miesięczna,95,86.87,41.1,0,1,1,4,tak,online,5.6,6,5826.0,1.49,nie,0
+NT4-00013,2027-01-15,36,K,Mazowieckie,średnie miasto,miesięczna,42,87.33,21.4,1,0,0,3,tak,partner,4.0,20,7573.0,1.15,tak,1
+NT4-00014,2027-01-15,33,M,Dolnośląskie,średnie miasto,24 miesiące,28,85.4,21.0,0,1,0,4,tak,partner,12.4,3,6393.0,1.34,nie,0
+NT4-00015,2027-01-15,39,M,Śląskie,duże miasto,12 miesięcy,49,112.98,9.8,1,1,0,2,tak,partner,14.0,11,5666.0,1.99,nie,0
+NT4-00016,2027-01-15,48,K,Śląskie,małe miasto,12 miesięcy,31,89.29,70.5,0,3,0,4,nie,online,15.6,27,5937.0,1.5,nie,0
+NT4-00017,2027-01-15,47,K,Małopolskie,wieś,miesięczna,0,94.38,74.4,0,0,0,4,nie,telefon,22.8,1,6018.0,1.57,nie,0
+NT4-00018,2027-01-15,47,M,Pomorskie,duże miasto,miesięczna,19,94.61,52.3,0,2,0,4,tak,salon,0.0,10,4443.0,2.13,nie,0
+NT4-00019,2027-01-15,40,inna/nie podano,Dolnośląskie,duże miasto,miesięczna,24,82.98,33.4,1,2,0,2,nie,salon,6.2,1,2500.0,3.32,tak,1
+NT4-00020,2027-01-15,53,M,Wielkopolskie,duże miasto,24 miesiące,44,50.39,26.8,1,3,0,4,nie,online,15.5,0,18490.0,0.27,nie,0
+NT4-00021,2027-01-15,28,K,Mazowieckie,średnie miasto,miesięczna,51,114.73,55.4,1,3,1,3,nie,partner,10.9,9,10072.0,1.14,tak,1
+NT4-00022,2027-01-15,48,K,Śląskie,wieś,12 miesięcy,45,100.28,60.7,3,1,0,3,tak,salon,24.5,16,11668.0,0.86,nie,0
+NT4-00023,2027-01-15,45,K,Wielkopolskie,małe miasto,12 miesięcy,24,118.73,39.4,0,3,0,4,tak,salon,19.4,18,15992.0,0.74,nie,0
+NT4-00024,2027-01-15,52,M,Małopolskie,duże miasto,12 miesięcy,18,35.0,72.9,1,1,0,4,tak,telefon,7.5,0,4725.0,0.74,nie,0
+NT4-00025,2027-01-15,57,K,Śląskie,duże miasto,12 miesięcy,39,60.68,61.9,3,1,0,5,tak,partner,9.9,14,2820.0,2.15,nie,0
+NT4-00026,2027-01-15,18,K,Mazowieckie,średnie miasto,24 miesiące,33,74.45,53.2,1,1,1,3,tak,online,18.6,5,4031.0,1.85,nie,0
+NT4-00027,2027-01-15,40,M,Śląskie,średnie miasto,24 miesiące,2,135.76,55.5,1,1,0,3,tak,telefon,18.6,20,8970.0,1.51,nie,0
+NT4-00028,2027-01-15,39,M,Wielkopolskie,wieś,24 miesiące,43,35.0,45.3,1,2,0,5,tak,salon,17.6,6,3912.0,0.89,nie,0
+NT4-00029,2027-01-15,31,M,Małopolskie,duże miasto,miesięczna,49,100.93,37.8,1,0,1,5,tak,telefon,12.0,21,7783.0,1.3,nie,0
+NT4-00030,2027-01-15,18,K,Wielkopolskie,średnie miasto,24 miesiące,23,131.66,15.1,0,2,0,2,tak,partner,7.5,6,5927.0,2.22,nie,0
+NT4-00031,2027-01-15,54,inna/nie podano,Dolnośląskie,duże miasto,miesięczna,22,103.86,54.2,1,1,0,4,tak,online,19.3,14,3886.0,2.67,nie,0
+NT4-00032,2027-01-15,56,M,Małopolskie,małe miasto,miesięczna,15,84.04,56.4,1,1,1,4,tak,online,6.1,22,4397.0,1.91,nie,0
+NT4-00033,2027-01-15,50,K,Mazowieckie,średnie miasto,12 miesięcy,47,58.01,68.1,0,1,1,4,nie,salon,21.1,13,4735.0,1.23,nie,0
+NT4-00034,2027-01-15,44,K,Dolnośląskie,duże miasto,24 miesiące,120,82.02,45.5,1,1,0,5,nie,salon,23.3,6,5208.0,1.57,nie,0
+NT4-00035,2027-01-15,37,M,Wielkopolskie,średnie miasto,miesięczna,54,114.3,2.0,2,1,0,4,tak,online,12.5,10,8598.0,1.33,nie,0
+NT4-00036,2027-01-15,43,M,Mazowieckie,duże miasto,miesięczna,15,100.32,25.7,0,2,1,3,tak,telefon,12.9,6,9549.0,1.05,tak,1
+NT4-00037,2027-01-15,42,M,Mazowieckie,duże miasto,24 miesiące,23,62.58,16.4,1,5,1,2,nie,salon,27.4,5,10298.0,0.61,nie,0
+NT4-00038,2027-01-15,18,K,Dolnośląskie,duże miasto,miesięczna,39,113.98,44.6,0,5,1,2,nie,telefon,8.7,12,5597.0,2.04,tak,1
+NT4-00039,2027-01-15,52,K,Pomorskie,średnie miasto,12 miesięcy,26,133.23,20.3,0,2,0,5,tak,salon,27.8,9,7174.0,1.86,nie,0
+NT4-00040,2027-01-15,57,M,Dolnośląskie,średnie miasto,12 miesięcy,15,100.05,44.5,2,3,0,4,tak,salon,23.9,1,5462.0,1.83,nie,0
+NT4-00041,2027-01-15,39,K,Małopolskie,duże miasto,24 miesiące,120,76.03,46.7,0,1,2,3,nie,partner,7.2,7,10426.0,0.73,nie,0
+NT4-00042,2027-01-15,41,K,Mazowieckie,małe miasto,miesięczna,112,57.83,58.4,1,1,0,3,tak,online,9.7,4,4915.0,1.18,nie,0
+NT4-00043,2027-01-15,74,K,Małopolskie,średnie miasto,miesięczna,50,109.09,41.1,0,1,0,3,tak,online,17.4,0,5985.0,1.82,nie,0
+NT4-00044,2027-01-15,29,K,Mazowieckie,średnie miasto,miesięczna,45,61.59,48.0,0,3,0,4,tak,salon,5.7,9,3164.0,1.95,nie,0
+NT4-00045,2027-01-15,32,M,Wielkopolskie,wieś,12 miesięcy,20,136.52,25.7,0,1,0,2,nie,online,17.2,18,9418.0,1.45,nie,0
+NT4-00046,2027-01-15,41,M,Mazowieckie,średnie miasto,miesięczna,25,81.43,40.2,0,3,0,2,tak,online,10.3,17,2500.0,3.26,nie,0
+NT4-00047,2027-01-15,42,M,Wielkopolskie,duże miasto,miesięczna,14,168.88,52.2,2,2,0,3,nie,partner,5.5,15,9322.0,1.81,tak,1
+NT4-00048,2027-01-15,47,K,Śląskie,średnie miasto,miesięczna,46,123.9,22.1,2,1,1,3,tak,online,4.4,11,13055.0,0.95,nie,0
+NT4-00049,2027-01-15,45,M,Śląskie,duże miasto,12 miesięcy,29,97.42,30.6,1,1,1,5,tak,online,5.0,23,3826.0,2.55,nie,0
+NT4-00050,2027-01-15,57,M,Śląskie,wieś,24 miesiące,18,61.17,27.9,1,2,0,2,tak,online,31.9,15,9013.0,0.68,nie,0
+NT4-00051,2027-01-15,40,K,Dolnośląskie,wieś,12 miesięcy,9,126.83,75.1,0,2,0,5,nie,telefon,10.9,0,6758.0,1.88,nie,0
+NT4-00052,2027-01-15,34,M,Wielkopolskie,duże miasto,24 miesiące,40,95.67,13.4,1,1,1,3,tak,online,2.5,30,10909.0,0.88,tak,1
+NT4-00053,2027-01-15,59,K,Mazowieckie,duże miasto,miesięczna,50,58.06,24.7,0,1,1,3,nie,partner,15.7,7,3102.0,1.87,nie,0
+NT4-00054,2027-01-15,48,K,Dolnośląskie,duże miasto,12 miesięcy,29,91.67,64.9,0,1,0,5,tak,salon,8.9,5,4479.0,2.05,nie,0
+NT4-00055,2027-01-15,32,M,Mazowieckie,małe miasto,miesięczna,76,85.21,32.5,0,3,0,3,nie,online,7.2,11,4343.0,1.96,nie,0
+NT4-00056,2027-01-15,53,inna/nie podano,Małopolskie,duże miasto,miesięczna,31,144.61,38.8,0,2,0,4,tak,salon,1.9,22,3341.0,4.33,nie,0
+NT4-00057,2027-01-15,49,M,Dolnośląskie,wieś,12 miesięcy,47,97.77,44.0,0,0,0,4,nie,online,16.8,32,2500.0,3.91,nie,0
+NT4-00058,2027-01-15,47,K,Małopolskie,wieś,12 miesięcy,26,87.48,26.3,0,3,1,2,tak,online,20.9,5,6190.0,1.41,nie,0
+NT4-00059,2027-01-15,31,inna/nie podano,Pomorskie,średnie miasto,12 miesięcy,35,107.43,27.5,0,2,2,2,tak,online,25.3,9,20866.0,0.51,nie,0
+NT4-00060,2027-01-15,34,M,Pomorskie,wieś,miesięczna,54,77.86,66.3,1,1,0,4,tak,partner,3.0,2,10966.0,0.71,nie,0
+NT4-00061,2027-01-15,38,M,Dolnośląskie,wieś,12 miesięcy,34,44.71,33.3,1,0,0,4,tak,telefon,9.0,1,5635.0,0.79,nie,0
+NT4-00062,2027-01-15,60,K,Mazowieckie,wieś,miesięczna,23,68.83,22.1,0,4,0,3,tak,online,0.8,5,5244.0,1.31,tak,1
+NT4-00063,2027-01-15,18,M,Dolnośląskie,duże miasto,miesięczna,26,103.8,63.4,1,4,0,3,nie,partner,17.0,2,7668.0,1.35,nie,0
+NT4-00064,2027-01-15,52,K,Mazowieckie,duże miasto,12 miesięcy,12,123.66,52.3,0,0,2,4,nie,online,12.3,7,3937.0,3.14,nie,0
+NT4-00065,2027-01-15,52,M,Wielkopolskie,średnie miasto,24 miesiące,65,89.88,40.2,3,4,0,4,nie,partner,11.6,19,10033.0,0.9,nie,0
+NT4-00066,2027-01-15,65,K,Dolnośląskie,duże miasto,12 miesięcy,33,114.21,39.4,0,0,1,2,tak,salon,8.1,31,5142.0,2.22,nie,0
+NT4-00067,2027-01-15,38,K,Śląskie,duże miasto,12 miesięcy,32,110.53,63.0,1,0,1,3,nie,partner,17.6,16,6865.0,1.61,nie,0
+NT4-00068,2027-01-15,32,K,Pomorskie,duże miasto,miesięczna,37,82.5,11.4,0,1,0,2,nie,online,0.0,1,4170.0,1.98,nie,0
+NT4-00069,2027-01-15,27,K,Mazowieckie,średnie miasto,12 miesięcy,18,133.07,36.3,1,2,0,2,nie,online,7.0,14,5804.0,2.29,tak,1
+NT4-00070,2027-01-15,38,M,Śląskie,wieś,miesięczna,61,88.26,38.0,1,1,0,1,nie,salon,4.8,1,8941.0,0.99,nie,0
+NT4-00071,2027-01-15,53,M,Dolnośląskie,małe miasto,12 miesięcy,22,106.58,63.2,0,0,1,4,nie,partner,20.3,5,6599.0,1.62,nie,0
+NT4-00072,2027-01-15,26,M,Dolnośląskie,małe miasto,24 miesiące,32,111.74,55.9,1,2,1,5,tak,salon,18.5,2,6317.0,1.77,nie,0
+NT4-00073,2027-01-15,51,M,Dolnośląskie,wieś,12 miesięcy,75,128.7,100.9,1,4,0,4,tak,salon,27.7,15,4320.0,2.98,nie,0
+NT4-00074,2027-01-15,44,K,Pomorskie,małe miasto,12 miesięcy,24,157.99,12.3,0,2,2,3,tak,online,4.9,7,2500.0,6.32,nie,0
+NT4-00075,2027-01-15,57,M,Śląskie,wieś,12 miesięcy,32,75.07,49.7,0,1,0,3,nie,online,20.6,2,5480.0,1.37,nie,0
+NT4-00076,2027-01-15,46,K,Małopolskie,średnie miasto,12 miesięcy,44,88.04,72.8,1,1,1,2,tak,salon,7.2,17,12958.0,0.68,nie,0
+NT4-00077,2027-01-15,46,M,Śląskie,małe miasto,miesięczna,59,151.9,81.8,0,1,0,3,tak,online,10.0,3,14318.0,1.06,tak,1
+NT4-00078,2027-01-15,35,K,Mazowieckie,średnie miasto,24 miesiące,27,94.91,44.4,0,0,2,3,nie,salon,23.8,14,4550.0,2.09,nie,0
+NT4-00079,2027-01-15,35,K,Śląskie,duże miasto,miesięczna,52,98.76,46.4,1,3,0,3,tak,salon,13.2,0,11819.0,0.84,nie,0
+NT4-00080,2027-01-15,42,M,Dolnośląskie,wieś,12 miesięcy,15,82.44,50.1,0,3,1,3,nie,online,20.6,11,5477.0,1.51,nie,0
+NT4-00081,2027-01-15,31,K,Wielkopolskie,duże miasto,miesięczna,74,123.17,68.7,0,2,0,5,nie,salon,19.3,6,13813.0,0.89,nie,0
+NT4-00082,2027-01-15,57,M,Mazowieckie,średnie miasto,miesięczna,62,116.92,38.2,0,0,1,2,tak,online,15.5,12,9810.0,1.19,nie,0
+NT4-00083,2027-01-15,38,K,Małopolskie,duże miasto,12 miesięcy,42,81.29,46.2,0,1,0,4,nie,telefon,8.1,4,10437.0,0.78,nie,0
+NT4-00084,2027-01-15,40,K,Mazowieckie,średnie miasto,24 miesiące,30,88.55,81.0,1,3,1,3,nie,online,14.1,11,5606.0,1.58,nie,0
+NT4-00085,2027-01-15,41,K,Śląskie,duże miasto,12 miesięcy,34,86.87,50.3,0,2,2,2,tak,online,0.0,14,6668.0,1.3,nie,0
+NT4-00086,2027-01-15,64,K,Wielkopolskie,duże miasto,12 miesięcy,5,136.5,38.7,1,0,2,4,tak,online,10.6,5,11011.0,1.24,nie,0
+NT4-00087,2027-01-15,56,M,Śląskie,duże miasto,12 miesięcy,6,135.05,62.3,0,7,1,4,tak,online,9.9,10,5595.0,2.41,nie,0
+NT4-00088,2027-01-15,67,K,Małopolskie,średnie miasto,24 miesiące,38,110.12,53.3,2,1,1,2,tak,salon,9.1,24,5269.0,2.09,nie,0
+NT4-00089,2027-01-15,42,K,Śląskie,średnie miasto,12 miesięcy,62,173.45,17.6,0,1,0,4,nie,online,20.1,8,5661.0,3.06,nie,0
+NT4-00090,2027-01-15,43,K,Dolnośląskie,średnie miasto,12 miesięcy,26,87.8,54.6,1,1,1,3,nie,online,0.0,5,4667.0,1.88,nie,0
+NT4-00091,2027-01-15,53,K,Wielkopolskie,wieś,12 miesięcy,15,54.5,46.0,2,0,0,1,tak,online,11.7,25,7722.0,0.71,nie,0
+NT4-00092,2027-01-15,42,K,Pomorskie,wieś,12 miesięcy,11,51.0,42.3,0,1,0,5,tak,telefon,3.9,9,3724.0,1.37,nie,0
+NT4-00093,2027-01-15,62,M,Mazowieckie,małe miasto,miesięczna,34,117.63,42.7,1,4,0,2,tak,partner,8.9,9,9911.0,1.19,tak,1
+NT4-00094,2027-01-15,46,K,Dolnośląskie,małe miasto,24 miesiące,30,109.55,91.3,1,1,1,3,tak,online,1.5,4,5907.0,1.85,nie,0
+NT4-00095,2027-01-15,32,K,Dolnośląskie,średnie miasto,12 miesięcy,66,112.91,45.7,2,3,1,2,tak,partner,12.0,3,6959.0,1.62,nie,0
+NT4-00096,2027-01-15,33,M,Dolnośląskie,średnie miasto,12 miesięcy,26,35.0,44.5,0,2,1,3,nie,telefon,25.9,11,10580.0,0.33,nie,0
+NT4-00097,2027-01-15,20,K,Dolnośląskie,wieś,12 miesięcy,13,69.4,26.2,1,1,0,4,tak,partner,9.7,4,4454.0,1.56,nie,0
+NT4-00098,2027-01-15,30,K,Mazowieckie,duże miasto,miesięczna,16,94.34,58.5,0,1,0,3,tak,online,25.1,12,2500.0,3.77,nie,0
+NT4-00099,2027-01-15,44,K,Małopolskie,małe miasto,12 miesięcy,24,64.86,12.1,0,1,0,3,nie,partner,17.1,6,13608.0,0.48,nie,0
+NT4-00100,2027-01-15,32,K,Dolnośląskie,średnie miasto,12 miesięcy,5,95.08,51.3,1,2,2,3,nie,partner,12.2,22,15404.0,0.62,tak,1
+NT4-00101,2027-01-15,28,M,Śląskie,małe miasto,miesięczna,10,81.93,2.0,0,1,0,4,tak,online,12.3,2,5044.0,1.62,nie,0
+NT4-00102,2027-01-15,34,M,Mazowieckie,wieś,24 miesiące,71,102.62,29.9,3,0,0,5,nie,salon,12.0,22,5799.0,1.77,nie,0
+NT4-00103,2027-01-15,44,M,Śląskie,średnie miasto,miesięczna,17,154.26,55.7,1,2,0,3,nie,online,8.4,1,5833.0,2.64,tak,1
+NT4-00104,2027-01-15,36,K,Dolnośląskie,średnie miasto,miesięczna,91,118.82,43.0,0,3,0,3,tak,salon,16.8,6,2500.0,4.75,nie,0
+NT4-00105,2027-01-15,40,K,Dolnośląskie,duże miasto,12 miesięcy,59,73.63,46.1,0,1,1,4,tak,telefon,16.0,2,5622.0,1.31,tak,1
+NT4-00106,2027-01-15,52,M,Mazowieckie,duże miasto,miesięczna,60,87.25,63.6,0,1,0,2,nie,online,15.1,4,7749.0,1.13,nie,0
+NT4-00107,2027-01-15,37,M,Mazowieckie,średnie miasto,12 miesięcy,37,109.09,25.7,3,1,1,3,nie,salon,12.6,28,7607.0,1.43,nie,0
+NT4-00108,2027-01-15,29,K,Małopolskie,duże miasto,24 miesiące,8,92.19,77.4,1,1,0,4,nie,telefon,13.2,13,5318.0,1.73,nie,0
+NT4-00109,2027-01-15,57,M,Wielkopolskie,duże miasto,24 miesiące,54,97.97,32.3,1,2,1,1,tak,salon,8.6,28,15069.0,0.65,nie,0
+NT4-00110,2027-01-15,52,M,Wielkopolskie,średnie miasto,12 miesięcy,48,164.86,67.0,1,3,1,3,nie,salon,10.4,10,3790.0,4.35,nie,0
+NT4-00111,2027-01-15,64,M,Śląskie,duże miasto,miesięczna,55,100.11,61.8,1,2,0,3,nie,salon,14.9,17,5130.0,1.95,nie,0
+NT4-00112,2027-01-15,40,M,Dolnośląskie,duże miasto,12 miesięcy,71,128.96,75.3,1,2,0,3,tak,online,15.6,3,3866.0,3.34,nie,0
+NT4-00113,2027-01-15,44,M,Dolnośląskie,duże miasto,miesięczna,27,103.13,16.9,1,1,0,4,tak,telefon,1.1,2,7352.0,1.4,tak,1
+NT4-00114,2027-01-15,45,K,Mazowieckie,duże miasto,miesięczna,8,89.69,52.1,1,4,0,4,tak,telefon,19.5,10,4702.0,1.91,nie,0
+NT4-00115,2027-01-15,48,M,Śląskie,duże miasto,12 miesięcy,54,124.31,35.4,0,5,0,2,nie,partner,15.1,17,10634.0,1.17,nie,0
+NT4-00116,2027-01-15,49,K,Mazowieckie,wieś,miesięczna,21,114.79,2.0,0,2,0,1,nie,salon,5.8,3,6870.0,1.67,tak,1
+NT4-00117,2027-01-15,42,M,Wielkopolskie,małe miasto,24 miesiące,30,116.11,72.3,1,1,1,3,nie,online,15.9,33,8659.0,1.34,nie,0
+NT4-00118,2027-01-15,74,K,Pomorskie,wieś,12 miesięcy,15,102.95,35.9,0,4,1,2,tak,online,8.6,3,6677.0,1.54,nie,0
+NT4-00119,2027-01-15,55,K,Pomorskie,duże miasto,miesięczna,71,106.42,41.5,0,1,0,5,nie,partner,14.7,3,8455.0,1.26,nie,0
+NT4-00120,2027-01-15,38,M,Mazowieckie,średnie miasto,miesięczna,18,130.09,32.2,1,1,0,4,tak,salon,7.8,3,5097.0,2.55,nie,0
+NT4-00121,2027-01-15,27,M,Pomorskie,duże miasto,24 miesiące,13,119.61,65.7,2,0,0,4,nie,partner,12.9,1,3971.0,3.01,nie,0
+NT4-00122,2027-01-15,44,M,Śląskie,średnie miasto,24 miesiące,11,129.92,68.7,0,4,1,3,tak,online,14.6,21,6095.0,2.13,nie,0
+NT4-00123,2027-01-15,42,M,Pomorskie,wieś,miesięczna,20,107.58,45.5,0,1,2,4,tak,partner,22.8,20,5331.0,2.02,tak,1
+NT4-00124,2027-01-15,26,M,Mazowieckie,wieś,12 miesięcy,25,83.9,37.0,2,3,0,3,tak,telefon,12.8,4,12580.0,0.67,nie,0
+NT4-00125,2027-01-15,64,K,Mazowieckie,duże miasto,24 miesiące,120,78.68,51.9,0,0,0,2,nie,online,0.0,8,4563.0,1.72,nie,0
+NT4-00126,2027-01-15,61,M,Śląskie,duże miasto,12 miesięcy,88,56.13,21.8,0,0,1,4,tak,salon,8.4,9,6819.0,0.82,nie,0
+NT4-00127,2027-01-15,49,M,Śląskie,wieś,12 miesięcy,21,102.78,32.8,0,3,0,4,tak,telefon,7.5,6,9617.0,1.07,nie,0
+NT4-00128,2027-01-15,43,M,Wielkopolskie,małe miasto,miesięczna,34,147.51,54.2,2,1,0,3,nie,partner,0.0,8,4500.0,3.28,nie,0
+NT4-00129,2027-01-15,69,M,Wielkopolskie,wieś,24 miesiące,40,112.59,62.7,0,2,0,4,nie,partner,12.0,5,6949.0,1.62,nie,0
+NT4-00130,2027-01-15,22,K,Wielkopolskie,małe miasto,24 miesiące,67,96.51,88.0,3,1,0,3,tak,online,20.5,9,6002.0,1.61,nie,0
+NT4-00131,2027-01-15,22,M,Mazowieckie,duże miasto,12 miesięcy,44,57.67,17.8,0,3,1,3,nie,online,12.3,22,10095.0,0.57,nie,0
+NT4-00132,2027-01-15,27,M,Śląskie,duże miasto,12 miesięcy,11,87.43,72.1,1,2,1,4,nie,online,10.4,6,11413.0,0.77,nie,0
+NT4-00133,2027-01-15,26,K,Śląskie,małe miasto,12 miesięcy,57,113.03,38.0,0,1,0,4,tak,online,22.1,11,3563.0,3.17,nie,0
+NT4-00134,2027-01-15,29,inna/nie podano,Mazowieckie,średnie miasto,12 miesięcy,18,83.33,33.2,0,2,1,4,tak,telefon,8.8,22,4676.0,1.78,nie,0
+NT4-00135,2027-01-15,26,M,Małopolskie,małe miasto,miesięczna,56,152.36,61.2,0,3,1,4,nie,online,17.1,6,2500.0,6.09,nie,0
+NT4-00136,2027-01-15,33,M,Mazowieckie,duże miasto,miesięczna,22,75.46,34.4,1,2,0,3,tak,salon,4.9,16,13278.0,0.57,nie,0
+NT4-00137,2027-01-15,33,K,Pomorskie,duże miasto,miesięczna,13,83.69,46.9,0,4,3,2,tak,telefon,25.8,9,9806.0,0.85,nie,0
+NT4-00138,2027-01-15,19,M,Pomorskie,duże miasto,12 miesięcy,23,102.31,55.2,0,5,2,3,tak,online,13.2,5,10687.0,0.96,tak,1
+NT4-00139,2027-01-15,44,K,Wielkopolskie,małe miasto,12 miesięcy,30,55.54,66.3,2,2,0,2,nie,telefon,18.5,11,12545.0,0.44,nie,0
+NT4-00140,2027-01-15,50,M,Mazowieckie,duże miasto,12 miesięcy,44,61.39,25.6,1,2,0,4,nie,salon,19.9,31,8983.0,0.68,tak,1
+NT4-00141,2027-01-15,41,M,Mazowieckie,wieś,miesięczna,2,110.02,82.1,1,2,1,1,nie,telefon,9.3,4,4258.0,2.58,tak,1
+NT4-00142,2027-01-15,46,M,Śląskie,duże miasto,miesięczna,14,57.85,44.7,1,2,0,4,tak,salon,4.4,0,5901.0,0.98,tak,1
+NT4-00143,2027-01-15,48,M,Wielkopolskie,małe miasto,miesięczna,55,111.99,63.3,0,2,0,3,tak,partner,8.5,13,3327.0,3.37,tak,1
+NT4-00144,2027-01-15,54,K,Małopolskie,wieś,12 miesięcy,29,80.08,27.0,1,1,0,3,tak,partner,15.4,6,8529.0,0.94,nie,0
+NT4-00145,2027-01-15,38,M,Mazowieckie,średnie miasto,12 miesięcy,44,96.62,44.9,0,2,1,2,tak,online,0.8,6,7157.0,1.35,nie,0
+NT4-00146,2027-01-15,38,K,Mazowieckie,duże miasto,miesięczna,34,51.21,30.1,0,3,1,3,nie,partner,18.4,20,10573.0,0.48,nie,0
+NT4-00147,2027-01-15,25,inna/nie podano,Wielkopolskie,duże miasto,12 miesięcy,80,76.39,30.4,0,4,5,1,nie,salon,9.1,11,7940.0,0.96,tak,1
+NT4-00148,2027-01-15,32,M,Mazowieckie,wieś,miesięczna,36,146.52,86.3,0,1,0,4,tak,telefon,1.2,7,7058.0,2.08,nie,0
+NT4-00149,2027-01-15,72,K,Małopolskie,duże miasto,24 miesiące,47,127.56,57.6,1,2,2,2,nie,online,7.8,88,9732.0,1.31,tak,1
+NT4-00150,2027-01-15,50,M,Śląskie,małe miasto,miesięczna,42,95.47,46.7,0,1,1,4,nie,partner,0.0,21,4890.0,1.95,nie,0
+NT4-00151,2027-01-15,38,M,Małopolskie,małe miasto,miesięczna,23,159.58,69.8,1,0,0,3,tak,online,19.8,39,6315.0,2.53,nie,0
+NT4-00152,2027-01-15,55,K,Mazowieckie,małe miasto,12 miesięcy,90,83.09,38.1,0,3,0,3,tak,salon,0.0,3,7625.0,1.09,nie,0
+NT4-00153,2027-01-15,32,M,Małopolskie,wieś,12 miesięcy,57,83.61,40.3,2,3,1,2,tak,salon,14.0,12,5183.0,1.61,nie,0
+NT4-00154,2027-01-15,38,M,Dolnośląskie,średnie miasto,12 miesięcy,25,41.74,41.7,0,1,0,4,nie,online,17.9,13,3931.0,1.06,nie,0
+NT4-00155,2027-01-15,75,K,Śląskie,średnie miasto,miesięczna,18,131.41,55.3,0,1,1,4,nie,online,13.8,3,11977.0,1.1,tak,1
+NT4-00156,2027-01-15,30,M,Śląskie,duże miasto,12 miesięcy,15,104.13,34.3,3,1,2,4,nie,telefon,19.9,27,7522.0,1.38,nie,0
+NT4-00157,2027-01-15,41,K,Wielkopolskie,wieś,12 miesięcy,69,151.03,45.1,1,1,1,3,nie,online,19.9,5,3635.0,4.15,tak,1
+NT4-00158,2027-01-15,41,K,Pomorskie,średnie miasto,24 miesiące,37,104.72,44.4,1,0,0,3,tak,online,5.4,1,8757.0,1.2,nie,0
+NT4-00159,2027-01-15,41,K,Pomorskie,duże miasto,12 miesięcy,63,135.62,72.7,1,2,0,4,tak,online,13.8,2,9910.0,1.37,nie,0
+NT4-00160,2027-01-15,29,K,Śląskie,duże miasto,miesięczna,62,107.11,55.4,0,1,0,3,tak,partner,17.4,18,6765.0,1.58,nie,0
+NT4-00161,2027-01-15,58,M,Wielkopolskie,małe miasto,24 miesiące,34,117.49,66.5,0,1,0,4,nie,salon,22.6,16,2697.0,4.36,nie,0
+NT4-00162,2027-01-15,30,M,Dolnośląskie,duże miasto,24 miesiące,120,88.08,45.9,1,0,1,4,tak,online,9.8,2,4871.0,1.81,nie,0
+NT4-00163,2027-01-15,45,M,Mazowieckie,duże miasto,12 miesięcy,41,108.15,49.8,0,4,0,3,tak,telefon,9.0,15,6185.0,1.75,nie,0
+NT4-00164,2027-01-15,46,M,Pomorskie,małe miasto,miesięczna,4,103.63,59.4,0,2,1,3,tak,salon,26.7,6,11641.0,0.89,nie,0
+NT4-00165,2027-01-15,32,K,Mazowieckie,wieś,miesięczna,58,84.18,27.4,0,1,1,4,nie,online,12.9,4,5026.0,1.67,nie,0
+NT4-00166,2027-01-15,41,K,Dolnośląskie,duże miasto,12 miesięcy,21,121.24,46.9,2,0,1,3,tak,partner,4.1,11,7803.0,1.55,tak,1
+NT4-00167,2027-01-15,18,K,Małopolskie,średnie miasto,24 miesiące,33,45.99,61.0,2,0,0,4,nie,online,13.3,2,5665.0,0.81,nie,0
+NT4-00168,2027-01-15,41,M,Mazowieckie,średnie miasto,24 miesiące,87,114.31,25.4,0,3,0,4,tak,partner,24.8,10,9335.0,1.22,nie,0
+NT4-00169,2027-01-15,19,M,Śląskie,wieś,24 miesiące,38,60.53,35.3,1,0,0,4,nie,online,10.5,22,10922.0,0.55,nie,0
+NT4-00170,2027-01-15,36,M,Małopolskie,średnie miasto,12 miesięcy,38,97.35,62.9,1,0,1,4,tak,online,9.8,5,5769.0,1.69,nie,0
+NT4-00171,2027-01-15,34,K,Mazowieckie,duże miasto,12 miesięcy,32,131.58,50.5,0,1,0,4,nie,salon,13.3,0,6076.0,2.17,nie,0
+NT4-00172,2027-01-15,60,M,Mazowieckie,duże miasto,12 miesięcy,37,81.56,59.3,2,2,0,3,nie,online,13.1,4,5699.0,1.43,nie,0
+NT4-00173,2027-01-15,40,K,Dolnośląskie,małe miasto,12 miesięcy,17,102.02,35.7,0,0,0,4,nie,telefon,21.7,3,3361.0,3.04,nie,0
+NT4-00174,2027-01-15,51,M,Dolnośląskie,średnie miasto,miesięczna,39,144.35,3.6,1,1,0,2,tak,online,0.0,19,2500.0,5.77,tak,1
+NT4-00175,2027-01-15,53,M,Dolnośląskie,duże miasto,miesięczna,57,97.25,26.5,3,1,1,4,nie,online,10.4,3,3226.0,3.01,nie,0
+NT4-00176,2027-01-15,43,M,Mazowieckie,wieś,miesięczna,60,117.19,66.5,4,1,0,4,tak,online,4.1,3,3699.0,3.17,nie,0
+NT4-00177,2027-01-15,36,K,Pomorskie,średnie miasto,12 miesięcy,39,59.66,79.3,0,0,1,2,tak,online,5.1,32,4791.0,1.25,nie,0
+NT4-00178,2027-01-15,42,M,Pomorskie,wieś,miesięczna,16,100.06,44.6,1,1,0,4,tak,salon,19.8,4,6078.0,1.65,tak,1
+NT4-00179,2027-01-15,29,K,Dolnośląskie,małe miasto,24 miesiące,20,78.91,39.7,0,0,0,5,tak,salon,6.7,1,5984.0,1.32,nie,0
+NT4-00180,2027-01-15,59,K,Małopolskie,wieś,miesięczna,108,80.76,46.6,0,0,0,4,nie,telefon,1.9,15,3818.0,2.12,nie,0
+NT4-00181,2027-01-15,27,M,Śląskie,małe miasto,12 miesięcy,44,80.71,47.7,0,0,0,3,nie,online,9.3,6,9065.0,0.89,nie,0
+NT4-00182,2027-01-15,55,M,Wielkopolskie,średnie miasto,12 miesięcy,11,85.59,54.4,3,3,0,2,tak,online,12.3,3,8654.0,0.99,tak,1
+NT4-00183,2027-01-15,23,M,Małopolskie,średnie miasto,24 miesiące,50,133.01,70.3,2,1,0,1,tak,telefon,19.5,5,5645.0,2.36,nie,0
+NT4-00184,2027-01-15,41,K,Mazowieckie,średnie miasto,miesięczna,30,78.23,34.3,0,0,1,3,nie,salon,25.9,23,3688.0,2.12,nie,0
+NT4-00185,2027-01-15,36,K,Małopolskie,średnie miasto,12 miesięcy,53,67.82,17.5,3,1,1,4,tak,partner,11.5,13,4585.0,1.48,nie,0
+NT4-00186,2027-01-15,40,K,Dolnośląskie,duże miasto,12 miesięcy,34,93.31,91.2,1,1,0,4,nie,online,1.1,2,6059.0,1.54,nie,0
+NT4-00187,2027-01-15,41,M,Pomorskie,średnie miasto,12 miesięcy,43,67.55,60.4,1,2,1,4,tak,online,23.2,11,6992.0,0.97,nie,0
+NT4-00188,2027-01-15,18,M,Mazowieckie,średnie miasto,miesięczna,120,129.23,40.8,0,0,0,4,tak,salon,20.1,4,6861.0,1.88,nie,0
+NT4-00189,2027-01-15,59,M,Śląskie,duże miasto,miesięczna,12,35.0,43.0,1,2,0,3,tak,salon,13.1,0,8287.0,0.42,nie,0
+NT4-00190,2027-01-15,56,inna/nie podano,Dolnośląskie,średnie miasto,12 miesięcy,41,115.73,39.9,0,2,1,5,nie,partner,10.9,3,4960.0,2.33,nie,0
+NT4-00191,2027-01-15,21,M,Śląskie,małe miasto,miesięczna,33,95.72,74.8,0,2,0,4,nie,online,0.0,5,3609.0,2.65,nie,0
+NT4-00192,2027-01-15,40,M,Małopolskie,duże miasto,12 miesięcy,42,90.92,37.2,1,1,0,4,tak,salon,16.4,1,4529.0,2.01,nie,0
+NT4-00193,2027-01-15,43,M,Mazowieckie,duże miasto,12 miesięcy,120,124.08,5.4,2,3,1,4,nie,salon,16.9,3,5753.0,2.16,nie,0
+NT4-00194,2027-01-15,52,K,Dolnośląskie,małe miasto,miesięczna,55,83.9,24.5,0,1,0,3,tak,partner,7.0,2,13757.0,0.61,nie,0
+NT4-00195,2027-01-15,34,K,Śląskie,małe miasto,24 miesiące,63,77.78,34.5,2,0,0,5,nie,salon,23.1,19,10791.0,0.72,nie,0
+NT4-00196,2027-01-15,24,K,Mazowieckie,duże miasto,miesięczna,48,101.14,37.5,0,1,1,5,tak,online,22.0,6,9595.0,1.05,nie,0
+NT4-00197,2027-01-15,51,K,Pomorskie,małe miasto,24 miesiące,94,100.36,63.8,2,3,0,4,nie,partner,10.5,17,3632.0,2.76,nie,0
+NT4-00198,2027-01-15,45,K,Wielkopolskie,średnie miasto,24 miesiące,36,77.46,49.6,0,1,0,4,tak,online,11.7,8,7319.0,1.06,nie,0
+NT4-00199,2027-01-15,56,M,Wielkopolskie,małe miasto,12 miesięcy,120,122.98,50.6,0,3,0,2,nie,partner,8.0,6,2500.0,4.92,nie,0
+NT4-00200,2027-01-15,46,K,Mazowieckie,wieś,miesięczna,56,73.91,44.7,2,2,0,1,nie,salon,10.8,5,6580.0,1.12,nie,0
+NT4-00201,2027-01-15,45,K,Pomorskie,małe miasto,miesięczna,40,101.67,44.8,1,1,2,2,tak,telefon,12.2,6,8093.0,1.26,nie,0
+NT4-00202,2027-01-15,47,K,Pomorskie,duże miasto,24 miesiące,25,82.03,43.9,2,2,0,4,tak,partner,17.1,4,4109.0,2.0,nie,0
+NT4-00203,2027-01-15,27,K,Małopolskie,średnie miasto,12 miesięcy,30,129.01,46.1,2,2,0,4,tak,salon,5.3,6,8173.0,1.58,tak,1
+NT4-00204,2027-01-15,59,K,Mazowieckie,średnie miasto,miesięczna,6,133.86,27.4,0,1,0,3,tak,salon,0.0,24,6835.0,1.96,tak,1
+NT4-00205,2027-01-15,50,M,Dolnośląskie,wieś,12 miesięcy,18,63.26,39.3,1,3,0,3,tak,online,13.8,17,5283.0,1.2,nie,0
+NT4-00206,2027-01-15,50,K,Wielkopolskie,średnie miasto,12 miesięcy,32,69.64,71.3,1,3,0,3,tak,partner,2.9,19,4764.0,1.46,nie,0
+NT4-00207,2027-01-15,53,M,Małopolskie,małe miasto,miesięczna,2,80.01,51.4,0,3,2,1,tak,salon,3.1,5,10696.0,0.75,nie,0
+NT4-00208,2027-01-15,34,M,Małopolskie,wieś,12 miesięcy,11,100.09,46.1,0,4,0,3,nie,online,6.2,19,11632.0,0.86,nie,0
+NT4-00209,2027-01-15,38,K,Mazowieckie,średnie miasto,12 miesięcy,28,163.92,38.2,0,0,1,2,nie,online,14.9,4,4519.0,3.63,tak,1
+NT4-00210,2027-01-15,60,inna/nie podano,Pomorskie,wieś,24 miesiące,24,83.29,10.7,0,0,0,4,nie,partner,7.9,28,7791.0,1.07,nie,0
+NT4-00211,2027-01-15,52,M,Mazowieckie,wieś,miesięczna,74,117.64,72.6,2,1,0,3,nie,salon,0.0,7,3712.0,3.17,nie,0
+NT4-00212,2027-01-15,35,K,Małopolskie,duże miasto,12 miesięcy,20,124.25,45.9,0,3,1,3,tak,salon,16.5,6,8669.0,1.43,nie,0
+NT4-00213,2027-01-15,51,K,Wielkopolskie,duże miasto,12 miesięcy,47,113.09,51.8,1,3,1,4,nie,online,12.7,6,4378.0,2.58,nie,0
+NT4-00214,2027-01-15,25,K,Pomorskie,małe miasto,12 miesięcy,70,75.36,66.7,0,6,1,2,tak,online,20.6,4,10435.0,0.72,nie,0
+NT4-00215,2027-01-15,28,M,Mazowieckie,średnie miasto,12 miesięcy,39,107.11,34.2,2,2,0,3,nie,salon,5.2,13,6598.0,1.62,tak,1
+NT4-00216,2027-01-15,78,M,Małopolskie,duże miasto,miesięczna,23,132.15,38.9,0,1,0,1,tak,online,26.3,1,8851.0,1.49,tak,1
+NT4-00217,2027-01-15,36,M,Śląskie,duże miasto,miesięczna,120,113.16,58.5,0,2,1,3,nie,online,4.3,13,7208.0,1.57,nie,0
+NT4-00218,2027-01-15,44,M,Śląskie,duże miasto,24 miesiące,47,83.33,67.4,0,2,0,2,tak,salon,11.0,22,12903.0,0.65,nie,0
+NT4-00219,2027-01-15,30,M,Pomorskie,duże miasto,miesięczna,70,68.61,69.8,0,1,0,3,tak,telefon,9.1,7,5600.0,1.23,nie,0
+NT4-00220,2027-01-15,22,M,Śląskie,małe miasto,miesięczna,29,76.71,34.2,2,2,1,3,nie,partner,0.0,36,11178.0,0.69,tak,1
+NT4-00221,2027-01-15,40,M,Dolnośląskie,duże miasto,12 miesięcy,31,65.57,56.8,0,2,0,3,tak,partner,11.8,3,12305.0,0.53,nie,0
+NT4-00222,2027-01-15,35,M,Wielkopolskie,duże miasto,miesięczna,21,126.57,62.6,1,1,1,4,nie,partner,14.0,6,9202.0,1.38,nie,0
+NT4-00223,2027-01-15,62,M,Wielkopolskie,małe miasto,24 miesiące,28,108.08,35.6,0,0,0,3,tak,salon,24.5,34,10099.0,1.07,nie,0
+NT4-00224,2027-01-15,34,K,Dolnośląskie,duże miasto,24 miesiące,33,112.89,37.2,0,1,1,5,nie,telefon,14.6,5,4711.0,2.4,nie,0
+NT4-00225,2027-01-15,60,M,Mazowieckie,małe miasto,12 miesięcy,56,85.54,65.9,1,1,0,5,nie,telefon,10.6,3,11233.0,0.76,nie,0
+NT4-00226,2027-01-15,20,K,Wielkopolskie,wieś,12 miesięcy,11,153.6,81.7,2,1,0,5,tak,salon,23.6,10,10950.0,1.4,nie,0
+NT4-00227,2027-01-15,30,M,Dolnośląskie,wieś,12 miesięcy,41,87.2,43.4,3,3,1,4,tak,partner,10.5,2,2929.0,2.98,nie,0
+NT4-00228,2027-01-15,22,M,Pomorskie,duże miasto,miesięczna,12,100.87,99.2,1,4,0,4,tak,partner,12.2,1,9726.0,1.04,nie,0
+NT4-00229,2027-01-15,18,M,Mazowieckie,duże miasto,miesięczna,25,116.24,71.2,1,3,0,3,tak,telefon,0.0,32,4988.0,2.33,nie,0
+NT4-00230,2027-01-15,49,K,Śląskie,duże miasto,12 miesięcy,14,89.0,70.6,0,3,0,3,tak,online,20.7,15,13382.0,0.67,nie,0
+NT4-00231,2027-01-15,20,inna/nie podano,Śląskie,wieś,miesięczna,105,127.19,66.1,2,1,1,5,tak,telefon,7.6,4,11196.0,1.14,nie,0
+NT4-00232,2027-01-15,54,M,Mazowieckie,wieś,12 miesięcy,61,73.86,32.4,0,1,2,3,tak,salon,19.1,45,6798.0,1.09,nie,0
+NT4-00233,2027-01-15,46,M,Mazowieckie,średnie miasto,24 miesiące,28,147.64,64.1,1,3,0,4,tak,salon,19.6,23,17530.0,0.84,nie,0
+NT4-00234,2027-01-15,39,K,Mazowieckie,duże miasto,miesięczna,24,153.25,19.7,0,3,0,3,tak,salon,0.0,1,8222.0,1.86,nie,0
+NT4-00235,2027-01-15,79,M,Małopolskie,wieś,miesięczna,36,96.22,82.1,0,3,1,2,tak,salon,11.3,8,11812.0,0.81,tak,1
+NT4-00236,2027-01-15,59,M,Wielkopolskie,małe miasto,miesięczna,22,130.43,23.1,0,1,0,3,tak,online,10.1,3,8926.0,1.46,tak,1
+NT4-00237,2027-01-15,56,M,Małopolskie,średnie miasto,12 miesięcy,46,90.24,87.5,1,1,1,2,nie,telefon,16.0,5,5586.0,1.62,nie,0
+NT4-00238,2027-01-15,50,M,Śląskie,duże miasto,24 miesiące,102,82.98,85.1,1,1,0,4,nie,salon,4.4,11,8876.0,0.93,nie,0
+NT4-00239,2027-01-15,28,K,Dolnośląskie,małe miasto,miesięczna,29,91.93,19.9,0,1,0,3,tak,partner,3.6,4,10472.0,0.88,nie,0
+NT4-00240,2027-01-15,28,K,Wielkopolskie,małe miasto,12 miesięcy,59,116.48,52.1,0,2,0,4,nie,online,20.3,7,4890.0,2.38,nie,0
+NT4-00241,2027-01-15,54,M,Wielkopolskie,średnie miasto,miesięczna,9,108.24,55.8,1,5,1,4,nie,partner,19.1,3,5976.0,1.81,tak,1
+NT4-00242,2027-01-15,55,K,Mazowieckie,duże miasto,12 miesięcy,97,40.32,28.3,1,3,0,3,tak,online,5.5,7,4450.0,0.91,nie,0
+NT4-00243,2027-01-15,79,M,Wielkopolskie,wieś,miesięczna,18,109.03,2.0,2,2,0,2,tak,salon,10.7,4,10855.0,1.0,tak,1
+NT4-00244,2027-01-15,28,K,Dolnośląskie,małe miasto,12 miesięcy,13,112.76,54.8,0,0,0,5,nie,online,1.8,2,14734.0,0.77,nie,0
+NT4-00245,2027-01-15,50,M,Dolnośląskie,małe miasto,miesięczna,42,153.2,56.9,0,1,0,4,nie,online,11.5,18,3937.0,3.89,tak,1
+NT4-00246,2027-01-15,30,M,Pomorskie,duże miasto,miesięczna,17,85.47,54.7,0,0,0,2,tak,online,22.6,12,3881.0,2.2,nie,0
+NT4-00247,2027-01-15,26,M,Mazowieckie,średnie miasto,miesięczna,22,120.9,4.1,0,2,0,3,tak,online,3.5,4,6073.0,1.99,nie,0
+NT4-00248,2027-01-15,52,K,Wielkopolskie,małe miasto,24 miesiące,55,106.92,65.4,1,3,1,3,nie,salon,20.8,3,5815.0,1.84,nie,0
+NT4-00249,2027-01-15,38,K,Dolnośląskie,duże miasto,miesięczna,70,35.0,50.3,1,1,0,4,tak,online,18.5,1,2500.0,1.4,nie,0
+NT4-00250,2027-01-15,40,M,Pomorskie,średnie miasto,12 miesięcy,43,94.06,78.3,0,5,0,3,tak,salon,12.7,10,6603.0,1.42,nie,0
+NT4-00251,2027-01-15,26,K,Śląskie,duże miasto,miesięczna,70,173.55,54.8,1,0,0,3,nie,online,20.8,1,3372.0,5.15,nie,0
+NT4-00252,2027-01-15,33,K,Mazowieckie,duże miasto,miesięczna,120,93.3,45.5,0,2,1,3,tak,salon,7.1,3,5147.0,1.81,nie,0
+NT4-00253,2027-01-15,74,M,Małopolskie,średnie miasto,12 miesięcy,12,95.18,52.1,1,1,0,4,tak,online,11.6,48,4382.0,2.17,nie,0
+NT4-00254,2027-01-15,79,K,Pomorskie,małe miasto,12 miesięcy,82,92.3,50.0,2,3,0,2,tak,online,14.6,0,17886.0,0.52,nie,0
+NT4-00255,2027-01-15,56,K,Mazowieckie,wieś,12 miesięcy,9,96.02,49.2,1,2,2,3,tak,online,11.0,6,6114.0,1.57,nie,0
+NT4-00256,2027-01-15,27,K,Pomorskie,wieś,miesięczna,16,103.58,15.4,0,1,1,3,nie,salon,8.9,9,5227.0,1.98,nie,0
+NT4-00257,2027-01-15,32,M,Śląskie,małe miasto,miesięczna,13,127.62,18.8,1,3,0,2,nie,online,0.0,5,3908.0,3.27,tak,1
+NT4-00258,2027-01-15,18,M,Wielkopolskie,wieś,12 miesięcy,37,143.85,37.0,1,1,1,4,tak,online,11.7,28,6431.0,2.24,nie,0
+NT4-00259,2027-01-15,48,K,Dolnośląskie,średnie miasto,miesięczna,47,130.35,25.9,2,0,0,3,nie,partner,0.0,13,5293.0,2.46,tak,1
+NT4-00260,2027-01-15,36,K,Wielkopolskie,wieś,miesięczna,18,35.41,42.8,0,1,1,4,tak,partner,2.0,13,4527.0,0.78,nie,0
+NT4-00261,2027-01-15,33,K,Wielkopolskie,duże miasto,24 miesiące,23,91.31,31.4,3,0,0,3,tak,online,25.4,12,4349.0,2.1,nie,0
+NT4-00262,2027-01-15,51,M,Dolnośląskie,średnie miasto,24 miesiące,30,120.48,35.9,0,2,2,3,tak,telefon,25.6,8,5228.0,2.3,nie,0
+NT4-00263,2027-01-15,32,K,Śląskie,średnie miasto,24 miesiące,17,98.93,54.8,0,1,1,2,tak,salon,8.1,24,8786.0,1.13,tak,1
+NT4-00264,2027-01-15,38,M,Wielkopolskie,wieś,miesięczna,17,110.35,22.1,1,2,0,5,tak,online,9.5,3,8741.0,1.26,nie,0
+NT4-00265,2027-01-15,26,M,Mazowieckie,małe miasto,24 miesiące,44,73.76,60.0,0,0,0,2,tak,telefon,16.3,7,8524.0,0.87,nie,0
+NT4-00266,2027-01-15,30,M,Pomorskie,średnie miasto,12 miesięcy,39,116.35,32.9,0,1,0,3,tak,partner,16.9,23,5229.0,2.23,nie,0
+NT4-00267,2027-01-15,25,K,Wielkopolskie,duże miasto,12 miesięcy,62,55.87,48.9,0,0,0,3,tak,salon,18.0,9,5349.0,1.04,nie,0
+NT4-00268,2027-01-15,36,M,Dolnośląskie,wieś,12 miesięcy,29,63.54,24.2,2,2,0,4,tak,partner,6.7,6,3356.0,1.89,nie,0
+NT4-00269,2027-01-15,31,M,Śląskie,średnie miasto,miesięczna,88,88.15,81.9,1,0,0,3,nie,online,16.5,5,6808.0,1.29,nie,0
+NT4-00270,2027-01-15,42,K,Dolnośląskie,średnie miasto,12 miesięcy,47,53.35,86.9,1,3,0,3,tak,salon,10.5,4,11801.0,0.45,nie,0
+NT4-00271,2027-01-15,43,M,Śląskie,małe miasto,24 miesiące,58,47.41,25.5,0,1,0,4,tak,salon,8.1,3,8459.0,0.56,nie,0
+NT4-00272,2027-01-15,34,K,Mazowieckie,duże miasto,miesięczna,46,108.4,28.8,0,0,0,3,tak,online,15.9,11,10007.0,1.08,tak,1
+NT4-00273,2027-01-15,59,M,Wielkopolskie,średnie miasto,miesięczna,16,103.91,40.9,1,2,0,2,tak,online,18.8,2,7524.0,1.38,nie,0
+NT4-00274,2027-01-15,39,K,Dolnośląskie,małe miasto,miesięczna,24,108.31,58.6,0,0,0,2,tak,salon,9.8,22,3834.0,2.82,nie,0
+NT4-00275,2027-01-15,44,M,Wielkopolskie,małe miasto,24 miesiące,34,109.44,20.8,0,0,0,2,nie,online,8.8,3,5988.0,1.83,nie,0
+NT4-00276,2027-01-15,23,K,Mazowieckie,wieś,12 miesięcy,24,101.8,32.1,1,0,0,4,tak,online,14.2,13,5178.0,1.97,nie,0
+NT4-00277,2027-01-15,62,K,Małopolskie,małe miasto,24 miesiące,34,51.6,66.8,0,5,0,2,tak,online,14.9,0,4324.0,1.19,nie,0
+NT4-00278,2027-01-15,26,K,Dolnośląskie,średnie miasto,miesięczna,7,88.99,45.2,0,1,1,2,tak,online,7.7,5,7121.0,1.25,tak,1
+NT4-00279,2027-01-15,42,M,Dolnośląskie,duże miasto,miesięczna,57,87.05,48.6,1,0,2,3,tak,online,11.0,22,7576.0,1.15,nie,0
+NT4-00280,2027-01-15,39,K,Śląskie,małe miasto,12 miesięcy,38,134.56,43.0,0,1,0,3,nie,salon,19.1,5,7946.0,1.69,nie,0
+NT4-00281,2027-01-15,26,M,Dolnośląskie,duże miasto,24 miesiące,67,94.3,36.7,2,2,1,3,nie,salon,10.3,2,16555.0,0.57,nie,0
+NT4-00282,2027-01-15,49,K,Dolnośląskie,średnie miasto,24 miesiące,33,89.18,42.0,1,2,0,2,nie,salon,8.7,11,6481.0,1.38,nie,0
+NT4-00283,2027-01-15,44,K,Pomorskie,duże miasto,12 miesięcy,23,75.64,44.4,0,2,1,3,nie,telefon,8.3,3,7221.0,1.05,nie,0
+NT4-00284,2027-01-15,41,K,Wielkopolskie,wieś,miesięczna,11,126.02,35.5,1,4,0,5,nie,online,10.2,2,2584.0,4.88,nie,0
+NT4-00285,2027-01-15,36,M,Pomorskie,małe miasto,12 miesięcy,59,79.86,47.8,1,2,0,2,tak,partner,14.5,3,4075.0,1.96,nie,0
+NT4-00286,2027-01-15,48,K,Wielkopolskie,małe miasto,miesięczna,15,128.74,47.9,2,2,0,4,nie,online,18.3,1,17951.0,0.72,nie,0
+NT4-00287,2027-01-15,44,K,Wielkopolskie,wieś,24 miesiące,22,105.87,60.6,0,2,3,3,nie,salon,12.3,17,7932.0,1.33,tak,1
+NT4-00288,2027-01-15,42,K,Dolnośląskie,wieś,24 miesiące,23,81.16,49.3,0,2,0,4,tak,salon,18.9,14,6959.0,1.17,nie,0
+NT4-00289,2027-01-15,18,M,Mazowieckie,średnie miasto,12 miesięcy,69,79.93,72.4,0,3,0,4,nie,partner,12.1,11,5497.0,1.45,nie,0
+NT4-00290,2027-01-15,35,K,Mazowieckie,średnie miasto,miesięczna,13,103.32,28.9,0,0,0,5,nie,salon,8.2,9,6379.0,1.62,nie,0
+NT4-00291,2027-01-15,60,K,Małopolskie,duże miasto,miesięczna,68,60.46,46.3,0,2,0,4,nie,online,0.0,15,4008.0,1.51,nie,0
+NT4-00292,2027-01-15,45,M,Małopolskie,średnie miasto,24 miesiące,43,119.08,44.5,2,1,1,5,nie,salon,5.9,3,11816.0,1.01,nie,0
+NT4-00293,2027-01-15,42,K,Mazowieckie,duże miasto,12 miesięcy,19,78.46,22.5,0,0,2,2,nie,online,13.5,17,5654.0,1.39,tak,1
+NT4-00294,2027-01-15,27,M,Pomorskie,wieś,miesięczna,108,89.5,76.9,0,2,0,4,tak,partner,5.5,14,2500.0,3.58,nie,0
+NT4-00295,2027-01-15,41,M,Wielkopolskie,wieś,24 miesiące,28,77.43,48.8,0,2,1,3,nie,salon,0.0,6,7570.0,1.02,nie,0
+NT4-00296,2027-01-15,41,M,Mazowieckie,wieś,miesięczna,54,91.6,62.4,0,4,0,2,tak,online,18.1,15,6204.0,1.48,tak,1
+NT4-00297,2027-01-15,41,K,Małopolskie,duże miasto,24 miesiące,26,102.87,52.0,1,1,0,2,nie,salon,13.6,11,9758.0,1.05,nie,0
+NT4-00298,2027-01-15,42,K,Mazowieckie,średnie miasto,12 miesięcy,57,84.6,29.0,1,0,1,3,tak,salon,5.4,3,9341.0,0.91,nie,0
+NT4-00299,2027-01-15,37,M,Małopolskie,duże miasto,12 miesięcy,39,73.89,69.8,1,2,0,4,nie,online,5.9,1,3675.0,2.01,nie,0
+NT4-00300,2027-01-15,32,M,Pomorskie,średnie miasto,24 miesiące,55,67.54,43.5,0,2,1,3,nie,partner,19.9,14,6091.0,1.11,nie,0
+NT4-00301,2027-01-15,18,M,Wielkopolskie,małe miasto,24 miesiące,15,71.74,49.7,0,3,0,4,nie,salon,0.6,1,10780.0,0.67,nie,0
+NT4-00302,2027-01-15,30,K,Dolnośląskie,średnie miasto,miesięczna,26,56.84,59.7,1,2,0,3,nie,online,9.7,1,4154.0,1.37,nie,0
+NT4-00303,2027-01-15,50,K,Mazowieckie,wieś,24 miesiące,48,53.61,28.4,0,0,1,3,tak,telefon,20.1,26,2694.0,1.99,nie,0
+NT4-00304,2027-01-15,38,K,Mazowieckie,małe miasto,miesięczna,54,96.61,9.6,0,1,0,3,nie,partner,9.2,8,6448.0,1.5,tak,1
+NT4-00305,2027-01-15,31,K,Małopolskie,wieś,miesięczna,72,118.17,71.8,3,4,1,3,tak,telefon,11.0,7,7942.0,1.49,nie,0
+NT4-00306,2027-01-15,51,K,Mazowieckie,małe miasto,24 miesiące,60,115.22,65.6,0,1,1,3,nie,online,0.0,2,11226.0,1.03,nie,0
+NT4-00307,2027-01-15,47,M,Wielkopolskie,średnie miasto,24 miesiące,46,81.15,20.9,1,2,0,3,tak,online,13.4,27,4795.0,1.69,nie,0
+NT4-00308,2027-01-15,43,K,Mazowieckie,średnie miasto,12 miesięcy,54,73.89,45.5,3,2,0,2,tak,telefon,8.0,4,5292.0,1.4,nie,0
+NT4-00309,2027-01-15,52,M,Dolnośląskie,duże miasto,12 miesięcy,35,100.22,61.7,0,0,1,4,nie,online,15.8,8,15137.0,0.66,nie,0
+NT4-00310,2027-01-15,49,K,Śląskie,średnie miasto,miesięczna,43,75.24,16.5,1,0,0,2,tak,online,10.9,28,4883.0,1.54,nie,0
+NT4-00311,2027-01-15,50,K,Pomorskie,duże miasto,miesięczna,59,151.11,47.7,0,2,0,5,nie,online,9.7,4,4892.0,3.09,nie,0
+NT4-00312,2027-01-15,44,M,Śląskie,wieś,12 miesięcy,41,79.4,38.8,0,3,0,5,nie,partner,10.9,8,6663.0,1.19,nie,0
+NT4-00313,2027-01-15,30,K,Mazowieckie,średnie miasto,miesięczna,31,137.03,59.9,1,4,0,2,nie,online,6.3,2,4670.0,2.93,tak,1
+NT4-00314,2027-01-15,26,M,Dolnośląskie,średnie miasto,miesięczna,16,67.2,32.3,1,1,1,2,nie,telefon,8.2,21,5384.0,1.25,nie,0
+NT4-00315,2027-01-15,20,M,Dolnośląskie,średnie miasto,12 miesięcy,73,104.58,13.3,0,1,0,3,nie,online,10.7,2,6371.0,1.64,nie,0
+NT4-00316,2027-01-15,37,K,Dolnośląskie,małe miasto,miesięczna,73,117.89,43.5,0,2,0,3,tak,online,0.1,1,4671.0,2.52,nie,0
+NT4-00317,2027-01-15,22,K,Dolnośląskie,duże miasto,miesięczna,23,120.9,38.1,1,0,0,1,nie,salon,0.0,5,6504.0,1.86,nie,0
+NT4-00318,2027-01-15,27,K,Wielkopolskie,wieś,24 miesiące,35,66.86,73.4,0,4,2,4,nie,salon,16.8,31,3819.0,1.75,nie,0
+NT4-00319,2027-01-15,35,M,Dolnośląskie,duże miasto,miesięczna,66,130.42,41.7,0,2,1,3,tak,salon,10.6,4,8609.0,1.51,nie,0
+NT4-00320,2027-01-15,55,M,Pomorskie,duże miasto,12 miesięcy,25,64.84,12.3,1,2,0,3,nie,salon,17.4,15,5284.0,1.23,nie,0
+NT4-00321,2027-01-15,47,M,Wielkopolskie,małe miasto,12 miesięcy,43,111.53,75.0,0,0,1,4,nie,online,15.1,11,4549.0,2.45,nie,0
+NT4-00322,2027-01-15,50,M,Śląskie,duże miasto,12 miesięcy,20,45.26,34.8,0,1,0,4,tak,partner,9.8,1,9906.0,0.46,nie,0
+NT4-00323,2027-01-15,48,K,Małopolskie,małe miasto,miesięczna,76,147.39,47.7,0,3,1,3,tak,partner,14.3,3,6086.0,2.42,tak,1
+NT4-00324,2027-01-15,32,K,Mazowieckie,duże miasto,24 miesiące,45,98.45,57.8,1,3,0,5,tak,salon,14.0,2,3344.0,2.94,nie,0
+NT4-00325,2027-01-15,51,K,Mazowieckie,średnie miasto,miesięczna,12,56.1,49.6,1,1,0,3,nie,salon,9.4,20,4245.0,1.32,tak,1
+NT4-00326,2027-01-15,27,M,Małopolskie,duże miasto,12 miesięcy,22,130.98,81.2,1,0,1,3,tak,online,8.8,8,4842.0,2.71,nie,0
+NT4-00327,2027-01-15,47,K,Pomorskie,duże miasto,24 miesiące,34,90.1,21.5,0,0,0,3,tak,telefon,8.1,8,11173.0,0.81,nie,0
+NT4-00328,2027-01-15,40,K,Wielkopolskie,duże miasto,12 miesięcy,73,100.28,25.9,3,1,0,3,tak,online,12.0,13,6537.0,1.53,tak,1
+NT4-00329,2027-01-15,33,K,Wielkopolskie,wieś,miesięczna,43,114.47,44.4,0,2,1,3,nie,online,0.0,37,6924.0,1.65,tak,1
+NT4-00330,2027-01-15,40,K,Śląskie,duże miasto,miesięczna,34,104.33,43.2,0,0,0,4,nie,telefon,14.5,5,10134.0,1.03,nie,0
+NT4-00331,2027-01-15,62,K,Dolnośląskie,średnie miasto,12 miesięcy,15,124.55,30.2,2,2,0,3,tak,online,9.9,13,7233.0,1.72,nie,0
+NT4-00332,2027-01-15,47,M,Śląskie,duże miasto,12 miesięcy,116,83.8,58.3,0,1,0,4,tak,salon,4.2,7,5081.0,1.65,nie,0
+NT4-00333,2027-01-15,18,K,Mazowieckie,małe miasto,miesięczna,22,109.36,42.6,1,0,1,2,tak,partner,16.0,2,7644.0,1.43,tak,1
+NT4-00334,2027-01-15,37,K,Mazowieckie,średnie miasto,12 miesięcy,40,86.54,53.8,2,2,1,3,tak,partner,3.3,6,5184.0,1.67,nie,0
+NT4-00335,2027-01-15,49,M,Śląskie,małe miasto,12 miesięcy,25,61.89,34.0,1,3,1,3,nie,online,6.9,12,8100.0,0.76,nie,0
+NT4-00336,2027-01-15,52,K,Małopolskie,duże miasto,12 miesięcy,19,83.86,96.7,1,2,1,2,tak,telefon,11.2,2,9067.0,0.92,nie,0
+NT4-00337,2027-01-15,44,M,Pomorskie,średnie miasto,24 miesiące,21,40.63,52.7,0,1,0,2,tak,salon,26.6,15,9978.0,0.41,nie,0
+NT4-00338,2027-01-15,47,M,Wielkopolskie,duże miasto,12 miesięcy,25,141.37,18.9,2,2,3,1,nie,partner,12.7,11,14192.0,1.0,tak,1
+NT4-00339,2027-01-15,31,M,Śląskie,wieś,12 miesięcy,16,164.23,59.2,1,3,0,3,tak,online,5.2,14,6102.0,2.69,nie,0
+NT4-00340,2027-01-15,45,K,Śląskie,duże miasto,miesięczna,8,92.32,32.7,0,2,0,2,nie,salon,19.8,12,7631.0,1.21,nie,0
+NT4-00341,2027-01-15,59,M,Pomorskie,małe miasto,12 miesięcy,12,89.65,40.1,1,2,0,3,tak,online,3.2,6,11714.0,0.77,nie,0
+NT4-00342,2027-01-15,24,M,Wielkopolskie,duże miasto,12 miesięcy,27,92.39,47.7,1,1,1,3,nie,salon,15.7,13,16008.0,0.58,tak,1
+NT4-00343,2027-01-15,44,K,Wielkopolskie,wieś,12 miesięcy,83,96.32,56.0,0,5,0,2,nie,online,18.6,17,9277.0,1.04,nie,0
+NT4-00344,2027-01-15,58,M,Śląskie,małe miasto,24 miesiące,38,121.48,69.7,3,2,0,3,tak,salon,27.0,18,13577.0,0.89,nie,0
+NT4-00345,2027-01-15,23,M,Dolnośląskie,małe miasto,miesięczna,41,117.27,24.3,0,2,0,4,nie,salon,17.1,0,4553.0,2.58,nie,0
+NT4-00346,2027-01-15,58,K,Śląskie,małe miasto,miesięczna,91,88.94,61.9,0,4,0,3,tak,partner,6.7,2,7912.0,1.12,tak,1
+NT4-00347,2027-01-15,37,K,Mazowieckie,średnie miasto,24 miesiące,7,74.42,54.1,0,3,2,4,nie,salon,32.6,20,4069.0,1.83,nie,0
+NT4-00348,2027-01-15,31,M,Mazowieckie,małe miasto,24 miesiące,13,100.81,92.0,1,3,0,3,tak,partner,12.8,5,4712.0,2.14,nie,0
+NT4-00349,2027-01-15,23,K,Wielkopolskie,małe miasto,12 miesięcy,22,77.42,58.4,0,2,0,4,tak,online,0.0,10,4035.0,1.92,nie,0
+NT4-00350,2027-01-15,33,M,Dolnośląskie,średnie miasto,miesięczna,63,92.39,68.6,0,1,0,3,tak,telefon,5.8,59,4747.0,1.95,tak,1
+NT4-00351,2027-01-15,40,M,Małopolskie,małe miasto,12 miesięcy,65,82.29,34.3,0,2,2,3,nie,partner,8.6,6,8255.0,1.0,nie,0
+NT4-00352,2027-01-15,30,K,Małopolskie,średnie miasto,miesięczna,23,61.02,76.9,1,2,2,2,nie,online,12.0,7,4673.0,1.31,nie,0
+NT4-00353,2027-01-15,32,K,Śląskie,małe miasto,12 miesięcy,94,89.56,88.5,2,4,1,3,tak,online,13.4,7,7073.0,1.27,nie,0
+NT4-00354,2027-01-15,41,M,Dolnośląskie,wieś,24 miesiące,31,82.06,38.3,2,2,1,3,tak,online,7.4,17,6147.0,1.33,nie,0
+NT4-00355,2027-01-15,33,K,Małopolskie,małe miasto,miesięczna,89,115.25,3.2,0,1,1,3,tak,online,9.7,4,16282.0,0.71,tak,1
+NT4-00356,2027-01-15,47,K,Mazowieckie,wieś,miesięczna,39,91.03,15.2,0,1,0,3,tak,online,29.1,11,8351.0,1.09,nie,0
+NT4-00357,2027-01-15,46,K,Mazowieckie,średnie miasto,miesięczna,6,102.01,53.4,3,2,0,3,nie,telefon,2.9,8,2500.0,4.08,nie,0
+NT4-00358,2027-01-15,44,M,Małopolskie,duże miasto,12 miesięcy,50,66.03,57.5,1,0,0,5,tak,online,29.3,10,4328.0,1.53,nie,0
+NT4-00359,2027-01-15,62,inna/nie podano,Dolnośląskie,duże miasto,miesięczna,62,106.05,22.7,1,1,0,3,nie,online,18.4,6,5517.0,1.92,tak,1
+NT4-00360,2027-01-15,42,M,Małopolskie,średnie miasto,12 miesięcy,35,90.52,60.4,1,1,1,5,nie,online,8.2,12,8258.0,1.1,tak,1
+NT4-00361,2027-01-15,34,M,Mazowieckie,średnie miasto,12 miesięcy,19,116.33,55.4,1,1,1,3,nie,online,12.4,11,8216.0,1.42,nie,0
+NT4-00362,2027-01-15,30,M,Wielkopolskie,duże miasto,24 miesiące,14,119.47,34.6,1,2,0,2,tak,partner,14.9,7,8670.0,1.38,nie,0
+NT4-00363,2027-01-15,35,K,Pomorskie,średnie miasto,12 miesięcy,35,92.9,70.8,1,1,2,3,tak,salon,15.7,7,2861.0,3.25,nie,0
+NT4-00364,2027-01-15,53,M,Wielkopolskie,małe miasto,miesięczna,41,128.36,32.7,1,4,0,3,tak,partner,11.6,17,4124.0,3.11,tak,1
+NT4-00365,2027-01-15,34,K,Wielkopolskie,małe miasto,24 miesiące,4,140.46,57.2,0,0,0,3,tak,salon,15.1,6,9165.0,1.53,nie,0
+NT4-00366,2027-01-15,45,K,Wielkopolskie,duże miasto,miesięczna,21,61.3,69.8,1,2,1,2,nie,salon,23.1,3,10228.0,0.6,tak,1
+NT4-00367,2027-01-15,33,K,Śląskie,wieś,miesięczna,87,101.64,59.4,1,2,1,4,nie,partner,0.0,6,2781.0,3.65,nie,0
+NT4-00368,2027-01-15,46,M,Dolnośląskie,duże miasto,miesięczna,27,147.28,50.1,1,0,1,4,tak,telefon,2.1,13,9623.0,1.53,nie,0
+NT4-00369,2027-01-15,42,M,Śląskie,małe miasto,12 miesięcy,9,111.73,57.0,1,1,1,2,nie,online,15.3,22,5218.0,2.14,tak,1
+NT4-00370,2027-01-15,30,K,Śląskie,duże miasto,miesięczna,17,108.0,31.1,0,2,1,3,nie,online,7.9,35,4683.0,2.31,tak,1
+NT4-00371,2027-01-15,73,M,Dolnośląskie,małe miasto,24 miesiące,32,68.93,83.3,1,1,0,3,tak,online,17.4,6,7458.0,0.92,nie,0
+NT4-00372,2027-01-15,29,K,Śląskie,średnie miasto,miesięczna,11,111.88,79.9,0,2,1,3,nie,telefon,12.4,19,4955.0,2.26,nie,0
+NT4-00373,2027-01-15,37,M,Wielkopolskie,małe miasto,12 miesięcy,94,66.63,43.8,0,3,1,4,nie,online,13.6,9,8903.0,0.75,nie,0
+NT4-00374,2027-01-15,43,M,Wielkopolskie,duże miasto,miesięczna,71,117.35,36.6,0,3,1,2,tak,salon,15.4,8,3863.0,3.04,tak,1
+NT4-00375,2027-01-15,48,K,Śląskie,średnie miasto,miesięczna,14,75.19,83.9,0,2,1,3,nie,partner,0.0,8,4162.0,1.81,nie,0
+NT4-00376,2027-01-15,18,K,Mazowieckie,duże miasto,12 miesięcy,66,71.13,27.5,3,1,1,5,tak,online,10.6,3,3961.0,1.8,nie,0
+NT4-00377,2027-01-15,32,K,Pomorskie,średnie miasto,miesięczna,26,126.98,52.2,0,4,0,3,tak,salon,10.6,2,4283.0,2.96,nie,0
+NT4-00378,2027-01-15,51,M,Małopolskie,duże miasto,miesięczna,26,139.09,33.5,0,1,0,2,nie,salon,9.9,37,11005.0,1.26,nie,0
+NT4-00379,2027-01-15,42,M,Pomorskie,małe miasto,12 miesięcy,23,109.72,28.8,1,0,0,3,nie,partner,15.8,6,3548.0,3.09,nie,0
+NT4-00380,2027-01-15,18,M,Dolnośląskie,wieś,24 miesiące,14,84.52,91.3,1,3,0,5,tak,partner,12.8,15,7643.0,1.11,nie,0
+NT4-00381,2027-01-15,41,K,Pomorskie,małe miasto,miesięczna,33,95.05,22.8,1,0,0,4,tak,partner,22.9,12,2500.0,3.8,nie,0
+NT4-00382,2027-01-15,52,M,Dolnośląskie,duże miasto,24 miesiące,6,87.85,74.7,0,1,0,3,nie,online,12.6,0,2804.0,3.13,nie,0
+NT4-00383,2027-01-15,65,M,Małopolskie,duże miasto,12 miesięcy,39,103.4,64.5,2,0,1,4,nie,partner,21.5,38,3652.0,2.83,nie,0
+NT4-00384,2027-01-15,63,M,Dolnośląskie,duże miasto,12 miesięcy,12,58.06,34.4,0,5,0,2,tak,salon,6.8,1,4646.0,1.25,tak,1
+NT4-00385,2027-01-15,46,K,Śląskie,wieś,24 miesiące,18,86.56,57.6,0,2,0,3,tak,online,7.3,21,5156.0,1.68,nie,0
+NT4-00386,2027-01-15,56,M,Małopolskie,duże miasto,12 miesięcy,19,54.75,47.5,0,2,1,3,tak,online,32.8,4,10378.0,0.53,nie,0
+NT4-00387,2027-01-15,40,K,Wielkopolskie,duże miasto,12 miesięcy,51,122.25,71.0,0,2,0,4,nie,salon,11.5,8,7317.0,1.67,nie,0
+NT4-00388,2027-01-15,60,K,Śląskie,średnie miasto,miesięczna,13,101.91,78.5,0,5,1,3,nie,partner,14.7,33,7968.0,1.28,tak,1
+NT4-00389,2027-01-15,61,K,Śląskie,duże miasto,miesięczna,98,119.68,53.1,1,3,0,3,nie,salon,18.5,3,12503.0,0.96,tak,1
+NT4-00390,2027-01-15,38,K,Mazowieckie,średnie miasto,24 miesiące,78,116.38,77.5,1,1,1,3,tak,online,3.8,7,5117.0,2.27,nie,0
+NT4-00391,2027-01-15,55,K,Mazowieckie,małe miasto,miesięczna,37,84.97,80.7,0,0,2,2,tak,partner,10.5,13,8508.0,1.0,nie,0
+NT4-00392,2027-01-15,44,M,Pomorskie,średnie miasto,24 miesiące,18,109.72,49.3,2,1,0,3,nie,online,10.8,8,11411.0,0.96,nie,0
+NT4-00393,2027-01-15,45,M,Mazowieckie,średnie miasto,24 miesiące,35,141.85,25.6,2,2,1,4,nie,online,2.7,3,3402.0,4.17,nie,0
+NT4-00394,2027-01-15,48,K,Małopolskie,średnie miasto,24 miesiące,41,87.11,47.7,0,4,0,2,tak,salon,14.6,5,16596.0,0.52,nie,0
+NT4-00395,2027-01-15,46,M,Wielkopolskie,duże miasto,24 miesiące,16,81.77,82.7,0,0,1,3,nie,online,3.6,10,6262.0,1.31,nie,0
+NT4-00396,2027-01-15,48,K,Wielkopolskie,wieś,miesięczna,53,112.77,28.0,0,2,0,2,nie,online,22.1,6,8196.0,1.38,nie,0
+NT4-00397,2027-01-15,47,K,Pomorskie,wieś,miesięczna,21,122.67,79.3,2,2,0,3,tak,online,16.0,2,18910.0,0.65,nie,0
+NT4-00398,2027-01-15,33,K,Śląskie,średnie miasto,miesięczna,37,154.56,23.3,1,2,2,3,tak,partner,0.0,14,6622.0,2.33,tak,1
+NT4-00399,2027-01-15,47,M,Dolnośląskie,duże miasto,miesięczna,55,107.15,35.5,4,2,0,2,nie,online,5.9,3,11540.0,0.93,nie,0
+NT4-00400,2027-01-15,32,M,Pomorskie,małe miasto,12 miesięcy,24,92.53,44.4,0,1,0,4,nie,online,23.5,9,4864.0,1.9,nie,0
+NT4-00401,2027-01-15,26,M,Mazowieckie,wieś,12 miesięcy,29,69.36,56.1,0,2,1,1,nie,salon,21.4,10,20097.0,0.35,nie,0
+NT4-00402,2027-01-15,71,M,Małopolskie,duże miasto,miesięczna,13,64.63,51.8,1,4,0,2,tak,online,31.3,44,3742.0,1.73,tak,1
+NT4-00403,2027-01-15,50,M,Mazowieckie,wieś,12 miesięcy,47,152.7,66.3,1,1,1,5,tak,online,12.7,4,6915.0,2.21,nie,0
+NT4-00404,2027-01-15,61,K,Śląskie,wieś,miesięczna,41,83.02,34.6,1,2,0,4,tak,telefon,7.5,11,6109.0,1.36,tak,1
+NT4-00405,2027-01-15,57,K,Dolnośląskie,duże miasto,12 miesięcy,39,129.52,24.2,1,2,1,2,nie,online,12.8,11,15558.0,0.83,nie,0
+NT4-00406,2027-01-15,45,M,Pomorskie,średnie miasto,12 miesięcy,41,111.34,46.7,1,0,0,3,nie,online,16.4,8,11400.0,0.98,nie,0
+NT4-00407,2027-01-15,29,M,Dolnośląskie,małe miasto,miesięczna,28,123.9,60.6,2,0,1,3,nie,online,4.4,13,5733.0,2.16,tak,1
+NT4-00408,2027-01-15,38,M,Mazowieckie,wieś,12 miesięcy,88,48.53,69.4,1,0,0,5,tak,online,4.6,30,9564.0,0.51,nie,0
+NT4-00409,2027-01-15,23,K,Pomorskie,wieś,miesięczna,29,65.07,29.0,0,1,1,3,nie,online,23.8,5,11917.0,0.55,nie,0
+NT4-00410,2027-01-15,35,M,Wielkopolskie,duże miasto,24 miesiące,51,95.16,38.9,2,1,1,3,tak,online,23.5,5,13709.0,0.69,nie,0
+NT4-00411,2027-01-15,48,K,Wielkopolskie,duże miasto,24 miesiące,11,65.28,14.3,0,4,4,1,nie,online,13.6,9,14270.0,0.46,tak,1
+NT4-00412,2027-01-15,41,K,Mazowieckie,średnie miasto,24 miesiące,10,111.47,67.7,1,0,1,4,nie,partner,20.4,5,2500.0,4.46,nie,0
+NT4-00413,2027-01-15,43,K,Wielkopolskie,duże miasto,miesięczna,34,51.69,67.8,0,2,1,3,tak,partner,8.3,6,7551.0,0.68,nie,0
+NT4-00414,2027-01-15,32,M,Wielkopolskie,wieś,miesięczna,34,135.87,31.7,0,3,0,4,nie,online,18.7,16,10011.0,1.36,nie,0
+NT4-00415,2027-01-15,47,M,Mazowieckie,średnie miasto,miesięczna,5,102.85,30.8,1,2,0,3,tak,online,11.4,22,6186.0,1.66,nie,0
+NT4-00416,2027-01-15,22,K,Wielkopolskie,małe miasto,12 miesięcy,26,110.31,52.3,0,3,0,1,tak,online,0.0,8,10160.0,1.09,nie,0
+NT4-00417,2027-01-15,48,M,Wielkopolskie,małe miasto,miesięczna,82,110.45,38.2,1,2,1,4,nie,partner,6.5,5,11532.0,0.96,nie,0
+NT4-00418,2027-01-15,38,K,Dolnośląskie,duże miasto,miesięczna,16,151.28,55.2,1,3,0,2,nie,salon,14.8,17,2852.0,5.3,tak,1
+NT4-00419,2027-01-15,48,K,Mazowieckie,średnie miasto,miesięczna,83,156.01,66.6,2,2,1,3,tak,online,7.0,10,4092.0,3.81,nie,0
+NT4-00420,2027-01-15,50,K,Śląskie,wieś,12 miesięcy,18,106.91,66.7,0,1,3,3,nie,online,11.3,7,11359.0,0.94,nie,0
+NT4-00421,2027-01-15,35,M,Pomorskie,średnie miasto,12 miesięcy,13,85.82,66.5,0,4,0,5,nie,online,19.0,15,6550.0,1.31,nie,0
+NT4-00422,2027-01-15,36,M,Dolnośląskie,średnie miasto,12 miesięcy,79,61.35,55.7,0,3,0,3,tak,online,9.9,22,8924.0,0.69,nie,0
+NT4-00423,2027-01-15,49,M,Małopolskie,małe miasto,24 miesiące,14,66.87,44.3,0,4,0,3,nie,partner,18.4,1,3261.0,2.05,nie,0
+NT4-00424,2027-01-15,55,M,Wielkopolskie,średnie miasto,miesięczna,26,81.52,43.6,2,0,0,3,nie,telefon,6.9,19,8212.0,0.99,tak,1
+NT4-00425,2027-01-15,38,inna/nie podano,Mazowieckie,średnie miasto,miesięczna,43,127.03,68.2,0,4,1,5,nie,salon,14.9,5,6822.0,1.86,nie,0
+NT4-00426,2027-01-15,53,M,Dolnośląskie,średnie miasto,24 miesiące,6,83.51,30.4,1,2,0,3,nie,online,1.3,22,14874.0,0.56,nie,0
+NT4-00427,2027-01-15,31,M,Wielkopolskie,średnie miasto,12 miesięcy,25,88.03,72.3,1,3,0,3,nie,online,27.6,20,3134.0,2.81,nie,0
+NT4-00428,2027-01-15,37,K,Mazowieckie,średnie miasto,miesięczna,3,106.74,73.3,1,1,0,3,tak,online,10.6,9,10358.0,1.03,nie,0
+NT4-00429,2027-01-15,51,K,Mazowieckie,małe miasto,miesięczna,47,126.65,45.4,0,4,0,5,tak,partner,8.8,6,6945.0,1.82,nie,0
+NT4-00430,2027-01-15,45,M,Dolnośląskie,wieś,12 miesięcy,34,120.72,77.4,0,2,1,4,tak,telefon,15.5,3,3877.0,3.11,nie,0
+NT4-00431,2027-01-15,32,inna/nie podano,Wielkopolskie,małe miasto,miesięczna,26,141.35,47.9,1,2,1,3,tak,telefon,7.0,4,3658.0,3.86,nie,0
+NT4-00432,2027-01-15,44,K,Pomorskie,małe miasto,miesięczna,120,126.44,31.6,1,0,0,3,tak,online,9.6,9,7475.0,1.69,nie,0
+NT4-00433,2027-01-15,41,M,Wielkopolskie,duże miasto,miesięczna,66,92.92,50.1,1,1,0,3,nie,online,11.3,10,8311.0,1.12,nie,0
+NT4-00434,2027-01-15,48,K,Dolnośląskie,duże miasto,24 miesiące,23,112.99,30.1,0,3,1,5,nie,online,19.7,12,9244.0,1.22,nie,0
+NT4-00435,2027-01-15,37,M,Wielkopolskie,małe miasto,12 miesięcy,15,112.25,90.5,1,3,0,3,tak,salon,5.8,24,3747.0,3.0,nie,0
+NT4-00436,2027-01-15,40,M,Wielkopolskie,duże miasto,miesięczna,112,120.27,29.1,0,0,0,2,tak,salon,3.6,37,5503.0,2.19,tak,1
+NT4-00437,2027-01-15,30,K,Dolnośląskie,duże miasto,miesięczna,30,120.97,55.4,3,2,0,4,nie,online,17.7,14,9108.0,1.33,nie,0
+NT4-00438,2027-01-15,40,M,Wielkopolskie,małe miasto,24 miesiące,79,113.27,55.1,1,4,1,3,tak,online,5.1,10,6842.0,1.66,nie,0
+NT4-00439,2027-01-15,31,K,Śląskie,duże miasto,miesięczna,23,187.3,21.8,0,0,2,4,nie,partner,7.6,9,4881.0,3.84,nie,0
+NT4-00440,2027-01-15,33,M,Śląskie,średnie miasto,12 miesięcy,25,115.38,24.7,2,2,0,4,tak,salon,5.8,6,6139.0,1.88,nie,0
+NT4-00441,2027-01-15,41,K,Małopolskie,duże miasto,12 miesięcy,15,107.46,75.0,1,2,1,2,tak,online,13.9,11,9415.0,1.14,nie,0
+NT4-00442,2027-01-15,35,M,Śląskie,duże miasto,24 miesiące,15,118.86,40.9,1,0,1,3,nie,online,3.7,21,10129.0,1.17,nie,0
+NT4-00443,2027-01-15,41,M,Pomorskie,wieś,miesięczna,26,90.26,49.6,0,3,0,3,nie,telefon,0.0,0,4564.0,1.98,nie,0
+NT4-00444,2027-01-15,36,K,Dolnośląskie,średnie miasto,24 miesiące,33,57.55,37.1,2,4,1,4,nie,salon,14.1,4,4716.0,1.22,tak,1
+NT4-00445,2027-01-15,48,M,Mazowieckie,duże miasto,24 miesiące,45,35.0,49.3,0,3,1,3,nie,telefon,15.4,13,6864.0,0.51,nie,0
+NT4-00446,2027-01-15,40,K,Dolnośląskie,małe miasto,12 miesięcy,22,63.49,65.1,3,5,0,3,tak,salon,8.5,8,4398.0,1.44,nie,0
+NT4-00447,2027-01-15,40,K,Mazowieckie,średnie miasto,12 miesięcy,11,126.36,52.6,1,1,1,5,tak,online,7.2,26,5698.0,2.22,tak,1
+NT4-00448,2027-01-15,49,M,Śląskie,średnie miasto,miesięczna,71,134.23,60.9,1,2,0,3,tak,online,4.7,10,3171.0,4.23,tak,1
+NT4-00449,2027-01-15,32,K,Pomorskie,małe miasto,12 miesięcy,49,105.05,93.0,2,0,0,4,tak,salon,22.6,24,15456.0,0.68,nie,0
+NT4-00450,2027-01-15,24,K,Dolnośląskie,średnie miasto,miesięczna,30,103.91,72.2,0,1,2,3,tak,telefon,5.6,6,25715.0,0.4,nie,0
+NT4-00451,2027-01-15,46,M,Małopolskie,duże miasto,12 miesięcy,7,105.17,40.1,3,1,1,2,nie,salon,7.6,21,11023.0,0.95,nie,0
+NT4-00452,2027-01-15,57,M,Śląskie,średnie miasto,miesięczna,59,96.03,50.9,1,3,0,3,tak,telefon,3.1,20,7048.0,1.36,nie,0
+NT4-00453,2027-01-15,55,K,Wielkopolskie,małe miasto,miesięczna,29,97.34,55.6,0,1,0,5,tak,salon,12.8,19,6558.0,1.48,nie,0
+NT4-00454,2027-01-15,22,inna/nie podano,Śląskie,duże miasto,24 miesiące,43,81.65,37.0,1,3,1,3,nie,online,16.5,28,8352.0,0.98,nie,0
+NT4-00455,2027-01-15,48,K,Pomorskie,wieś,12 miesięcy,34,128.83,75.4,0,2,0,5,tak,telefon,5.4,3,8724.0,1.48,nie,0
+NT4-00456,2027-01-15,29,M,Małopolskie,małe miasto,12 miesięcy,113,77.7,48.2,1,3,1,2,nie,partner,0.0,10,9138.0,0.85,nie,0
+NT4-00457,2027-01-15,31,M,Śląskie,małe miasto,12 miesięcy,50,99.28,41.0,0,1,1,4,tak,telefon,3.4,23,4597.0,2.16,nie,0
+NT4-00458,2027-01-15,60,M,Dolnośląskie,duże miasto,12 miesięcy,37,128.59,93.3,1,0,0,3,tak,online,4.8,3,7201.0,1.79,nie,0
+NT4-00459,2027-01-15,18,K,Wielkopolskie,duże miasto,12 miesięcy,28,84.32,42.7,1,1,1,5,nie,salon,6.6,23,5783.0,1.46,tak,1
+NT4-00460,2027-01-15,50,M,Mazowieckie,wieś,12 miesięcy,54,64.89,80.4,2,1,0,4,tak,partner,0.1,1,12070.0,0.54,nie,0
+NT4-00461,2027-01-15,41,M,Śląskie,duże miasto,12 miesięcy,37,77.57,78.5,1,1,0,3,tak,online,14.8,7,3529.0,2.2,nie,0
+NT4-00462,2027-01-15,53,M,Wielkopolskie,wieś,12 miesięcy,100,49.15,80.5,2,2,1,4,tak,online,20.1,5,6689.0,0.73,nie,0
+NT4-00463,2027-01-15,31,K,Mazowieckie,średnie miasto,miesięczna,50,77.96,51.3,0,0,0,3,tak,online,11.9,50,5997.0,1.3,nie,0
+NT4-00464,2027-01-15,62,M,Małopolskie,wieś,12 miesięcy,23,115.44,58.8,0,2,0,5,nie,partner,17.0,7,6809.0,1.7,nie,0
+NT4-00465,2027-01-15,54,K,Mazowieckie,duże miasto,12 miesięcy,35,102.63,63.5,1,1,0,3,nie,salon,22.1,0,6942.0,1.48,nie,0
+NT4-00466,2027-01-15,33,K,Mazowieckie,małe miasto,12 miesięcy,28,104.82,64.3,1,2,0,4,nie,online,9.2,12,6442.0,1.63,nie,0
+NT4-00467,2027-01-15,29,M,Śląskie,małe miasto,12 miesięcy,31,145.31,59.3,1,0,1,3,tak,online,12.8,8,3776.0,3.85,nie,0
+NT4-00468,2027-01-15,36,K,Mazowieckie,małe miasto,12 miesięcy,17,106.5,87.0,0,6,1,2,nie,partner,0.0,15,14534.0,0.73,nie,0
+NT4-00469,2027-01-15,31,M,Dolnośląskie,średnie miasto,12 miesięcy,57,128.52,39.9,1,1,1,3,tak,partner,11.0,46,12485.0,1.03,nie,0
+NT4-00470,2027-01-15,19,M,Dolnośląskie,średnie miasto,12 miesięcy,1,71.58,38.0,1,1,0,4,tak,salon,23.1,3,5754.0,1.24,nie,0
+NT4-00471,2027-01-15,54,K,Mazowieckie,małe miasto,24 miesiące,33,85.13,30.8,0,0,2,3,nie,telefon,33.5,52,8802.0,0.97,nie,0
+NT4-00472,2027-01-15,48,K,Mazowieckie,małe miasto,miesięczna,13,113.6,57.4,2,0,0,4,nie,online,14.3,1,9782.0,1.16,nie,0
+NT4-00473,2027-01-15,24,M,Pomorskie,wieś,12 miesięcy,53,106.27,23.2,0,1,0,5,nie,telefon,15.3,16,4437.0,2.4,nie,0
+NT4-00474,2027-01-15,79,K,Mazowieckie,duże miasto,miesięczna,20,68.48,30.9,0,0,0,4,tak,online,17.8,17,4715.0,1.45,nie,0
+NT4-00475,2027-01-15,39,M,Wielkopolskie,średnie miasto,miesięczna,61,156.85,61.0,1,4,0,3,nie,online,11.0,20,10475.0,1.5,nie,0
+NT4-00476,2027-01-15,25,M,Dolnośląskie,małe miasto,12 miesięcy,5,122.24,42.4,1,2,1,3,nie,partner,4.8,13,9105.0,1.34,tak,1
+NT4-00477,2027-01-15,66,M,Mazowieckie,średnie miasto,miesięczna,38,134.64,62.7,1,0,1,3,tak,online,1.4,5,9419.0,1.43,nie,0
+NT4-00478,2027-01-15,55,K,Śląskie,duże miasto,12 miesięcy,120,145.17,45.8,1,0,1,3,tak,telefon,9.7,12,10615.0,1.37,nie,0
+NT4-00479,2027-01-15,41,K,Dolnośląskie,średnie miasto,24 miesiące,18,117.3,40.8,1,0,0,4,tak,salon,15.1,4,18207.0,0.64,nie,0
+NT4-00480,2027-01-15,51,K,Wielkopolskie,wieś,12 miesięcy,35,138.57,46.4,2,0,0,3,nie,partner,11.6,13,4801.0,2.89,tak,1
+NT4-00481,2027-01-15,51,M,Mazowieckie,małe miasto,12 miesięcy,14,51.09,94.6,0,4,0,4,nie,online,21.5,3,6061.0,0.84,nie,0
+NT4-00482,2027-01-15,36,M,Małopolskie,duże miasto,12 miesięcy,85,61.9,28.0,0,2,2,2,tak,online,15.7,8,8933.0,0.69,nie,0
+NT4-00483,2027-01-15,53,K,Dolnośląskie,małe miasto,12 miesięcy,56,69.17,64.3,1,1,2,1,tak,online,6.0,7,3283.0,2.11,tak,1
+NT4-00484,2027-01-15,54,K,Dolnośląskie,małe miasto,24 miesiące,90,69.92,67.4,2,2,0,3,nie,online,10.1,6,4751.0,1.47,nie,0
+NT4-00485,2027-01-15,39,K,Mazowieckie,średnie miasto,miesięczna,34,98.06,93.5,1,1,1,5,tak,partner,5.4,10,7058.0,1.39,nie,0
+NT4-00486,2027-01-15,59,M,Dolnośląskie,małe miasto,24 miesiące,18,96.13,51.2,1,3,1,2,tak,partner,8.3,5,4346.0,2.21,nie,0
+NT4-00487,2027-01-15,42,K,Małopolskie,średnie miasto,miesięczna,12,72.44,49.7,2,1,0,4,tak,salon,11.9,15,7310.0,0.99,tak,1
+NT4-00488,2027-01-15,18,M,Mazowieckie,małe miasto,12 miesięcy,40,61.34,58.0,1,3,1,2,nie,online,17.0,10,4650.0,1.32,nie,0
+NT4-00489,2027-01-15,40,M,Dolnośląskie,średnie miasto,12 miesięcy,59,86.25,40.0,2,4,1,3,nie,salon,0.0,5,6423.0,1.34,tak,1
+NT4-00490,2027-01-15,41,M,Małopolskie,małe miasto,miesięczna,27,116.38,79.3,0,0,0,2,tak,salon,6.8,16,7268.0,1.6,nie,0
+NT4-00491,2027-01-15,40,M,Mazowieckie,duże miasto,miesięczna,23,110.1,41.2,0,3,2,3,nie,partner,20.2,10,3202.0,3.44,tak,1
+NT4-00492,2027-01-15,20,M,Dolnośląskie,małe miasto,12 miesięcy,24,58.2,79.5,0,2,0,3,tak,online,3.2,8,2500.0,2.33,nie,0
+NT4-00493,2027-01-15,37,M,Mazowieckie,wieś,miesięczna,111,91.19,63.2,0,2,0,4,tak,partner,5.5,11,11105.0,0.82,nie,0
+NT4-00494,2027-01-15,37,K,Wielkopolskie,małe miasto,miesięczna,28,79.24,64.8,0,0,0,4,tak,telefon,6.9,6,6801.0,1.17,nie,0
+NT4-00495,2027-01-15,43,K,Małopolskie,duże miasto,miesięczna,61,76.36,70.2,2,1,4,1,tak,salon,19.9,9,5154.0,1.48,nie,0
+NT4-00496,2027-01-15,58,K,Pomorskie,wieś,miesięczna,81,99.78,41.5,0,3,1,3,tak,salon,16.9,3,14776.0,0.68,nie,0
+NT4-00497,2027-01-15,18,M,Wielkopolskie,duże miasto,miesięczna,29,109.07,71.2,0,1,2,5,tak,salon,13.4,5,16438.0,0.66,nie,0
+NT4-00498,2027-01-15,45,M,Śląskie,duże miasto,24 miesiące,91,113.59,56.1,0,2,0,3,nie,salon,8.5,16,4385.0,2.59,nie,0
+NT4-00499,2027-01-15,23,M,Mazowieckie,wieś,miesięczna,29,94.27,42.9,0,1,1,3,tak,partner,18.1,22,6981.0,1.35,nie,0
+NT4-00500,2027-01-15,60,M,Małopolskie,małe miasto,24 miesiące,19,128.97,56.1,0,2,0,3,nie,online,0.0,11,11926.0,1.08,nie,0
+NT4-00501,2027-01-15,34,M,Śląskie,średnie miasto,miesięczna,11,135.25,16.8,0,4,1,3,nie,online,4.4,32,11563.0,1.17,tak,1
+NT4-00502,2027-01-15,58,M,Dolnośląskie,wieś,miesięczna,14,138.25,65.5,0,3,1,3,nie,salon,7.3,37,14859.0,0.93,tak,1
+NT4-00503,2027-01-15,42,M,Wielkopolskie,małe miasto,miesięczna,24,78.82,38.3,0,3,1,4,nie,telefon,22.1,3,13142.0,0.6,nie,0
+NT4-00504,2027-01-15,32,K,Pomorskie,średnie miasto,12 miesięcy,18,117.15,54.2,0,0,0,3,tak,salon,8.5,9,6171.0,1.9,nie,0
+NT4-00505,2027-01-15,18,M,Dolnośląskie,duże miasto,12 miesięcy,62,116.89,63.4,0,0,1,4,nie,telefon,5.6,39,8230.0,1.42,nie,0
+NT4-00506,2027-01-15,45,K,Śląskie,duże miasto,12 miesięcy,61,75.94,40.5,0,2,0,2,nie,partner,21.1,1,2701.0,2.81,nie,0
+NT4-00507,2027-01-15,67,M,Małopolskie,małe miasto,miesięczna,29,143.23,61.6,1,1,0,5,tak,salon,8.2,5,3765.0,3.8,nie,0
+NT4-00508,2027-01-15,62,K,Pomorskie,średnie miasto,miesięczna,6,133.5,35.3,0,1,0,3,tak,online,15.1,14,7842.0,1.7,nie,0
+NT4-00509,2027-01-15,46,K,Mazowieckie,wieś,12 miesięcy,26,64.16,63.8,0,2,0,1,tak,online,13.0,3,2946.0,2.18,nie,0
+NT4-00510,2027-01-15,53,K,Małopolskie,małe miasto,24 miesiące,43,100.44,52.2,0,1,0,4,nie,online,28.4,6,7421.0,1.35,nie,0
+NT4-00511,2027-01-15,18,M,Wielkopolskie,duże miasto,24 miesiące,58,116.18,53.6,1,1,1,2,tak,salon,22.2,20,16831.0,0.69,nie,0
+NT4-00512,2027-01-15,31,M,Mazowieckie,wieś,24 miesiące,51,63.73,50.1,0,1,0,3,tak,salon,6.6,7,9649.0,0.66,nie,0
+NT4-00513,2027-01-15,22,K,Wielkopolskie,duże miasto,miesięczna,35,124.96,24.6,0,2,0,4,nie,telefon,10.9,16,6304.0,1.98,nie,0
+NT4-00514,2027-01-15,45,M,Wielkopolskie,małe miasto,miesięczna,16,129.31,56.6,0,2,2,5,tak,partner,27.4,6,4165.0,3.1,nie,0
+NT4-00515,2027-01-15,36,M,Dolnośląskie,średnie miasto,miesięczna,120,95.62,67.9,2,2,1,4,tak,telefon,6.2,15,3939.0,2.43,nie,0
+NT4-00516,2027-01-15,18,M,Pomorskie,wieś,12 miesięcy,36,83.62,70.8,1,0,0,4,nie,salon,0.0,10,3879.0,2.16,nie,0
+NT4-00517,2027-01-15,35,K,Śląskie,średnie miasto,24 miesiące,34,115.83,71.5,0,1,0,3,nie,telefon,16.9,27,5680.0,2.04,nie,0
+NT4-00518,2027-01-15,59,M,Wielkopolskie,średnie miasto,miesięczna,48,102.35,77.2,2,2,1,5,tak,salon,25.5,5,2500.0,4.09,nie,0
+NT4-00519,2027-01-15,65,K,Dolnośląskie,małe miasto,miesięczna,53,123.75,43.6,0,0,1,3,tak,salon,17.0,10,7037.0,1.76,nie,0
+NT4-00520,2027-01-15,51,M,Małopolskie,średnie miasto,12 miesięcy,26,140.43,82.3,1,3,1,2,tak,partner,16.1,14,12954.0,1.08,nie,0
+NT4-00521,2027-01-15,30,K,Mazowieckie,małe miasto,12 miesięcy,27,47.64,31.9,0,2,0,3,nie,salon,10.3,18,7905.0,0.6,nie,0
+NT4-00522,2027-01-15,28,M,Dolnośląskie,duże miasto,24 miesiące,38,88.51,63.0,1,1,1,3,nie,online,9.2,27,4606.0,1.92,nie,0
+NT4-00523,2027-01-15,33,M,Dolnośląskie,średnie miasto,12 miesięcy,51,126.33,46.5,0,1,1,5,nie,telefon,22.2,17,5100.0,2.48,nie,0
+NT4-00524,2027-01-15,70,M,Mazowieckie,wieś,miesięczna,27,102.9,53.5,1,4,0,2,tak,telefon,8.1,4,8790.0,1.17,nie,0
+NT4-00525,2027-01-15,62,K,Śląskie,małe miasto,miesięczna,42,125.1,25.0,2,1,2,3,nie,salon,3.6,44,3182.0,3.93,tak,1
+NT4-00526,2027-01-15,45,M,Małopolskie,duże miasto,miesięczna,33,121.27,40.1,0,0,0,4,tak,online,5.8,3,10346.0,1.17,tak,1
+NT4-00527,2027-01-15,44,M,Mazowieckie,średnie miasto,miesięczna,85,77.25,66.6,0,3,1,3,nie,online,13.8,7,8830.0,0.87,nie,0
+NT4-00528,2027-01-15,26,M,Śląskie,średnie miasto,24 miesiące,32,96.25,31.8,0,1,0,3,nie,online,16.6,16,9481.0,1.02,nie,0
+NT4-00529,2027-01-15,35,M,Dolnośląskie,duże miasto,miesięczna,60,98.26,44.3,1,1,1,5,nie,online,6.9,71,3884.0,2.53,tak,1
+NT4-00530,2027-01-15,41,K,Dolnośląskie,wieś,24 miesiące,62,118.42,31.1,1,1,1,4,tak,online,6.3,11,14260.0,0.83,nie,0
+NT4-00531,2027-01-15,31,M,Dolnośląskie,średnie miasto,24 miesiące,31,83.4,59.3,2,1,1,3,nie,online,5.5,3,9185.0,0.91,nie,0
+NT4-00532,2027-01-15,30,K,Małopolskie,wieś,miesięczna,19,104.58,27.2,1,0,0,3,tak,partner,0.0,18,5684.0,1.84,tak,1
+NT4-00533,2027-01-15,54,M,Małopolskie,małe miasto,miesięczna,31,131.67,40.7,0,2,0,4,tak,partner,1.7,1,7580.0,1.74,nie,0
+NT4-00534,2027-01-15,25,K,Pomorskie,duże miasto,miesięczna,68,127.28,19.1,1,1,1,4,nie,salon,0.0,21,5069.0,2.51,tak,1
+NT4-00535,2027-01-15,54,M,Wielkopolskie,średnie miasto,12 miesięcy,36,100.46,36.3,1,0,1,4,tak,online,12.6,17,3088.0,3.25,nie,0
+NT4-00536,2027-01-15,57,M,Dolnośląskie,średnie miasto,12 miesięcy,16,65.3,48.8,0,2,0,4,nie,partner,0.0,9,10409.0,0.63,nie,0
+NT4-00537,2027-01-15,55,K,Mazowieckie,małe miasto,miesięczna,30,84.1,65.0,0,1,1,3,tak,telefon,2.9,4,6496.0,1.29,nie,0
+NT4-00538,2027-01-15,40,M,Wielkopolskie,duże miasto,12 miesięcy,32,35.0,14.4,2,4,0,2,tak,telefon,7.3,6,3031.0,1.15,tak,1
+NT4-00539,2027-01-15,33,K,Pomorskie,małe miasto,12 miesięcy,28,103.04,46.6,0,1,1,3,nie,partner,17.9,27,4169.0,2.47,nie,0
+NT4-00540,2027-01-15,51,M,Małopolskie,średnie miasto,miesięczna,13,93.56,22.4,1,2,0,4,tak,salon,17.9,2,7979.0,1.17,nie,0
+NT4-00541,2027-01-15,62,K,Małopolskie,małe miasto,miesięczna,29,87.86,57.3,0,4,0,5,tak,online,17.2,1,5130.0,1.71,nie,0
+NT4-00542,2027-01-15,43,K,Mazowieckie,duże miasto,12 miesięcy,22,113.29,48.0,1,6,0,5,tak,telefon,12.1,2,5602.0,2.02,nie,0
+NT4-00543,2027-01-15,73,K,Małopolskie,duże miasto,miesięczna,9,81.58,42.8,1,2,0,4,nie,partner,15.5,17,5241.0,1.56,nie,0
+NT4-00544,2027-01-15,55,K,Wielkopolskie,duże miasto,12 miesięcy,47,116.57,57.7,1,1,0,3,nie,online,13.6,3,16687.0,0.7,nie,0
+NT4-00545,2027-01-15,40,M,Dolnośląskie,małe miasto,miesięczna,12,109.32,35.5,0,0,0,2,tak,partner,11.4,14,6249.0,1.75,nie,0
+NT4-00546,2027-01-15,32,K,Pomorskie,małe miasto,12 miesięcy,34,80.01,70.8,0,1,1,3,nie,online,8.1,6,4535.0,1.76,nie,0
+NT4-00547,2027-01-15,20,M,Pomorskie,średnie miasto,12 miesięcy,74,71.58,41.0,0,3,0,3,tak,online,11.0,4,4722.0,1.52,nie,0
+NT4-00548,2027-01-15,38,K,Mazowieckie,małe miasto,miesięczna,91,47.29,46.4,1,1,1,4,tak,online,12.5,3,3592.0,1.32,nie,0
+NT4-00549,2027-01-15,48,M,Wielkopolskie,średnie miasto,miesięczna,48,63.65,12.7,0,2,1,3,tak,online,13.1,8,7657.0,0.83,nie,0
+NT4-00550,2027-01-15,33,K,Dolnośląskie,małe miasto,12 miesięcy,12,110.29,70.1,0,2,0,2,nie,salon,11.9,11,2939.0,3.75,tak,1
+NT4-00551,2027-01-15,54,M,Pomorskie,małe miasto,12 miesięcy,7,69.98,64.9,0,2,1,3,tak,salon,16.6,44,4369.0,1.6,tak,1
+NT4-00552,2027-01-15,47,M,Mazowieckie,wieś,12 miesięcy,22,139.45,25.6,1,2,0,5,tak,salon,23.8,2,5364.0,2.6,nie,0
+NT4-00553,2027-01-15,37,K,Mazowieckie,duże miasto,12 miesięcy,42,61.79,9.2,1,2,1,3,tak,online,18.0,19,8255.0,0.75,nie,0
+NT4-00554,2027-01-15,37,M,Dolnośląskie,duże miasto,12 miesięcy,72,102.94,34.0,1,2,0,4,nie,online,9.2,9,6141.0,1.68,nie,0
+NT4-00555,2027-01-15,37,K,Mazowieckie,duże miasto,miesięczna,24,125.74,35.3,1,0,0,5,tak,online,15.7,32,2500.0,5.03,nie,0
+NT4-00556,2027-01-15,34,K,Dolnośląskie,średnie miasto,12 miesięcy,10,93.74,62.6,1,0,0,5,nie,online,10.8,9,3107.0,3.02,nie,0
+NT4-00557,2027-01-15,56,inna/nie podano,Dolnośląskie,średnie miasto,miesięczna,15,85.17,65.1,0,3,0,4,nie,salon,11.0,14,8872.0,0.96,tak,1
+NT4-00558,2027-01-15,40,M,Dolnośląskie,małe miasto,12 miesięcy,25,96.0,37.1,0,2,1,4,nie,online,8.0,19,7847.0,1.22,nie,0
+NT4-00559,2027-01-15,49,K,Wielkopolskie,średnie miasto,12 miesięcy,20,60.26,59.8,0,4,0,3,tak,salon,0.0,18,7864.0,0.77,nie,0
+NT4-00560,2027-01-15,53,K,Śląskie,średnie miasto,24 miesiące,8,70.89,20.9,2,0,0,5,tak,online,16.3,17,5762.0,1.23,nie,0
+NT4-00561,2027-01-15,20,K,Wielkopolskie,duże miasto,miesięczna,34,122.34,18.1,0,3,1,4,tak,online,2.1,3,5221.0,2.34,nie,0
+NT4-00562,2027-01-15,25,K,Małopolskie,wieś,12 miesięcy,48,149.3,30.7,0,1,3,3,nie,online,12.2,31,6652.0,2.24,nie,0
+NT4-00563,2027-01-15,50,M,Pomorskie,wieś,miesięczna,56,66.61,2.0,1,0,0,4,tak,online,5.7,6,8607.0,0.77,nie,0
+NT4-00564,2027-01-15,18,K,Dolnośląskie,wieś,24 miesiące,41,100.48,53.9,0,0,1,1,nie,telefon,6.8,3,24525.0,0.41,nie,0
+NT4-00565,2027-01-15,37,M,Dolnośląskie,wieś,12 miesięcy,4,90.45,8.7,0,2,0,2,tak,partner,26.4,6,9647.0,0.94,nie,0
+NT4-00566,2027-01-15,37,K,Małopolskie,średnie miasto,12 miesięcy,36,109.55,54.4,1,1,1,3,tak,online,18.7,3,8099.0,1.35,nie,0
+NT4-00567,2027-01-15,18,K,Dolnośląskie,wieś,miesięczna,31,156.88,7.8,0,3,1,3,tak,salon,13.4,7,5262.0,2.98,nie,0
+NT4-00568,2027-01-15,37,M,Śląskie,średnie miasto,24 miesiące,71,82.9,69.7,1,2,1,2,nie,salon,5.0,24,22663.0,0.37,tak,1
+NT4-00569,2027-01-15,31,M,Małopolskie,małe miasto,miesięczna,33,72.75,73.4,1,2,2,3,nie,telefon,5.0,16,9753.0,0.75,nie,0
+NT4-00570,2027-01-15,39,M,Małopolskie,duże miasto,miesięczna,95,133.88,52.5,0,1,0,4,nie,salon,13.4,22,7155.0,1.87,nie,0
+NT4-00571,2027-01-15,49,M,Śląskie,duże miasto,12 miesięcy,17,133.17,17.7,1,1,1,3,nie,partner,6.8,46,6250.0,2.13,tak,1
+NT4-00572,2027-01-15,58,M,Mazowieckie,duże miasto,12 miesięcy,25,171.93,59.1,0,5,1,3,nie,telefon,7.7,34,3480.0,4.94,nie,0
+NT4-00573,2027-01-15,60,K,Mazowieckie,małe miasto,miesięczna,44,49.54,49.8,2,1,0,3,tak,online,4.3,15,10407.0,0.48,nie,0
+NT4-00574,2027-01-15,22,M,Małopolskie,wieś,12 miesięcy,44,60.55,52.0,2,1,1,2,nie,online,21.6,13,4586.0,1.32,nie,0
+NT4-00575,2027-01-15,50,M,Śląskie,duże miasto,miesięczna,27,101.99,44.9,0,0,1,3,tak,partner,4.8,37,9945.0,1.03,nie,0
+NT4-00576,2027-01-15,36,M,Pomorskie,wieś,12 miesięcy,47,90.02,104.9,1,1,1,2,nie,online,6.0,13,4817.0,1.87,nie,0
+NT4-00577,2027-01-15,51,K,Dolnośląskie,duże miasto,24 miesiące,42,35.0,41.3,1,1,1,5,tak,online,7.4,2,4781.0,0.73,nie,0
+NT4-00578,2027-01-15,58,K,Pomorskie,duże miasto,miesięczna,86,95.21,27.2,0,0,0,3,nie,salon,10.8,2,5645.0,1.69,nie,0
+NT4-00579,2027-01-15,49,K,Dolnośląskie,średnie miasto,12 miesięcy,8,71.04,55.3,2,1,0,2,nie,online,14.5,13,7746.0,0.92,nie,0
+NT4-00580,2027-01-15,64,K,Dolnośląskie,wieś,12 miesięcy,46,88.84,82.9,0,2,0,3,tak,partner,10.3,3,6546.0,1.36,nie,0
+NT4-00581,2027-01-15,64,M,Mazowieckie,małe miasto,12 miesięcy,17,50.85,48.1,1,1,0,5,tak,salon,0.0,2,5230.0,0.97,nie,0
+NT4-00582,2027-01-15,52,M,Mazowieckie,średnie miasto,12 miesięcy,12,88.54,30.2,1,0,1,3,tak,telefon,0.0,9,7874.0,1.12,nie,0
+NT4-00583,2027-01-15,27,M,Wielkopolskie,wieś,12 miesięcy,73,86.6,18.1,1,1,1,4,nie,salon,4.6,6,3800.0,2.28,nie,0
+NT4-00584,2027-01-15,48,M,Małopolskie,średnie miasto,24 miesiące,84,76.02,48.4,1,0,1,4,tak,telefon,10.7,4,9224.0,0.82,nie,0
+NT4-00585,2027-01-15,49,M,Dolnośląskie,wieś,12 miesięcy,12,80.77,73.7,0,2,1,5,tak,salon,19.0,17,5201.0,1.55,nie,0
+NT4-00586,2027-01-15,25,K,Mazowieckie,średnie miasto,miesięczna,24,143.43,26.5,0,3,1,2,tak,online,14.5,11,4827.0,2.97,nie,0
+NT4-00587,2027-01-15,74,K,Małopolskie,duże miasto,miesięczna,13,117.75,9.4,1,1,1,3,nie,online,17.5,13,4273.0,2.76,tak,1
+NT4-00588,2027-01-15,23,K,Wielkopolskie,wieś,12 miesięcy,6,52.86,29.4,1,2,2,3,tak,telefon,5.4,8,8079.0,0.65,nie,0
+NT4-00589,2027-01-15,48,M,Małopolskie,średnie miasto,miesięczna,49,121.41,45.9,0,0,1,2,nie,salon,31.3,5,10775.0,1.13,nie,0
+NT4-00590,2027-01-15,62,K,Mazowieckie,małe miasto,24 miesiące,54,87.59,55.8,1,0,3,3,nie,salon,4.6,19,4444.0,1.97,nie,0
+NT4-00591,2027-01-15,22,K,Śląskie,małe miasto,miesięczna,62,102.44,69.4,0,1,0,4,tak,online,15.6,1,5541.0,1.85,tak,1
+NT4-00592,2027-01-15,32,M,Małopolskie,wieś,24 miesiące,22,105.53,71.4,3,1,1,3,tak,telefon,13.6,5,2500.0,4.22,tak,1
+NT4-00593,2027-01-15,25,M,Mazowieckie,duże miasto,12 miesięcy,17,109.35,36.9,1,1,2,4,nie,online,27.0,4,7417.0,1.47,nie,0
+NT4-00594,2027-01-15,39,M,Dolnośląskie,wieś,24 miesiące,32,79.28,40.8,0,0,1,4,tak,online,12.8,6,5433.0,1.46,nie,0
+NT4-00595,2027-01-15,38,K,Wielkopolskie,duże miasto,12 miesięcy,83,129.95,54.3,1,2,0,2,tak,online,1.5,3,13428.0,0.97,nie,0
+NT4-00596,2027-01-15,55,M,Dolnośląskie,wieś,miesięczna,32,123.11,46.0,1,4,0,4,nie,salon,1.0,2,9811.0,1.25,nie,0
+NT4-00597,2027-01-15,59,K,Małopolskie,duże miasto,12 miesięcy,37,119.5,27.1,0,0,1,1,nie,online,16.1,4,4507.0,2.65,nie,0
+NT4-00598,2027-01-15,40,K,Małopolskie,średnie miasto,24 miesiące,9,60.41,43.7,0,1,0,2,nie,partner,2.9,11,7067.0,0.85,nie,0
+NT4-00599,2027-01-15,48,M,Wielkopolskie,średnie miasto,miesięczna,69,132.79,34.8,1,2,2,4,nie,partner,7.1,7,3675.0,3.61,nie,0
+NT4-00600,2027-01-15,47,M,Mazowieckie,małe miasto,24 miesiące,19,94.22,13.3,0,3,1,1,tak,online,21.7,34,15141.0,0.62,nie,0
+NT4-00601,2027-01-15,29,M,Mazowieckie,duże miasto,miesięczna,12,116.18,69.1,1,2,1,4,nie,telefon,9.2,14,4543.0,2.56,tak,1
+NT4-00602,2027-01-15,32,M,Małopolskie,średnie miasto,24 miesiące,11,101.38,13.6,1,0,1,2,nie,telefon,17.4,14,8109.0,1.25,nie,0
+NT4-00603,2027-01-15,37,K,Mazowieckie,duże miasto,12 miesięcy,20,59.16,56.8,0,2,1,2,nie,online,21.7,16,5187.0,1.14,nie,0
+NT4-00604,2027-01-15,54,K,Pomorskie,średnie miasto,miesięczna,29,101.27,41.7,1,2,0,3,nie,salon,0.0,3,3704.0,2.73,nie,0
+NT4-00605,2027-01-15,36,M,Małopolskie,duże miasto,miesięczna,52,160.0,39.7,0,1,0,4,nie,online,21.8,23,6998.0,2.29,nie,0
+NT4-00606,2027-01-15,54,M,Mazowieckie,małe miasto,12 miesięcy,57,123.22,83.0,1,3,0,3,tak,online,8.7,4,5727.0,2.15,nie,0
+NT4-00607,2027-01-15,43,M,Mazowieckie,średnie miasto,miesięczna,15,140.36,48.4,2,1,0,3,nie,online,2.0,21,3423.0,4.1,tak,1
+NT4-00608,2027-01-15,49,K,Mazowieckie,duże miasto,12 miesięcy,98,125.97,70.7,0,3,0,5,tak,telefon,26.8,7,2903.0,4.34,nie,0
+NT4-00609,2027-01-15,57,K,Małopolskie,małe miasto,12 miesięcy,50,42.75,19.3,0,4,1,4,nie,online,22.0,10,9322.0,0.46,nie,0
+NT4-00610,2027-01-15,61,K,Mazowieckie,małe miasto,miesięczna,48,165.67,44.0,0,1,0,3,tak,partner,2.7,4,12059.0,1.37,nie,0
+NT4-00611,2027-01-15,53,K,Dolnośląskie,średnie miasto,24 miesiące,90,128.68,53.4,1,4,2,2,tak,online,6.6,6,4294.0,3.0,tak,1
+NT4-00612,2027-01-15,50,M,Dolnośląskie,duże miasto,miesięczna,30,97.96,55.6,1,1,0,3,nie,telefon,15.2,12,5735.0,1.71,nie,0
+NT4-00613,2027-01-15,24,K,Mazowieckie,duże miasto,24 miesiące,34,95.55,62.2,0,0,0,4,tak,online,15.5,15,6893.0,1.39,nie,0
+NT4-00614,2027-01-15,34,M,Wielkopolskie,wieś,24 miesiące,84,112.57,68.6,0,3,2,3,tak,partner,13.0,5,8858.0,1.27,tak,1
+NT4-00615,2027-01-15,37,K,Pomorskie,średnie miasto,miesięczna,30,82.77,51.0,0,2,0,3,tak,partner,0.0,5,10689.0,0.77,nie,0
+NT4-00616,2027-01-15,21,M,Mazowieckie,średnie miasto,miesięczna,13,101.52,50.4,3,1,0,2,nie,telefon,10.5,3,4246.0,2.39,tak,1
+NT4-00617,2027-01-15,49,K,Pomorskie,średnie miasto,24 miesiące,18,108.21,29.0,0,0,1,4,tak,online,19.9,3,6918.0,1.56,nie,0
+NT4-00618,2027-01-15,52,M,Pomorskie,duże miasto,miesięczna,25,133.07,56.6,0,0,1,5,tak,telefon,11.9,23,3549.0,3.75,nie,0
+NT4-00619,2027-01-15,48,K,Dolnośląskie,średnie miasto,12 miesięcy,11,66.55,43.7,2,2,2,2,nie,partner,17.6,7,11316.0,0.59,tak,1
+NT4-00620,2027-01-15,18,K,Pomorskie,duże miasto,24 miesiące,32,129.94,50.1,1,1,0,3,tak,partner,18.8,1,5375.0,2.42,nie,0
+NT4-00621,2027-01-15,50,M,Małopolskie,średnie miasto,12 miesięcy,16,38.45,71.2,1,2,0,3,tak,online,9.3,16,5603.0,0.69,nie,0
+NT4-00622,2027-01-15,42,M,Dolnośląskie,małe miasto,12 miesięcy,109,93.12,56.4,2,0,0,2,tak,online,22.5,13,6270.0,1.49,tak,1
+NT4-00623,2027-01-15,65,M,Dolnośląskie,średnie miasto,12 miesięcy,51,80.87,49.4,0,4,0,3,tak,partner,3.6,15,5237.0,1.54,nie,0
+NT4-00624,2027-01-15,31,K,Dolnośląskie,duże miasto,12 miesięcy,8,83.85,90.3,0,1,1,3,tak,salon,4.3,27,5280.0,1.59,nie,0
+NT4-00625,2027-01-15,22,inna/nie podano,Mazowieckie,małe miasto,miesięczna,35,77.16,29.8,0,3,2,3,tak,salon,0.0,14,3239.0,2.38,nie,0
+NT4-00626,2027-01-15,49,M,Wielkopolskie,wieś,12 miesięcy,80,67.7,38.1,1,2,4,2,nie,online,27.0,11,9262.0,0.73,nie,0
+NT4-00627,2027-01-15,36,M,Pomorskie,wieś,12 miesięcy,24,68.46,57.3,2,0,1,2,tak,online,14.3,13,5091.0,1.34,nie,0
+NT4-00628,2027-01-15,55,K,Pomorskie,duże miasto,miesięczna,48,106.14,42.0,0,1,1,4,tak,salon,17.6,25,3587.0,2.96,nie,0
+NT4-00629,2027-01-15,34,K,Mazowieckie,średnie miasto,miesięczna,56,117.1,50.5,0,1,0,3,tak,online,6.1,18,5594.0,2.09,nie,0
+NT4-00630,2027-01-15,33,M,Pomorskie,średnie miasto,miesięczna,22,99.09,27.9,0,1,0,4,tak,online,11.5,2,5584.0,1.77,nie,0
+NT4-00631,2027-01-15,23,K,Pomorskie,duże miasto,miesięczna,91,119.42,26.0,2,6,0,2,nie,online,17.6,4,10191.0,1.17,tak,1
+NT4-00632,2027-01-15,34,M,Małopolskie,małe miasto,miesięczna,107,124.41,39.0,0,4,0,2,nie,telefon,9.7,22,4554.0,2.73,tak,1
+NT4-00633,2027-01-15,33,M,Mazowieckie,wieś,12 miesięcy,32,84.98,54.5,0,2,0,3,nie,online,5.1,24,7068.0,1.2,nie,0
+NT4-00634,2027-01-15,46,K,Małopolskie,średnie miasto,12 miesięcy,8,114.26,69.1,0,1,0,5,tak,online,11.4,2,6557.0,1.74,nie,0
+NT4-00635,2027-01-15,21,K,Mazowieckie,małe miasto,miesięczna,5,128.73,23.3,0,2,1,2,tak,online,17.6,9,7086.0,1.82,nie,0
+NT4-00636,2027-01-15,26,M,Mazowieckie,średnie miasto,miesięczna,43,96.23,68.5,0,1,2,1,nie,partner,24.3,4,4603.0,2.09,nie,0
+NT4-00637,2027-01-15,21,M,Pomorskie,średnie miasto,12 miesięcy,18,89.72,80.9,0,5,0,5,nie,online,11.6,1,10919.0,0.82,nie,0
+NT4-00638,2027-01-15,20,M,Małopolskie,duże miasto,12 miesięcy,83,50.93,31.8,2,2,1,3,tak,online,11.0,4,13406.0,0.38,nie,0
+NT4-00639,2027-01-15,40,M,Dolnośląskie,małe miasto,24 miesiące,2,93.46,61.8,0,1,1,5,tak,online,21.6,19,8763.0,1.07,nie,0
+NT4-00640,2027-01-15,40,M,Mazowieckie,małe miasto,24 miesiące,43,119.24,70.7,1,2,0,3,tak,partner,9.3,1,7238.0,1.65,nie,0
+NT4-00641,2027-01-15,48,M,Wielkopolskie,wieś,miesięczna,32,80.89,41.8,0,2,0,5,tak,online,30.5,6,12996.0,0.62,nie,0
+NT4-00642,2027-01-15,26,M,Dolnośląskie,wieś,24 miesiące,12,45.96,50.1,2,0,2,3,nie,telefon,1.6,15,3747.0,1.23,nie,0
+NT4-00643,2027-01-15,37,K,Małopolskie,duże miasto,miesięczna,1,113.87,32.2,0,3,0,4,tak,online,19.3,49,10832.0,1.05,tak,1
+NT4-00644,2027-01-15,58,K,Mazowieckie,małe miasto,24 miesiące,31,90.71,71.6,0,3,0,3,tak,online,4.5,7,6749.0,1.34,nie,0
+NT4-00645,2027-01-15,45,K,Śląskie,duże miasto,12 miesięcy,13,123.75,21.7,1,2,0,4,tak,salon,3.6,27,7458.0,1.66,tak,1
+NT4-00646,2027-01-15,37,M,Śląskie,średnie miasto,miesięczna,19,106.6,31.2,0,1,0,2,tak,online,8.2,2,4851.0,2.2,nie,0
+NT4-00647,2027-01-15,30,K,Mazowieckie,duże miasto,miesięczna,9,136.89,25.4,1,0,1,3,nie,partner,14.4,8,12861.0,1.06,nie,0
+NT4-00648,2027-01-15,51,K,Mazowieckie,duże miasto,miesięczna,12,107.0,75.2,1,4,1,4,tak,online,1.6,19,9981.0,1.07,nie,0
+NT4-00649,2027-01-15,36,M,Pomorskie,wieś,12 miesięcy,120,121.34,64.0,1,1,1,5,tak,telefon,14.5,11,13175.0,0.92,nie,0
+NT4-00650,2027-01-15,55,M,Śląskie,duże miasto,12 miesięcy,53,134.58,59.5,0,3,0,5,tak,salon,18.7,4,7727.0,1.74,nie,0
+NT4-00651,2027-01-15,50,M,Wielkopolskie,średnie miasto,12 miesięcy,83,94.71,34.0,0,1,1,5,tak,partner,9.7,15,5333.0,1.78,nie,0
+NT4-00652,2027-01-15,63,M,Wielkopolskie,duże miasto,24 miesiące,37,94.4,79.6,1,0,0,4,nie,salon,19.9,4,6300.0,1.5,nie,0
+NT4-00653,2027-01-15,46,K,Śląskie,średnie miasto,12 miesięcy,16,35.0,17.3,0,0,0,4,nie,online,24.7,3,8094.0,0.43,nie,0
+NT4-00654,2027-01-15,31,K,Dolnośląskie,średnie miasto,miesięczna,82,81.0,47.1,2,0,0,2,tak,online,7.1,6,7430.0,1.09,nie,0
+NT4-00655,2027-01-15,49,K,Wielkopolskie,duże miasto,12 miesięcy,44,104.04,53.5,0,2,0,4,tak,online,6.9,29,2500.0,4.16,nie,0
+NT4-00656,2027-01-15,40,K,Małopolskie,duże miasto,24 miesiące,16,44.74,87.3,1,4,0,2,nie,partner,19.0,11,4304.0,1.04,nie,0
+NT4-00657,2027-01-15,25,M,Mazowieckie,średnie miasto,miesięczna,75,92.17,25.7,0,2,0,4,nie,telefon,19.7,1,7240.0,1.27,nie,0
+NT4-00658,2027-01-15,36,K,Śląskie,wieś,miesięczna,58,49.17,56.5,1,0,1,3,nie,salon,16.6,3,9551.0,0.51,nie,0
+NT4-00659,2027-01-15,41,M,Śląskie,małe miasto,miesięczna,25,123.21,62.5,1,2,1,5,tak,salon,0.8,50,4612.0,2.67,nie,0
+NT4-00660,2027-01-15,60,K,Dolnośląskie,wieś,12 miesięcy,23,105.43,46.4,1,2,1,3,nie,salon,21.2,20,7252.0,1.45,nie,0
+NT4-00661,2027-01-15,59,K,Małopolskie,średnie miasto,miesięczna,36,123.56,48.2,0,1,1,5,nie,online,0.9,23,2905.0,4.25,tak,1
+NT4-00662,2027-01-15,57,M,Mazowieckie,średnie miasto,miesięczna,101,127.4,62.5,0,3,0,2,tak,salon,22.0,17,4063.0,3.14,nie,0
+NT4-00663,2027-01-15,67,K,Dolnośląskie,średnie miasto,24 miesiące,55,58.45,42.2,0,3,1,3,tak,salon,14.8,10,4911.0,1.19,nie,0
+NT4-00664,2027-01-15,55,M,Śląskie,małe miasto,12 miesięcy,7,54.37,54.9,3,4,1,3,tak,online,19.0,2,18330.0,0.3,nie,0
+NT4-00665,2027-01-15,28,M,Mazowieckie,małe miasto,24 miesiące,25,76.65,28.8,0,2,1,4,tak,online,20.0,5,6037.0,1.27,nie,0
+NT4-00666,2027-01-15,56,M,Mazowieckie,duże miasto,12 miesięcy,16,68.03,10.2,0,3,0,3,tak,online,20.7,5,4755.0,1.43,nie,0
+NT4-00667,2027-01-15,25,K,Małopolskie,średnie miasto,12 miesięcy,22,108.53,73.0,1,2,0,3,tak,online,0.0,26,10626.0,1.02,nie,0
+NT4-00668,2027-01-15,44,M,Mazowieckie,małe miasto,12 miesięcy,42,99.75,13.3,1,5,1,2,nie,partner,4.7,3,4369.0,2.28,tak,1
+NT4-00669,2027-01-15,34,K,Dolnośląskie,małe miasto,24 miesiące,19,60.09,55.0,2,2,0,3,tak,online,18.4,12,10114.0,0.59,nie,0
+NT4-00670,2027-01-15,63,K,Pomorskie,duże miasto,12 miesięcy,46,142.33,47.5,0,1,0,2,tak,partner,18.6,3,16462.0,0.86,nie,0
+NT4-00671,2027-01-15,41,M,Dolnośląskie,duże miasto,24 miesiące,36,97.2,43.9,1,1,0,3,tak,online,3.0,14,10406.0,0.93,nie,0
+NT4-00672,2027-01-15,47,K,Mazowieckie,duże miasto,24 miesiące,40,61.19,69.1,1,3,0,1,tak,online,5.3,0,14889.0,0.41,nie,0
+NT4-00673,2027-01-15,47,M,Dolnośląskie,duże miasto,miesięczna,7,97.64,37.0,1,2,0,3,tak,partner,25.2,18,8436.0,1.16,tak,1
+NT4-00674,2027-01-15,57,M,Mazowieckie,duże miasto,24 miesiące,30,90.9,49.3,2,0,1,4,nie,salon,18.1,15,5987.0,1.52,nie,0
+NT4-00675,2027-01-15,23,K,Małopolskie,średnie miasto,miesięczna,18,79.72,45.2,0,1,1,3,tak,online,16.3,14,6877.0,1.16,nie,0
+NT4-00676,2027-01-15,32,M,Pomorskie,duże miasto,miesięczna,69,93.87,22.4,1,0,0,5,tak,online,0.0,2,3535.0,2.66,nie,0
+NT4-00677,2027-01-15,52,inna/nie podano,Mazowieckie,średnie miasto,miesięczna,12,54.13,84.2,0,1,1,2,tak,salon,13.1,25,6162.0,0.88,nie,0
+NT4-00678,2027-01-15,36,inna/nie podano,Małopolskie,średnie miasto,miesięczna,25,81.42,24.4,0,4,0,2,nie,salon,18.1,1,8916.0,0.91,nie,0
+NT4-00679,2027-01-15,18,K,Wielkopolskie,wieś,miesięczna,13,142.42,44.4,3,1,2,4,tak,partner,11.5,13,9671.0,1.47,tak,1
+NT4-00680,2027-01-15,72,K,Małopolskie,średnie miasto,12 miesięcy,26,87.23,28.2,0,4,2,3,tak,online,1.2,16,7323.0,1.19,nie,0
+NT4-00681,2027-01-15,18,K,Mazowieckie,średnie miasto,miesięczna,67,131.9,30.8,1,4,0,3,nie,online,0.0,2,5171.0,2.55,nie,0
+NT4-00682,2027-01-15,37,K,Wielkopolskie,średnie miasto,miesięczna,46,77.58,37.9,0,2,3,3,tak,partner,3.5,6,4415.0,1.76,nie,0
+NT4-00683,2027-01-15,57,M,Śląskie,średnie miasto,24 miesiące,37,105.24,51.6,0,1,0,3,tak,online,4.7,7,5249.0,2.0,nie,0
+NT4-00684,2027-01-15,43,K,Mazowieckie,duże miasto,miesięczna,55,94.89,54.9,1,2,1,4,nie,salon,0.0,13,7344.0,1.29,nie,0
+NT4-00685,2027-01-15,19,M,Mazowieckie,średnie miasto,12 miesięcy,43,157.27,11.2,1,0,0,4,tak,online,17.1,2,13175.0,1.19,nie,0
+NT4-00686,2027-01-15,41,K,Śląskie,duże miasto,12 miesięcy,15,119.97,55.6,1,3,2,2,tak,partner,16.0,20,8179.0,1.47,tak,1
+NT4-00687,2027-01-15,30,M,Dolnośląskie,duże miasto,miesięczna,59,92.9,34.4,2,3,0,4,nie,salon,16.3,9,4144.0,2.24,tak,1
+NT4-00688,2027-01-15,36,M,Dolnośląskie,duże miasto,12 miesięcy,36,112.54,14.1,2,0,0,3,nie,salon,6.0,4,4734.0,2.38,tak,1
+NT4-00689,2027-01-15,38,M,Dolnośląskie,średnie miasto,24 miesiące,20,64.79,66.4,0,1,0,3,tak,partner,3.0,34,2820.0,2.3,nie,0
+NT4-00690,2027-01-15,50,M,Mazowieckie,duże miasto,12 miesięcy,50,39.86,39.3,0,1,2,5,tak,telefon,11.6,23,5892.0,0.68,nie,0
+NT4-00691,2027-01-15,31,M,Śląskie,wieś,miesięczna,30,107.9,35.1,2,2,2,3,nie,telefon,11.2,17,3910.0,2.76,tak,1
+NT4-00692,2027-01-15,20,K,Mazowieckie,małe miasto,miesięczna,120,108.27,49.2,1,3,0,3,tak,online,0.0,16,7520.0,1.44,nie,0
+NT4-00693,2027-01-15,34,M,Mazowieckie,małe miasto,12 miesięcy,50,45.63,59.0,1,2,2,3,tak,telefon,32.8,15,7327.0,0.62,nie,0
+NT4-00694,2027-01-15,53,K,Pomorskie,małe miasto,12 miesięcy,67,126.02,63.1,1,1,1,3,tak,salon,6.9,10,5674.0,2.22,nie,0
+NT4-00695,2027-01-15,52,M,Małopolskie,średnie miasto,12 miesięcy,31,97.66,69.8,1,3,0,3,tak,salon,1.5,6,6965.0,1.4,nie,0
+NT4-00696,2027-01-15,33,M,Śląskie,duże miasto,miesięczna,81,108.16,46.0,0,1,0,4,tak,telefon,7.8,16,8325.0,1.3,nie,0
+NT4-00697,2027-01-15,49,M,Pomorskie,duże miasto,miesięczna,17,128.89,38.3,0,2,0,3,tak,online,18.1,0,7727.0,1.67,nie,0
+NT4-00698,2027-01-15,50,K,Śląskie,duże miasto,12 miesięcy,46,102.7,62.8,0,3,1,2,tak,partner,15.1,6,8347.0,1.23,nie,0
+NT4-00699,2027-01-15,48,K,Śląskie,średnie miasto,miesięczna,55,113.28,67.8,0,0,0,5,tak,partner,0.0,30,4917.0,2.3,nie,0
+NT4-00700,2027-01-15,31,M,Małopolskie,średnie miasto,miesięczna,27,118.66,62.2,1,2,0,2,tak,online,0.2,20,8355.0,1.42,nie,0
+NT4-00701,2027-01-15,48,K,Wielkopolskie,duże miasto,12 miesięcy,30,103.6,28.2,0,0,1,2,tak,partner,2.4,6,4430.0,2.34,tak,1
+NT4-00702,2027-01-15,40,K,Małopolskie,duże miasto,24 miesiące,23,128.55,81.2,0,2,0,3,tak,online,17.4,16,4885.0,2.63,nie,0
+NT4-00703,2027-01-15,39,K,Śląskie,wieś,24 miesiące,9,93.35,23.3,0,3,1,2,nie,online,17.2,4,6949.0,1.34,nie,0
+NT4-00704,2027-01-15,49,M,Śląskie,małe miasto,miesięczna,40,104.07,54.3,0,0,0,5,tak,online,7.3,7,4602.0,2.26,nie,0
+NT4-00705,2027-01-15,41,K,Dolnośląskie,duże miasto,12 miesięcy,120,100.62,44.8,1,1,1,5,nie,online,19.4,15,4814.0,2.09,nie,0
+NT4-00706,2027-01-15,47,M,Dolnośląskie,wieś,miesięczna,61,116.01,2.0,0,4,2,2,tak,online,11.5,6,10394.0,1.12,tak,1
+NT4-00707,2027-01-15,47,K,Dolnośląskie,średnie miasto,12 miesięcy,58,132.75,33.3,0,6,0,2,nie,partner,0.0,0,8711.0,1.52,nie,0
+NT4-00708,2027-01-15,36,M,Małopolskie,duże miasto,12 miesięcy,17,90.09,34.8,0,2,0,3,tak,partner,8.0,22,9467.0,0.95,nie,0
+NT4-00709,2027-01-15,34,M,Pomorskie,wieś,24 miesiące,9,72.61,33.4,0,0,0,5,tak,online,21.2,21,6387.0,1.14,nie,0
+NT4-00710,2027-01-15,42,K,Śląskie,duże miasto,miesięczna,46,116.51,33.5,2,0,1,3,nie,online,18.6,5,7049.0,1.65,nie,0
+NT4-00711,2027-01-15,68,M,Dolnośląskie,duże miasto,miesięczna,25,150.76,45.7,1,0,1,5,tak,partner,18.6,10,6578.0,2.29,nie,0
+NT4-00712,2027-01-15,57,K,Śląskie,duże miasto,miesięczna,33,129.14,6.7,0,3,1,3,tak,online,8.0,9,4240.0,3.05,tak,1
+NT4-00713,2027-01-15,51,K,Dolnośląskie,duże miasto,12 miesięcy,47,90.13,78.5,1,0,1,4,tak,salon,11.3,8,10013.0,0.9,nie,0
+NT4-00714,2027-01-15,44,M,Śląskie,średnie miasto,miesięczna,38,80.32,51.5,2,1,1,3,nie,online,5.3,2,9678.0,0.83,nie,0
+NT4-00715,2027-01-15,52,M,Śląskie,małe miasto,miesięczna,63,100.39,42.0,0,1,0,3,nie,online,0.0,10,4143.0,2.42,nie,0
+NT4-00716,2027-01-15,38,K,Mazowieckie,małe miasto,24 miesiące,83,111.1,28.7,0,2,0,4,nie,online,0.0,15,5640.0,1.97,tak,1
+NT4-00717,2027-01-15,51,M,Dolnośląskie,duże miasto,24 miesiące,7,87.78,32.6,0,5,0,5,nie,online,24.2,2,17236.0,0.51,nie,0
+NT4-00718,2027-01-15,40,M,Pomorskie,średnie miasto,12 miesięcy,60,70.21,68.1,1,2,2,2,nie,online,11.7,36,7019.0,1.0,nie,0
+NT4-00719,2027-01-15,47,K,Pomorskie,duże miasto,24 miesiące,19,133.14,34.1,0,2,1,3,tak,online,9.9,28,8747.0,1.52,tak,1
+NT4-00720,2027-01-15,29,K,Małopolskie,wieś,24 miesiące,37,95.87,28.9,0,1,0,5,tak,partner,0.0,21,6441.0,1.49,nie,0
+NT4-00721,2027-01-15,47,K,Małopolskie,duże miasto,24 miesiące,64,123.31,2.0,0,0,0,4,tak,partner,16.2,2,3665.0,3.36,nie,0
+NT4-00722,2027-01-15,49,M,Wielkopolskie,wieś,miesięczna,21,87.31,33.2,0,1,1,3,tak,online,27.8,3,5840.0,1.5,nie,0
+NT4-00723,2027-01-15,51,M,Wielkopolskie,średnie miasto,miesięczna,16,70.12,53.5,0,0,0,3,tak,online,16.1,9,7373.0,0.95,nie,0
+NT4-00724,2027-01-15,24,M,Wielkopolskie,duże miasto,12 miesięcy,21,80.07,39.1,2,1,0,5,tak,online,27.7,9,3448.0,2.32,nie,0
+NT4-00725,2027-01-15,26,K,Wielkopolskie,małe miasto,12 miesięcy,31,94.34,60.5,1,0,1,5,nie,partner,26.6,2,8314.0,1.13,nie,0
+NT4-00726,2027-01-15,67,K,Mazowieckie,średnie miasto,24 miesiące,14,66.35,67.5,0,2,0,2,nie,online,9.4,5,4761.0,1.39,nie,0
+NT4-00727,2027-01-15,59,M,Wielkopolskie,duże miasto,miesięczna,110,91.75,67.2,1,0,1,3,nie,telefon,3.8,12,6216.0,1.48,tak,1
+NT4-00728,2027-01-15,43,K,Pomorskie,średnie miasto,miesięczna,42,96.76,59.4,1,1,0,3,tak,telefon,12.5,44,6791.0,1.42,tak,1
+NT4-00729,2027-01-15,32,M,Dolnośląskie,średnie miasto,miesięczna,33,138.46,71.8,0,0,0,2,tak,partner,2.4,33,9250.0,1.5,tak,1
+NT4-00730,2027-01-15,29,K,Dolnośląskie,średnie miasto,12 miesięcy,48,70.44,30.0,0,1,0,2,tak,online,20.0,3,4951.0,1.42,nie,0
+NT4-00731,2027-01-15,24,M,Małopolskie,średnie miasto,miesięczna,75,81.88,88.4,1,1,0,5,nie,telefon,9.2,5,9351.0,0.88,nie,0
+NT4-00732,2027-01-15,39,M,Dolnośląskie,wieś,12 miesięcy,17,118.92,59.0,1,4,0,3,nie,salon,18.7,55,4839.0,2.46,nie,0
+NT4-00733,2027-01-15,43,M,Śląskie,średnie miasto,miesięczna,27,95.63,79.9,0,2,0,4,tak,online,0.0,15,5622.0,1.7,tak,1
+NT4-00734,2027-01-15,23,M,Mazowieckie,duże miasto,miesięczna,22,118.1,64.2,0,1,1,4,tak,salon,22.2,4,6799.0,1.74,nie,0
+NT4-00735,2027-01-15,48,K,Wielkopolskie,małe miasto,12 miesięcy,86,77.28,59.7,1,1,2,2,tak,online,0.0,20,20807.0,0.37,nie,0
+NT4-00736,2027-01-15,18,inna/nie podano,Wielkopolskie,małe miasto,miesięczna,27,57.1,88.1,0,1,0,4,tak,salon,8.8,3,7071.0,0.81,nie,0
+NT4-00737,2027-01-15,42,K,Małopolskie,wieś,12 miesięcy,8,148.3,53.2,2,4,0,5,tak,salon,9.0,4,6606.0,2.24,tak,1
+NT4-00738,2027-01-15,37,K,Dolnośląskie,małe miasto,miesięczna,41,66.63,70.9,2,3,1,5,nie,online,10.2,14,6952.0,0.96,nie,0
+NT4-00739,2027-01-15,57,K,Pomorskie,duże miasto,12 miesięcy,25,75.75,12.7,0,2,2,4,tak,partner,26.3,21,4111.0,1.84,nie,0
+NT4-00740,2027-01-15,51,M,Śląskie,duże miasto,miesięczna,61,126.88,81.2,1,3,0,5,tak,partner,0.0,3,3426.0,3.7,nie,0
+NT4-00741,2027-01-15,36,M,Mazowieckie,średnie miasto,miesięczna,10,118.49,61.4,0,0,0,3,tak,partner,11.7,24,5423.0,2.18,tak,1
+NT4-00742,2027-01-15,40,M,Małopolskie,duże miasto,miesięczna,17,121.7,83.6,0,1,0,5,tak,online,4.2,9,7599.0,1.6,nie,0
+NT4-00743,2027-01-15,55,M,Dolnośląskie,duże miasto,12 miesięcy,93,78.03,57.6,1,1,3,2,nie,online,1.5,8,7444.0,1.05,tak,1
+NT4-00744,2027-01-15,60,M,Mazowieckie,wieś,12 miesięcy,80,70.56,42.8,0,1,0,5,nie,salon,29.4,7,7178.0,0.98,nie,0
+NT4-00745,2027-01-15,33,M,Dolnośląskie,duże miasto,12 miesięcy,31,135.06,48.4,0,5,0,3,tak,salon,9.8,22,5949.0,2.27,tak,1
+NT4-00746,2027-01-15,57,K,Śląskie,małe miasto,12 miesięcy,45,72.79,64.2,2,2,2,3,nie,online,0.0,6,6408.0,1.14,nie,0
+NT4-00747,2027-01-15,56,M,Dolnośląskie,wieś,12 miesięcy,25,87.63,53.0,0,1,1,3,nie,online,15.1,9,7521.0,1.17,nie,0
+NT4-00748,2027-01-15,52,M,Małopolskie,małe miasto,miesięczna,17,102.72,51.8,0,2,0,4,nie,online,20.5,15,11184.0,0.92,nie,0
+NT4-00749,2027-01-15,29,K,Dolnośląskie,wieś,24 miesiące,32,127.3,33.3,2,1,0,3,nie,salon,10.4,2,9060.0,1.41,nie,0
+NT4-00750,2027-01-15,30,M,Mazowieckie,małe miasto,12 miesięcy,46,70.65,58.5,0,3,0,3,tak,online,6.5,16,6591.0,1.07,nie,0
+NT4-00751,2027-01-15,49,K,Pomorskie,wieś,12 miesięcy,37,95.66,69.7,0,2,0,2,tak,salon,20.0,13,4209.0,2.27,nie,0
+NT4-00752,2027-01-15,57,M,Śląskie,duże miasto,12 miesięcy,68,130.79,51.2,2,2,0,3,nie,partner,23.4,6,8203.0,1.59,nie,0
+NT4-00753,2027-01-15,30,K,Dolnośląskie,średnie miasto,24 miesiące,52,141.36,70.6,0,2,0,4,tak,salon,25.0,4,12521.0,1.13,nie,0
+NT4-00754,2027-01-15,50,K,Pomorskie,duże miasto,miesięczna,30,112.24,59.7,0,3,2,4,nie,telefon,5.0,16,4942.0,2.27,tak,1
+NT4-00755,2027-01-15,21,K,Pomorskie,duże miasto,12 miesięcy,45,115.49,36.2,2,1,1,3,tak,online,10.5,7,6887.0,1.68,nie,0
+NT4-00756,2027-01-15,47,K,Dolnośląskie,duże miasto,12 miesięcy,41,87.77,54.0,2,2,2,3,nie,online,1.1,15,4152.0,2.11,nie,0
+NT4-00757,2027-01-15,25,K,Małopolskie,małe miasto,12 miesięcy,8,111.69,61.4,0,1,0,3,nie,online,2.1,18,6073.0,1.84,nie,0
+NT4-00758,2027-01-15,48,K,Mazowieckie,duże miasto,24 miesiące,15,107.39,40.9,1,0,0,3,tak,online,19.2,2,5225.0,2.06,nie,0
+NT4-00759,2027-01-15,52,M,Małopolskie,średnie miasto,24 miesiące,28,70.29,44.3,0,0,0,2,nie,online,18.0,10,4086.0,1.72,nie,0
+NT4-00760,2027-01-15,54,K,Małopolskie,małe miasto,miesięczna,77,141.2,65.9,1,0,0,3,nie,online,20.3,2,5473.0,2.58,nie,0
+NT4-00761,2027-01-15,62,K,Dolnośląskie,duże miasto,12 miesięcy,11,52.58,50.5,2,1,0,3,nie,partner,7.4,5,11238.0,0.47,nie,0
+NT4-00762,2027-01-15,54,inna/nie podano,Mazowieckie,duże miasto,miesięczna,38,106.63,48.2,1,3,0,4,tak,partner,12.4,3,9621.0,1.11,tak,1
+NT4-00763,2027-01-15,61,K,Dolnośląskie,małe miasto,miesięczna,79,102.43,49.4,0,2,1,3,tak,salon,8.4,4,10087.0,1.02,nie,0
+NT4-00764,2027-01-15,27,K,Mazowieckie,małe miasto,miesięczna,46,55.68,85.7,0,3,0,3,tak,partner,19.9,3,8404.0,0.66,nie,0
+NT4-00765,2027-01-15,38,K,Wielkopolskie,duże miasto,miesięczna,87,74.56,44.7,1,2,1,2,tak,partner,10.9,6,6293.0,1.18,nie,0
+NT4-00766,2027-01-15,46,M,Wielkopolskie,duże miasto,12 miesięcy,90,85.06,20.9,0,3,1,4,tak,online,17.6,14,5318.0,1.6,nie,0
+NT4-00767,2027-01-15,40,M,Małopolskie,małe miasto,12 miesięcy,120,52.83,51.3,1,2,0,3,nie,salon,1.3,2,10302.0,0.51,nie,0
+NT4-00768,2027-01-15,18,K,Małopolskie,duże miasto,12 miesięcy,30,119.28,57.7,2,0,1,3,nie,online,26.7,5,5088.0,2.34,nie,0
+NT4-00769,2027-01-15,32,K,Śląskie,duże miasto,miesięczna,54,70.22,58.8,0,2,1,3,tak,salon,15.6,7,6576.0,1.07,tak,1
+NT4-00770,2027-01-15,18,M,Pomorskie,średnie miasto,miesięczna,35,114.03,39.8,0,1,0,5,tak,telefon,12.5,12,5852.0,1.95,nie,0
+NT4-00771,2027-01-15,71,M,Śląskie,małe miasto,12 miesięcy,32,108.45,32.1,1,1,0,3,nie,online,2.1,1,4723.0,2.3,nie,0
+NT4-00772,2027-01-15,44,K,Śląskie,wieś,miesięczna,18,57.54,66.5,0,0,0,3,tak,salon,16.3,1,12184.0,0.47,nie,0
+NT4-00773,2027-01-15,22,K,Śląskie,małe miasto,12 miesięcy,35,55.55,57.6,3,3,2,4,nie,online,12.4,6,11806.0,0.47,nie,0
+NT4-00774,2027-01-15,33,K,Wielkopolskie,duże miasto,miesięczna,103,128.78,14.2,0,1,2,1,tak,partner,24.9,8,6884.0,1.87,nie,0
+NT4-00775,2027-01-15,31,M,Pomorskie,małe miasto,12 miesięcy,63,75.63,11.0,0,4,0,3,nie,online,21.9,15,4504.0,1.68,nie,0
+NT4-00776,2027-01-15,26,M,Dolnośląskie,średnie miasto,12 miesięcy,45,56.34,57.8,0,2,0,3,nie,salon,17.3,12,6997.0,0.81,nie,0
+NT4-00777,2027-01-15,59,inna/nie podano,Śląskie,średnie miasto,24 miesiące,95,111.53,15.8,0,3,1,5,nie,salon,17.6,40,3776.0,2.95,nie,0
+NT4-00778,2027-01-15,32,K,Śląskie,średnie miasto,12 miesięcy,66,94.26,52.3,1,2,0,2,nie,online,22.6,5,6679.0,1.41,nie,0
+NT4-00779,2027-01-15,37,M,Dolnośląskie,małe miasto,miesięczna,32,136.36,42.6,0,2,1,4,tak,online,2.0,4,3767.0,3.62,nie,0
+NT4-00780,2027-01-15,52,K,Pomorskie,duże miasto,12 miesięcy,119,114.33,72.7,0,3,1,4,tak,online,20.3,5,11177.0,1.02,tak,1
+NT4-00781,2027-01-15,48,M,Pomorskie,średnie miasto,24 miesiące,15,40.31,60.6,1,2,0,3,tak,telefon,2.4,18,2990.0,1.35,tak,1
+NT4-00782,2027-01-15,78,M,Wielkopolskie,duże miasto,12 miesięcy,43,116.97,55.9,2,0,1,4,nie,salon,19.1,30,5873.0,1.99,nie,0
+NT4-00783,2027-01-15,37,K,Małopolskie,duże miasto,24 miesiące,44,128.01,87.1,1,0,0,4,nie,online,14.8,3,4473.0,2.86,nie,0
+NT4-00784,2027-01-15,51,M,Śląskie,duże miasto,24 miesiące,35,112.15,65.7,1,2,0,3,tak,online,20.6,5,7409.0,1.51,nie,0
+NT4-00785,2027-01-15,47,K,Małopolskie,duże miasto,12 miesięcy,40,71.7,63.1,1,3,0,5,tak,online,8.3,24,7386.0,0.97,nie,0
+NT4-00786,2027-01-15,51,M,Pomorskie,duże miasto,24 miesiące,16,71.08,102.5,0,2,1,1,nie,online,2.8,13,10078.0,0.71,nie,0
+NT4-00787,2027-01-15,45,M,Wielkopolskie,duże miasto,miesięczna,40,132.93,2.0,1,2,1,3,nie,online,11.3,13,9617.0,1.38,nie,0
+NT4-00788,2027-01-15,47,M,Mazowieckie,małe miasto,12 miesięcy,109,96.18,57.4,2,2,0,3,tak,online,10.1,15,4487.0,2.14,nie,0
+NT4-00789,2027-01-15,40,inna/nie podano,Mazowieckie,średnie miasto,12 miesięcy,8,35.0,37.3,0,1,0,3,nie,salon,19.8,7,6402.0,0.55,nie,0
+NT4-00790,2027-01-15,27,K,Mazowieckie,duże miasto,miesięczna,51,88.91,33.6,1,5,0,5,nie,online,7.6,14,6933.0,1.28,nie,0
+NT4-00791,2027-01-15,62,K,Wielkopolskie,małe miasto,miesięczna,46,83.59,38.7,0,2,1,3,nie,partner,9.2,5,4396.0,1.9,nie,0
+NT4-00792,2027-01-15,52,M,Mazowieckie,małe miasto,miesięczna,24,75.84,47.3,2,1,0,2,nie,online,0.0,63,12081.0,0.63,tak,1
+NT4-00793,2027-01-15,18,K,Mazowieckie,małe miasto,12 miesięcy,32,67.64,56.4,0,4,0,2,tak,online,4.5,9,8931.0,0.76,tak,1
+NT4-00794,2027-01-15,46,K,Mazowieckie,duże miasto,miesięczna,25,85.53,52.8,1,4,1,3,nie,partner,6.0,31,3838.0,2.23,tak,1
+NT4-00795,2027-01-15,36,K,Mazowieckie,średnie miasto,miesięczna,91,128.42,47.5,1,0,0,3,tak,partner,24.8,11,7347.0,1.75,nie,0
+NT4-00796,2027-01-15,44,M,Mazowieckie,małe miasto,miesięczna,85,112.81,50.1,0,3,1,3,tak,online,10.1,19,5830.0,1.93,nie,0
+NT4-00797,2027-01-15,44,M,Śląskie,duże miasto,24 miesiące,53,60.16,32.1,0,0,1,3,nie,salon,1.6,5,8484.0,0.71,nie,0
+NT4-00798,2027-01-15,38,K,Pomorskie,średnie miasto,24 miesiące,18,97.43,81.7,2,1,0,3,nie,salon,21.4,11,12689.0,0.77,nie,0
+NT4-00799,2027-01-15,44,M,Wielkopolskie,duże miasto,miesięczna,55,114.99,61.2,1,1,1,3,tak,online,26.0,11,3295.0,3.49,tak,1
+NT4-00800,2027-01-15,41,K,Śląskie,duże miasto,24 miesiące,25,80.71,53.6,0,1,0,5,tak,salon,23.2,88,5013.0,1.61,nie,0
+NT4-00801,2027-01-15,42,M,Dolnośląskie,średnie miasto,12 miesięcy,46,70.3,60.8,1,4,0,3,nie,online,27.3,1,13535.0,0.52,nie,0
+NT4-00802,2027-01-15,58,M,Śląskie,średnie miasto,12 miesięcy,13,67.02,21.1,0,2,0,5,nie,online,6.1,3,10542.0,0.64,nie,0
+NT4-00803,2027-01-15,18,K,Dolnośląskie,duże miasto,12 miesięcy,27,101.55,49.1,0,0,1,3,tak,online,4.6,5,9079.0,1.12,nie,0
+NT4-00804,2027-01-15,37,K,Śląskie,średnie miasto,24 miesiące,92,99.06,24.4,0,1,1,3,tak,salon,12.4,4,4010.0,2.47,nie,0
+NT4-00805,2027-01-15,57,M,Śląskie,duże miasto,12 miesięcy,59,119.08,47.7,1,1,0,3,tak,partner,3.0,14,5080.0,2.34,nie,0
+NT4-00806,2027-01-15,30,M,Małopolskie,wieś,miesięczna,91,141.46,30.3,2,1,0,5,nie,telefon,11.8,23,3566.0,3.97,nie,0
+NT4-00807,2027-01-15,45,K,Mazowieckie,duże miasto,miesięczna,39,114.02,34.9,2,3,0,2,nie,online,8.9,11,9283.0,1.23,nie,0
+NT4-00808,2027-01-15,25,K,Dolnośląskie,małe miasto,24 miesiące,101,100.25,16.1,3,1,0,4,tak,salon,18.7,1,13820.0,0.73,nie,0
+NT4-00809,2027-01-15,52,K,Śląskie,duże miasto,12 miesięcy,43,107.85,33.9,1,1,0,4,tak,online,22.7,0,6437.0,1.68,nie,0
+NT4-00810,2027-01-15,18,M,Wielkopolskie,małe miasto,miesięczna,17,70.88,16.7,0,3,0,4,tak,online,0.0,31,9474.0,0.75,nie,0
+NT4-00811,2027-01-15,37,K,Dolnośląskie,duże miasto,12 miesięcy,13,75.32,51.8,2,1,0,2,nie,online,21.5,12,7344.0,1.03,nie,0
+NT4-00812,2027-01-15,38,M,Mazowieckie,średnie miasto,24 miesiące,75,118.66,62.3,0,5,0,5,tak,online,27.9,5,6873.0,1.73,nie,0
+NT4-00813,2027-01-15,41,M,Śląskie,średnie miasto,miesięczna,35,109.95,69.3,0,0,1,2,nie,online,16.6,29,8762.0,1.25,nie,0
+NT4-00814,2027-01-15,18,K,Małopolskie,duże miasto,miesięczna,27,117.63,39.0,2,3,1,4,tak,online,0.0,5,7532.0,1.56,tak,1
+NT4-00815,2027-01-15,37,inna/nie podano,Mazowieckie,wieś,12 miesięcy,46,55.73,64.0,1,2,1,5,nie,salon,0.0,34,5371.0,1.04,nie,0
+NT4-00816,2027-01-15,44,K,Śląskie,duże miasto,12 miesięcy,63,144.18,80.3,0,2,0,2,nie,telefon,22.0,7,2939.0,4.91,nie,0
+NT4-00817,2027-01-15,39,K,Śląskie,średnie miasto,miesięczna,73,126.66,36.1,0,1,0,2,nie,salon,14.3,10,5462.0,2.32,nie,0
+NT4-00818,2027-01-15,54,M,Śląskie,duże miasto,miesięczna,110,106.01,16.7,1,0,1,3,nie,online,8.5,7,9200.0,1.15,nie,0
+NT4-00819,2027-01-15,55,K,Dolnośląskie,duże miasto,miesięczna,58,92.59,29.2,1,3,1,2,nie,online,0.0,4,3714.0,2.49,nie,0
+NT4-00820,2027-01-15,52,M,Małopolskie,średnie miasto,miesięczna,26,42.84,83.5,0,2,0,4,tak,telefon,6.8,3,5543.0,0.77,nie,0
+NT4-00821,2027-01-15,46,K,Mazowieckie,średnie miasto,12 miesięcy,18,109.25,73.5,2,2,0,4,nie,online,5.7,0,6381.0,1.71,nie,0
+NT4-00822,2027-01-15,27,M,Wielkopolskie,wieś,24 miesiące,26,113.69,74.1,2,1,1,4,tak,online,0.0,8,8137.0,1.4,nie,0
+NT4-00823,2027-01-15,41,inna/nie podano,Mazowieckie,małe miasto,miesięczna,24,72.43,87.9,1,1,1,4,nie,online,11.2,20,11937.0,0.61,nie,0
+NT4-00824,2027-01-15,58,K,Wielkopolskie,duże miasto,miesięczna,45,98.07,47.0,1,5,0,5,nie,online,23.0,5,8741.0,1.12,nie,0
+NT4-00825,2027-01-15,41,M,Dolnośląskie,małe miasto,miesięczna,58,163.38,31.9,1,1,1,3,nie,online,8.8,5,8222.0,1.99,nie,0
+NT4-00826,2027-01-15,62,K,Pomorskie,wieś,miesięczna,21,101.23,58.2,2,0,0,3,nie,salon,0.0,18,4599.0,2.2,tak,1
+NT4-00827,2027-01-15,63,K,Mazowieckie,wieś,12 miesięcy,34,107.68,44.0,5,2,0,3,nie,online,13.7,0,4896.0,2.2,nie,0
+NT4-00828,2027-01-15,51,K,Śląskie,duże miasto,12 miesięcy,87,68.98,93.4,0,2,0,2,nie,partner,22.2,10,9943.0,0.69,nie,0
+NT4-00829,2027-01-15,42,K,Małopolskie,średnie miasto,24 miesiące,83,77.81,44.1,0,1,0,3,nie,salon,3.6,6,7641.0,1.02,nie,0
+NT4-00830,2027-01-15,30,K,Małopolskie,duże miasto,12 miesięcy,55,83.11,37.4,1,1,1,5,tak,online,15.0,10,6743.0,1.23,nie,0
+NT4-00831,2027-01-15,43,K,Śląskie,duże miasto,miesięczna,13,91.11,85.1,1,1,0,5,tak,telefon,11.2,25,6481.0,1.41,nie,0
+NT4-00832,2027-01-15,41,M,Wielkopolskie,duże miasto,miesięczna,19,106.7,79.8,0,3,1,3,tak,salon,5.8,5,6053.0,1.76,nie,0
+NT4-00833,2027-01-15,43,M,Małopolskie,średnie miasto,12 miesięcy,43,106.55,27.7,1,1,0,3,nie,partner,14.6,3,4318.0,2.47,nie,0
+NT4-00834,2027-01-15,37,M,Mazowieckie,duże miasto,24 miesiące,8,84.06,40.2,0,0,0,3,tak,salon,8.7,10,2500.0,3.36,nie,0
+NT4-00835,2027-01-15,54,M,Małopolskie,średnie miasto,miesięczna,36,96.08,42.6,0,2,1,2,tak,online,15.9,12,10064.0,0.95,nie,0
+NT4-00836,2027-01-15,41,K,Małopolskie,małe miasto,miesięczna,27,60.4,51.7,0,1,0,2,tak,salon,4.0,33,7471.0,0.81,tak,1
+NT4-00837,2027-01-15,49,M,Pomorskie,wieś,miesięczna,18,139.99,25.7,3,0,1,3,nie,online,14.1,26,6822.0,2.05,tak,1
+NT4-00838,2027-01-15,37,M,Wielkopolskie,średnie miasto,12 miesięcy,20,73.14,24.8,1,1,0,2,tak,salon,9.4,10,4818.0,1.52,tak,1
+NT4-00839,2027-01-15,24,K,Wielkopolskie,wieś,12 miesięcy,29,118.3,17.9,2,2,1,2,tak,salon,35.0,5,14140.0,0.84,nie,0
+NT4-00840,2027-01-15,55,M,Mazowieckie,średnie miasto,miesięczna,100,101.12,51.4,2,1,2,2,nie,partner,3.1,15,9041.0,1.12,tak,1
+NT4-00841,2027-01-15,41,M,Mazowieckie,średnie miasto,12 miesięcy,53,96.98,33.8,1,5,0,2,nie,salon,0.0,6,8003.0,1.21,nie,0
+NT4-00842,2027-01-15,36,K,Śląskie,małe miasto,miesięczna,35,106.86,44.7,0,1,1,1,tak,salon,10.4,23,7590.0,1.41,nie,0
+NT4-00843,2027-01-15,51,M,Małopolskie,duże miasto,12 miesięcy,52,124.57,68.5,1,1,0,3,tak,online,0.0,1,5862.0,2.13,nie,0
+NT4-00844,2027-01-15,60,M,Mazowieckie,małe miasto,12 miesięcy,35,64.49,47.8,1,3,0,4,nie,telefon,8.2,27,14299.0,0.45,nie,0
+NT4-00845,2027-01-15,44,M,Pomorskie,duże miasto,24 miesiące,16,85.63,44.3,0,4,2,1,tak,online,14.6,7,8447.0,1.01,nie,0
+NT4-00846,2027-01-15,34,M,Mazowieckie,małe miasto,12 miesięcy,15,124.59,40.7,0,4,0,4,tak,online,8.3,20,4437.0,2.81,nie,0
+NT4-00847,2027-01-15,65,M,Dolnośląskie,średnie miasto,miesięczna,51,148.28,78.9,1,0,1,3,tak,online,0.0,8,3129.0,4.74,nie,0
+NT4-00848,2027-01-15,46,M,Mazowieckie,średnie miasto,miesięczna,34,100.21,49.4,0,3,0,2,tak,online,8.2,6,14465.0,0.69,tak,1
+NT4-00849,2027-01-15,44,M,Dolnośląskie,średnie miasto,miesięczna,41,132.86,59.1,0,1,0,4,tak,partner,15.0,11,5721.0,2.32,nie,0
+NT4-00850,2027-01-15,43,K,Dolnośląskie,duże miasto,24 miesiące,40,96.47,69.7,0,2,1,4,tak,online,22.2,25,5331.0,1.81,nie,0
+NT4-00851,2027-01-15,32,K,Małopolskie,wieś,12 miesięcy,20,83.36,45.2,1,2,3,3,tak,online,4.8,22,15711.0,0.53,tak,1
+NT4-00852,2027-01-15,49,K,Dolnośląskie,małe miasto,12 miesięcy,65,94.97,55.8,0,0,0,3,nie,telefon,12.8,3,5443.0,1.74,nie,0
+NT4-00853,2027-01-15,33,M,Dolnośląskie,duże miasto,miesięczna,44,99.9,65.3,3,1,0,2,tak,salon,13.6,6,8029.0,1.24,nie,0
+NT4-00854,2027-01-15,46,inna/nie podano,Dolnośląskie,wieś,miesięczna,90,128.32,59.1,0,1,1,3,nie,salon,16.6,2,6075.0,2.11,nie,0
+NT4-00855,2027-01-15,34,K,Śląskie,duże miasto,12 miesięcy,25,105.29,38.2,0,2,0,3,tak,online,11.2,2,3971.0,2.65,nie,0
+NT4-00856,2027-01-15,54,M,Wielkopolskie,wieś,miesięczna,84,75.12,32.6,0,3,0,4,tak,partner,9.8,14,4081.0,1.84,nie,0
+NT4-00857,2027-01-15,43,M,Mazowieckie,wieś,12 miesięcy,9,70.55,75.2,1,3,0,4,tak,online,7.5,3,14242.0,0.5,nie,0
+NT4-00858,2027-01-15,27,M,Mazowieckie,średnie miasto,24 miesiące,38,132.72,68.2,0,3,0,4,tak,online,27.2,7,11535.0,1.15,nie,0
+NT4-00859,2027-01-15,29,M,Dolnośląskie,małe miasto,12 miesięcy,33,157.81,2.0,0,2,1,3,nie,online,19.6,10,3854.0,4.09,nie,0
+NT4-00860,2027-01-15,24,M,Wielkopolskie,duże miasto,24 miesiące,53,116.22,80.1,0,1,1,5,nie,salon,1.0,3,6174.0,1.88,nie,0
+NT4-00861,2027-01-15,20,K,Dolnośląskie,duże miasto,miesięczna,15,118.74,42.9,1,0,1,3,tak,online,17.4,6,7174.0,1.66,tak,1
+NT4-00862,2027-01-15,47,K,Małopolskie,duże miasto,miesięczna,17,88.74,30.6,0,1,0,3,nie,online,9.4,22,11178.0,0.79,nie,0
+NT4-00863,2027-01-15,51,M,Dolnośląskie,duże miasto,12 miesięcy,34,73.01,66.4,0,0,2,4,tak,telefon,2.7,10,3961.0,1.84,nie,0
+NT4-00864,2027-01-15,47,K,Śląskie,wieś,12 miesięcy,36,85.91,69.0,0,2,0,2,nie,salon,6.9,17,2923.0,2.94,nie,0
+NT4-00865,2027-01-15,41,M,Mazowieckie,duże miasto,12 miesięcy,25,120.48,50.5,2,5,0,4,nie,online,14.1,2,15191.0,0.79,nie,0
+NT4-00866,2027-01-15,61,K,Wielkopolskie,średnie miasto,12 miesięcy,27,71.58,69.0,2,1,0,5,tak,partner,19.6,7,9435.0,0.76,nie,0
+NT4-00867,2027-01-15,42,M,Dolnośląskie,średnie miasto,12 miesięcy,32,106.36,46.2,0,1,2,3,tak,salon,18.1,15,4805.0,2.21,tak,1
+NT4-00868,2027-01-15,32,M,Śląskie,średnie miasto,miesięczna,3,101.1,107.3,2,2,1,1,tak,telefon,22.2,26,6788.0,1.49,nie,0
+NT4-00869,2027-01-15,22,M,Wielkopolskie,duże miasto,miesięczna,11,119.57,50.5,0,2,1,4,nie,partner,6.1,12,8264.0,1.45,nie,0
+NT4-00870,2027-01-15,60,K,Dolnośląskie,średnie miasto,12 miesięcy,51,97.28,61.0,0,1,0,4,nie,salon,10.6,5,8664.0,1.12,nie,0
+NT4-00871,2027-01-15,39,M,Mazowieckie,duże miasto,miesięczna,18,90.33,51.1,0,5,0,3,tak,online,2.3,13,4792.0,1.89,tak,1
+NT4-00872,2027-01-15,44,K,Śląskie,duże miasto,miesięczna,23,101.87,71.3,0,3,0,4,nie,salon,19.0,7,5542.0,1.84,nie,0
+NT4-00873,2027-01-15,52,K,Mazowieckie,duże miasto,24 miesiące,58,75.3,56.1,1,0,0,2,tak,online,15.0,17,13979.0,0.54,nie,0
+NT4-00874,2027-01-15,39,M,Małopolskie,wieś,miesięczna,37,74.18,35.6,2,3,0,3,tak,partner,0.0,4,4366.0,1.7,tak,1
+NT4-00875,2027-01-15,47,M,Pomorskie,duże miasto,miesięczna,52,105.97,25.1,0,1,0,3,tak,online,4.8,8,9477.0,1.12,nie,0
+NT4-00876,2027-01-15,35,M,Wielkopolskie,duże miasto,12 miesięcy,81,89.03,65.5,2,3,0,4,nie,online,13.0,15,10628.0,0.84,nie,0
+NT4-00877,2027-01-15,42,K,Wielkopolskie,małe miasto,12 miesięcy,37,121.68,10.7,2,1,1,3,tak,partner,26.1,48,5119.0,2.38,nie,0
+NT4-00878,2027-01-15,37,K,Wielkopolskie,wieś,12 miesięcy,34,116.63,70.0,1,1,1,3,nie,online,16.5,9,3899.0,2.99,nie,0
+NT4-00879,2027-01-15,53,M,Dolnośląskie,małe miasto,12 miesięcy,37,89.32,72.2,0,1,0,3,tak,salon,0.6,10,16529.0,0.54,tak,1
+NT4-00880,2027-01-15,43,K,Pomorskie,małe miasto,miesięczna,38,66.48,9.5,5,1,1,4,nie,online,0.0,14,6405.0,1.04,nie,0
+NT4-00881,2027-01-15,47,M,Śląskie,wieś,miesięczna,34,97.59,45.2,1,1,0,3,tak,online,18.1,15,5492.0,1.78,nie,0
+NT4-00882,2027-01-15,63,M,Dolnośląskie,duże miasto,12 miesięcy,17,83.69,2.0,0,1,0,3,nie,online,0.8,13,2815.0,2.97,nie,0
+NT4-00883,2027-01-15,62,K,Małopolskie,małe miasto,12 miesięcy,23,84.82,31.5,0,2,0,3,tak,telefon,21.2,9,5750.0,1.48,nie,0
+NT4-00884,2027-01-15,41,M,Śląskie,średnie miasto,12 miesięcy,12,136.12,27.0,0,2,2,2,nie,telefon,0.0,19,9202.0,1.48,tak,1
+NT4-00885,2027-01-15,32,K,Śląskie,średnie miasto,12 miesięcy,18,106.45,48.7,1,1,0,4,nie,partner,11.1,11,5006.0,2.13,nie,0
+NT4-00886,2027-01-15,38,K,Śląskie,średnie miasto,12 miesięcy,17,109.31,24.9,1,6,0,2,nie,partner,0.0,2,3034.0,3.6,tak,1
+NT4-00887,2027-01-15,31,M,Mazowieckie,duże miasto,24 miesiące,48,95.76,37.7,3,3,1,2,tak,telefon,25.7,5,5844.0,1.64,nie,0
+NT4-00888,2027-01-15,18,M,Mazowieckie,duże miasto,miesięczna,47,100.99,63.7,0,2,1,3,nie,online,15.9,4,4203.0,2.4,nie,0
+NT4-00889,2027-01-15,46,M,Pomorskie,małe miasto,12 miesięcy,24,82.26,54.4,0,3,1,5,tak,online,0.0,37,10147.0,0.81,nie,0
+NT4-00890,2027-01-15,45,M,Dolnośląskie,duże miasto,12 miesięcy,15,70.65,41.0,0,1,3,3,tak,telefon,2.7,23,3344.0,2.11,tak,1
+NT4-00891,2027-01-15,54,K,Śląskie,średnie miasto,miesięczna,21,124.14,69.7,2,3,0,4,nie,salon,19.7,4,11803.0,1.05,nie,0
+NT4-00892,2027-01-15,18,K,Mazowieckie,małe miasto,12 miesięcy,41,69.2,44.8,1,1,1,5,nie,online,14.8,43,6435.0,1.08,nie,0
+NT4-00893,2027-01-15,47,K,Śląskie,duże miasto,12 miesięcy,34,68.33,54.9,0,0,2,4,tak,online,15.1,14,12869.0,0.53,nie,0
+NT4-00894,2027-01-15,32,M,Śląskie,średnie miasto,miesięczna,52,99.22,37.0,0,1,0,4,nie,online,8.6,15,24057.0,0.41,nie,0
+NT4-00895,2027-01-15,26,M,Pomorskie,małe miasto,miesięczna,83,69.76,30.6,0,0,0,2,nie,salon,7.3,5,8607.0,0.81,nie,0
+NT4-00896,2027-01-15,26,K,Dolnośląskie,małe miasto,12 miesięcy,2,79.84,49.4,1,2,1,4,nie,partner,12.8,4,12135.0,0.66,nie,0
+NT4-00897,2027-01-15,43,K,Pomorskie,duże miasto,24 miesiące,102,57.82,46.0,1,1,1,5,nie,telefon,12.5,17,2500.0,2.31,nie,0
+NT4-00898,2027-01-15,46,M,Dolnośląskie,średnie miasto,miesięczna,55,158.03,60.6,0,2,1,2,nie,partner,0.0,12,12572.0,1.26,nie,0
+NT4-00899,2027-01-15,43,K,Pomorskie,małe miasto,12 miesięcy,16,110.05,62.4,1,2,0,4,nie,online,17.5,60,6491.0,1.7,tak,1
+NT4-00900,2027-01-15,26,M,Śląskie,średnie miasto,12 miesięcy,45,82.42,64.6,2,1,1,2,tak,salon,13.8,7,5316.0,1.55,nie,0
+NT4-00901,2027-01-15,48,K,Wielkopolskie,małe miasto,miesięczna,20,93.03,51.4,2,3,1,3,nie,salon,15.6,11,5291.0,1.76,nie,0
+NT4-00902,2027-01-15,43,M,Mazowieckie,średnie miasto,12 miesięcy,71,106.99,42.1,2,3,0,2,tak,salon,27.1,9,8522.0,1.26,nie,0
+NT4-00903,2027-01-15,63,M,Wielkopolskie,małe miasto,12 miesięcy,33,88.02,8.3,1,2,1,3,nie,salon,21.2,8,10017.0,0.88,nie,0
+NT4-00904,2027-01-15,36,M,Wielkopolskie,średnie miasto,12 miesięcy,51,89.87,23.4,2,4,1,3,tak,partner,21.0,11,5514.0,1.63,tak,1
+NT4-00905,2027-01-15,56,M,Małopolskie,wieś,miesięczna,36,95.76,54.9,1,1,1,5,nie,online,10.2,20,7044.0,1.36,nie,0
+NT4-00906,2027-01-15,39,M,Dolnośląskie,duże miasto,12 miesięcy,70,106.26,71.4,0,2,1,2,tak,salon,14.5,6,9801.0,1.08,nie,0
+NT4-00907,2027-01-15,44,M,Dolnośląskie,duże miasto,miesięczna,55,126.61,37.9,1,2,0,5,tak,salon,0.0,4,6349.0,1.99,nie,0
+NT4-00908,2027-01-15,39,K,Śląskie,małe miasto,12 miesięcy,22,96.6,63.3,1,0,1,4,tak,salon,0.0,19,4258.0,2.27,nie,0
+NT4-00909,2027-01-15,34,K,Małopolskie,duże miasto,miesięczna,59,87.38,10.8,0,0,0,4,nie,salon,11.8,6,8675.0,1.01,nie,0
+NT4-00910,2027-01-15,58,M,Dolnośląskie,wieś,24 miesiące,57,113.38,42.4,1,2,0,3,tak,online,5.4,10,9821.0,1.15,nie,0
+NT4-00911,2027-01-15,55,M,Mazowieckie,średnie miasto,12 miesięcy,35,125.5,90.5,0,1,1,4,nie,partner,2.5,5,13185.0,0.95,nie,0
+NT4-00912,2027-01-15,43,K,Mazowieckie,małe miasto,24 miesiące,69,92.21,27.8,0,1,0,2,tak,salon,16.1,4,5344.0,1.73,nie,0
+NT4-00913,2027-01-15,21,K,Wielkopolskie,małe miasto,12 miesięcy,22,55.99,25.6,0,3,1,4,tak,online,16.5,8,7218.0,0.78,nie,0
+NT4-00914,2027-01-15,33,M,Śląskie,duże miasto,miesięczna,21,102.94,21.9,0,1,1,2,nie,online,0.0,3,5313.0,1.94,tak,1
+NT4-00915,2027-01-15,34,M,Mazowieckie,średnie miasto,12 miesięcy,37,133.53,24.8,3,0,0,2,tak,telefon,23.4,24,8874.0,1.5,tak,1
+NT4-00916,2027-01-15,18,M,Mazowieckie,małe miasto,12 miesięcy,42,74.97,64.0,0,1,1,3,nie,online,18.2,5,3945.0,1.9,nie,0
+NT4-00917,2027-01-15,56,K,Mazowieckie,duże miasto,miesięczna,3,149.9,58.5,1,3,1,3,tak,salon,22.4,11,12573.0,1.19,nie,0
+NT4-00918,2027-01-15,37,M,Mazowieckie,duże miasto,24 miesiące,21,125.84,62.0,0,1,0,3,nie,partner,3.8,2,8909.0,1.41,nie,0
+NT4-00919,2027-01-15,18,K,Małopolskie,wieś,miesięczna,30,113.1,33.0,1,1,0,4,nie,partner,24.1,6,4597.0,2.46,nie,0
+NT4-00920,2027-01-15,56,K,Śląskie,średnie miasto,miesięczna,29,111.68,39.2,0,2,0,3,nie,salon,1.8,13,3152.0,3.54,nie,0
+NT4-00921,2027-01-15,70,M,Śląskie,wieś,miesięczna,61,94.96,65.3,1,0,0,4,tak,salon,14.7,4,8283.0,1.15,nie,0
+NT4-00922,2027-01-15,50,K,Małopolskie,duże miasto,miesięczna,42,72.06,23.4,1,1,0,4,nie,online,15.1,20,7688.0,0.94,nie,0
+NT4-00923,2027-01-15,32,M,Dolnośląskie,duże miasto,12 miesięcy,10,102.2,27.8,0,1,0,5,nie,salon,8.7,3,9675.0,1.06,nie,0
+NT4-00924,2027-01-15,41,M,Pomorskie,małe miasto,miesięczna,27,126.82,32.7,0,1,0,4,nie,salon,17.0,6,10506.0,1.21,nie,0
+NT4-00925,2027-01-15,51,K,Dolnośląskie,średnie miasto,miesięczna,71,61.7,43.5,0,1,0,4,tak,telefon,18.3,4,3665.0,1.68,nie,0
+NT4-00926,2027-01-15,39,K,Dolnośląskie,duże miasto,24 miesiące,48,137.88,55.7,1,2,1,3,nie,online,14.9,55,11612.0,1.19,tak,1
+NT4-00927,2027-01-15,26,K,Wielkopolskie,średnie miasto,miesięczna,9,98.61,40.1,0,1,1,4,nie,online,7.3,28,5020.0,1.96,nie,0
+NT4-00928,2027-01-15,56,K,Mazowieckie,wieś,miesięczna,25,93.3,6.5,0,0,0,5,tak,partner,9.4,20,7796.0,1.2,nie,0
+NT4-00929,2027-01-15,36,M,Mazowieckie,wieś,12 miesięcy,28,88.23,64.1,0,2,4,3,nie,online,22.2,17,4084.0,2.16,nie,0
+NT4-00930,2027-01-15,34,K,Mazowieckie,średnie miasto,12 miesięcy,83,106.45,46.6,0,1,2,2,tak,online,17.3,4,3560.0,2.99,nie,0
+NT4-00931,2027-01-15,44,M,Wielkopolskie,duże miasto,miesięczna,105,59.83,96.4,0,2,0,4,nie,online,6.1,36,6894.0,0.87,nie,0
+NT4-00932,2027-01-15,51,M,Wielkopolskie,małe miasto,miesięczna,31,70.0,59.1,1,1,0,2,nie,salon,23.5,14,9857.0,0.71,nie,0
+NT4-00933,2027-01-15,41,K,Mazowieckie,wieś,miesięczna,76,47.15,63.1,0,4,0,5,tak,online,11.0,4,3692.0,1.28,nie,0
+NT4-00934,2027-01-15,34,K,Małopolskie,duże miasto,12 miesięcy,30,110.61,40.5,1,3,0,4,nie,salon,0.0,1,8251.0,1.34,nie,0
+NT4-00935,2027-01-15,63,inna/nie podano,Śląskie,wieś,12 miesięcy,49,110.04,65.5,0,1,1,3,tak,online,8.4,4,3882.0,2.83,nie,0
+NT4-00936,2027-01-15,42,M,Dolnośląskie,średnie miasto,miesięczna,23,100.68,15.3,0,2,1,2,tak,salon,14.1,3,6158.0,1.63,nie,0
+NT4-00937,2027-01-15,37,K,Mazowieckie,wieś,24 miesiące,45,121.96,43.0,0,0,1,5,tak,partner,20.2,8,7666.0,1.59,nie,0
+NT4-00938,2027-01-15,56,M,Małopolskie,duże miasto,12 miesięcy,30,61.1,68.3,0,4,1,3,tak,online,20.7,3,5144.0,1.19,nie,0
+NT4-00939,2027-01-15,37,K,Śląskie,średnie miasto,12 miesięcy,15,135.25,22.2,0,0,0,4,nie,salon,12.3,2,7632.0,1.77,nie,0
+NT4-00940,2027-01-15,29,K,Śląskie,duże miasto,12 miesięcy,81,118.73,31.0,3,4,1,5,tak,partner,7.4,20,3571.0,3.32,nie,0
+NT4-00941,2027-01-15,39,K,Mazowieckie,średnie miasto,24 miesiące,17,81.44,39.6,1,1,0,4,nie,online,11.1,11,11387.0,0.72,nie,0
+NT4-00942,2027-01-15,22,M,Mazowieckie,małe miasto,miesięczna,13,97.05,21.2,0,0,2,2,tak,partner,7.3,7,5842.0,1.66,tak,1
+NT4-00943,2027-01-15,66,K,Dolnośląskie,wieś,24 miesiące,43,115.84,47.9,0,3,2,3,nie,online,7.9,5,14378.0,0.81,nie,0
+NT4-00944,2027-01-15,51,M,Mazowieckie,duże miasto,24 miesiące,52,107.78,45.8,1,2,0,4,tak,telefon,28.5,6,4804.0,2.24,nie,0
+NT4-00945,2027-01-15,60,K,Dolnośląskie,duże miasto,miesięczna,17,115.42,68.5,2,0,0,2,tak,partner,1.2,13,7979.0,1.45,nie,0
+NT4-00946,2027-01-15,24,M,Dolnośląskie,małe miasto,12 miesięcy,47,94.88,61.0,1,2,0,5,tak,online,9.3,0,5739.0,1.65,nie,0
+NT4-00947,2027-01-15,41,K,Wielkopolskie,średnie miasto,12 miesięcy,23,101.69,61.5,0,3,1,1,tak,partner,5.5,12,7324.0,1.39,nie,0
+NT4-00948,2027-01-15,44,M,Dolnośląskie,wieś,24 miesiące,12,117.2,54.1,0,1,1,2,tak,telefon,5.1,11,2942.0,3.98,nie,0
+NT4-00949,2027-01-15,37,K,Pomorskie,wieś,12 miesięcy,79,125.04,53.3,0,2,0,2,tak,salon,18.5,19,4252.0,2.94,nie,0
+NT4-00950,2027-01-15,47,inna/nie podano,Wielkopolskie,średnie miasto,24 miesiące,60,35.0,62.3,1,2,2,3,tak,salon,2.9,6,7720.0,0.45,nie,0
+NT4-00951,2027-01-15,41,M,Śląskie,duże miasto,24 miesiące,35,104.34,57.1,0,2,2,4,tak,online,22.3,22,8815.0,1.18,nie,0
+NT4-00952,2027-01-15,53,M,Mazowieckie,wieś,12 miesięcy,12,73.33,61.2,1,1,0,4,tak,partner,29.2,5,4936.0,1.49,nie,0
+NT4-00953,2027-01-15,32,M,Wielkopolskie,średnie miasto,12 miesięcy,55,93.79,52.6,1,0,0,4,nie,telefon,12.5,7,14961.0,0.63,nie,0
+NT4-00954,2027-01-15,36,M,Dolnośląskie,małe miasto,miesięczna,7,86.37,71.5,0,0,0,2,tak,telefon,0.0,10,6608.0,1.31,tak,1
+NT4-00955,2027-01-15,48,K,Dolnośląskie,małe miasto,12 miesięcy,43,35.0,15.5,0,2,4,3,nie,telefon,0.0,19,4095.0,0.85,tak,1
+NT4-00956,2027-01-15,27,M,Małopolskie,duże miasto,24 miesiące,5,113.64,37.7,0,3,1,3,tak,telefon,13.6,14,9226.0,1.23,nie,0
+NT4-00957,2027-01-15,50,M,Małopolskie,duże miasto,12 miesięcy,51,46.19,40.0,0,2,1,4,tak,salon,9.1,20,6342.0,0.73,nie,0
+NT4-00958,2027-01-15,49,M,Wielkopolskie,wieś,miesięczna,35,147.24,56.2,0,3,0,1,nie,salon,0.0,24,9672.0,1.52,nie,0
+NT4-00959,2027-01-15,36,M,Dolnośląskie,wieś,24 miesiące,15,115.02,71.5,0,1,0,2,nie,salon,7.2,16,9443.0,1.22,nie,0
+NT4-00960,2027-01-15,69,K,Małopolskie,średnie miasto,miesięczna,43,41.83,13.9,0,3,0,3,tak,telefon,4.5,3,4938.0,0.85,nie,0
+NT4-00961,2027-01-15,36,K,Dolnośląskie,wieś,miesięczna,15,116.93,44.9,2,3,0,2,nie,salon,2.8,20,4155.0,2.81,tak,1
+NT4-00962,2027-01-15,35,K,Mazowieckie,duże miasto,12 miesięcy,49,81.36,32.4,1,0,1,3,nie,salon,33.5,44,3441.0,2.36,nie,0
+NT4-00963,2027-01-15,49,M,Pomorskie,wieś,miesięczna,12,105.6,59.7,0,2,0,3,tak,salon,0.8,2,10730.0,0.98,nie,0
+NT4-00964,2027-01-15,41,K,Wielkopolskie,duże miasto,24 miesiące,70,59.96,13.0,0,2,1,3,nie,telefon,15.2,26,11082.0,0.54,nie,0
+NT4-00965,2027-01-15,76,K,Mazowieckie,średnie miasto,miesięczna,27,84.39,51.7,1,0,0,4,nie,partner,14.9,5,17146.0,0.49,nie,0
+NT4-00966,2027-01-15,18,M,Mazowieckie,małe miasto,12 miesięcy,33,59.65,52.6,2,3,0,3,tak,salon,8.3,20,2786.0,2.14,nie,0
+NT4-00967,2027-01-15,44,M,Mazowieckie,wieś,miesięczna,76,138.0,43.2,1,2,3,2,nie,online,7.8,7,13316.0,1.04,nie,0
+NT4-00968,2027-01-15,42,M,Mazowieckie,małe miasto,miesięczna,13,106.24,47.4,0,3,2,4,nie,salon,10.7,24,5841.0,1.82,nie,0
+NT4-00969,2027-01-15,26,K,Małopolskie,duże miasto,12 miesięcy,33,76.69,67.6,0,1,1,3,nie,telefon,10.0,22,4911.0,1.56,nie,0
+NT4-00970,2027-01-15,49,K,Pomorskie,duże miasto,12 miesięcy,22,129.0,51.9,1,1,1,3,nie,online,4.1,3,5050.0,2.55,nie,0
+NT4-00971,2027-01-15,51,M,Dolnośląskie,średnie miasto,miesięczna,53,70.75,24.1,0,2,4,1,tak,salon,10.2,43,7065.0,1.0,tak,1
+NT4-00972,2027-01-15,40,M,Pomorskie,wieś,miesięczna,25,133.26,67.2,1,2,0,4,tak,online,0.0,4,10402.0,1.28,tak,1
+NT4-00973,2027-01-15,30,K,Dolnośląskie,średnie miasto,12 miesięcy,6,88.98,51.3,0,0,1,3,tak,partner,13.1,4,5138.0,1.73,nie,0
+NT4-00974,2027-01-15,58,K,Pomorskie,małe miasto,12 miesięcy,8,136.54,5.8,0,1,0,3,tak,telefon,24.0,33,4513.0,3.03,nie,0
+NT4-00975,2027-01-15,79,K,Wielkopolskie,duże miasto,miesięczna,14,81.21,46.8,0,2,1,2,tak,online,9.4,6,10714.0,0.76,nie,0
+NT4-00976,2027-01-15,18,M,Wielkopolskie,małe miasto,24 miesiące,55,70.22,53.7,1,2,1,3,nie,salon,13.9,4,5983.0,1.17,nie,0
+NT4-00977,2027-01-15,63,K,Śląskie,wieś,miesięczna,47,87.37,54.5,1,2,0,4,nie,salon,10.5,8,6767.0,1.29,nie,0
+NT4-00978,2027-01-15,42,M,Pomorskie,wieś,miesięczna,42,78.93,48.6,2,1,0,3,tak,online,1.7,26,4155.0,1.9,nie,0
+NT4-00979,2027-01-15,41,M,Małopolskie,małe miasto,24 miesiące,24,80.33,75.1,0,0,1,3,nie,salon,0.0,26,8515.0,0.94,nie,0
+NT4-00980,2027-01-15,38,M,Dolnośląskie,małe miasto,12 miesięcy,11,103.28,59.1,1,4,1,4,nie,salon,18.2,13,5089.0,2.03,nie,0
+NT4-00981,2027-01-15,53,M,Mazowieckie,wieś,miesięczna,63,126.2,91.7,0,2,0,4,nie,online,9.7,1,7113.0,1.77,nie,0
+NT4-00982,2027-01-15,49,K,Pomorskie,średnie miasto,12 miesięcy,3,92.89,61.1,1,1,0,3,tak,telefon,7.6,2,3054.0,3.04,nie,0
+NT4-00983,2027-01-15,33,M,Wielkopolskie,wieś,12 miesięcy,57,88.5,43.9,1,1,1,3,tak,partner,20.2,11,2703.0,3.27,nie,0
+NT4-00984,2027-01-15,37,K,Śląskie,małe miasto,miesięczna,20,73.31,72.1,0,1,1,3,tak,online,7.0,9,5805.0,1.26,nie,0
+NT4-00985,2027-01-15,50,M,Mazowieckie,duże miasto,24 miesiące,15,76.7,13.2,0,0,0,4,tak,online,2.9,12,8533.0,0.9,nie,0
+NT4-00986,2027-01-15,67,K,Małopolskie,duże miasto,12 miesięcy,57,105.31,26.3,0,2,1,3,tak,online,17.2,13,16646.0,0.63,nie,0
+NT4-00987,2027-01-15,66,M,Dolnośląskie,małe miasto,24 miesiące,65,92.41,49.6,0,0,0,2,nie,telefon,17.7,11,2814.0,3.28,nie,0
+NT4-00988,2027-01-15,63,M,Pomorskie,wieś,12 miesięcy,90,76.19,40.2,2,0,0,2,tak,partner,12.5,13,9261.0,0.82,nie,0
+NT4-00989,2027-01-15,29,M,Dolnośląskie,średnie miasto,24 miesiące,42,101.4,67.9,2,1,2,4,tak,online,12.6,16,6599.0,1.54,nie,0
+NT4-00990,2027-01-15,29,M,Małopolskie,średnie miasto,12 miesięcy,20,37.92,10.0,2,4,0,4,nie,salon,15.1,19,7423.0,0.51,nie,0
+NT4-00991,2027-01-15,57,M,Śląskie,średnie miasto,miesięczna,72,82.99,80.4,2,1,0,4,nie,partner,17.2,20,7400.0,1.12,nie,0
+NT4-00992,2027-01-15,50,K,Dolnośląskie,średnie miasto,12 miesięcy,15,146.82,68.4,0,3,0,3,tak,online,13.0,25,6714.0,2.19,nie,0
+NT4-00993,2027-01-15,52,M,Śląskie,małe miasto,miesięczna,36,102.08,39.5,0,1,2,1,nie,online,15.7,37,6367.0,1.6,nie,0
+NT4-00994,2027-01-15,47,K,Małopolskie,małe miasto,miesięczna,22,95.74,60.5,0,0,1,4,tak,online,9.9,3,6362.0,1.5,nie,0
+NT4-00995,2027-01-15,46,K,Wielkopolskie,wieś,12 miesięcy,58,70.24,47.0,1,1,0,3,tak,salon,14.6,4,8203.0,0.86,nie,0
+NT4-00996,2027-01-15,28,K,Mazowieckie,średnie miasto,12 miesięcy,63,82.8,39.4,1,2,0,2,nie,salon,7.9,5,21602.0,0.38,nie,0
+NT4-00997,2027-01-15,41,K,Śląskie,małe miasto,miesięczna,43,142.36,96.6,1,1,0,3,tak,salon,15.7,12,6717.0,2.12,nie,0
+NT4-00998,2027-01-15,42,M,Wielkopolskie,duże miasto,12 miesięcy,42,100.57,59.5,1,5,1,3,nie,partner,23.9,11,6539.0,1.54,nie,0
+NT4-00999,2027-01-15,46,M,Wielkopolskie,wieś,miesięczna,91,117.97,77.0,0,0,1,5,nie,partner,21.4,4,12389.0,0.95,nie,0
+NT4-01000,2027-01-15,43,M,Małopolskie,duże miasto,miesięczna,120,67.4,85.5,0,3,1,4,nie,salon,8.0,29,8619.0,0.78,nie,0
+NT4-01001,2027-01-15,29,K,Śląskie,średnie miasto,12 miesięcy,51,91.26,15.2,0,2,0,3,nie,online,13.3,8,5083.0,1.8,nie,0
+NT4-01002,2027-01-15,47,M,Małopolskie,duże miasto,12 miesięcy,44,84.48,74.8,1,5,0,2,tak,telefon,14.4,0,3795.0,2.23,tak,1
+NT4-01003,2027-01-15,24,K,Pomorskie,duże miasto,miesięczna,36,101.97,17.7,2,1,1,4,tak,online,17.5,10,7206.0,1.42,nie,0
+NT4-01004,2027-01-15,18,M,Mazowieckie,duże miasto,miesięczna,36,115.36,69.6,1,0,1,3,tak,online,14.5,30,12845.0,0.9,nie,0
+NT4-01005,2027-01-15,29,K,Dolnośląskie,małe miasto,miesięczna,7,111.9,73.3,2,4,0,3,tak,online,11.9,40,8151.0,1.37,tak,1
+NT4-01006,2027-01-15,41,K,Wielkopolskie,średnie miasto,miesięczna,96,61.77,49.5,0,4,0,1,tak,online,14.3,24,5943.0,1.04,nie,0
+NT4-01007,2027-01-15,55,M,Mazowieckie,wieś,miesięczna,47,126.32,41.5,0,1,3,3,nie,online,8.3,22,7032.0,1.8,nie,0
+NT4-01008,2027-01-15,32,M,Małopolskie,duże miasto,24 miesiące,57,70.82,71.9,2,3,0,3,nie,online,3.1,11,7185.0,0.99,nie,0
+NT4-01009,2027-01-15,50,K,Małopolskie,średnie miasto,miesięczna,32,115.46,39.0,0,0,0,5,nie,partner,14.9,17,7123.0,1.62,nie,0
+NT4-01010,2027-01-15,35,M,Dolnośląskie,wieś,12 miesięcy,72,89.75,52.6,0,3,0,1,nie,online,24.8,21,4170.0,2.15,nie,0
+NT4-01011,2027-01-15,39,M,Śląskie,małe miasto,miesięczna,67,126.24,31.3,1,3,0,3,tak,online,6.3,1,9898.0,1.28,tak,1
+NT4-01012,2027-01-15,48,M,Mazowieckie,średnie miasto,miesięczna,14,97.39,30.7,0,3,0,2,nie,partner,17.4,26,7410.0,1.31,tak,1
+NT4-01013,2027-01-15,45,K,Pomorskie,średnie miasto,miesięczna,24,108.31,55.9,0,4,1,2,nie,online,20.9,26,3994.0,2.71,tak,1
+NT4-01014,2027-01-15,18,M,Mazowieckie,wieś,12 miesięcy,38,102.17,52.2,2,1,1,2,nie,salon,28.4,10,8974.0,1.14,nie,0
+NT4-01015,2027-01-15,64,K,Wielkopolskie,małe miasto,miesięczna,16,105.04,55.2,0,0,1,2,nie,online,8.4,13,4034.0,2.6,nie,0
+NT4-01016,2027-01-15,79,K,Mazowieckie,wieś,12 miesięcy,32,82.13,50.2,1,2,0,5,nie,salon,19.5,4,2968.0,2.77,nie,0
+NT4-01017,2027-01-15,62,M,Mazowieckie,wieś,miesięczna,40,93.16,29.9,0,1,0,4,nie,salon,15.1,10,9946.0,0.94,nie,0
+NT4-01018,2027-01-15,38,M,Pomorskie,duże miasto,12 miesięcy,55,117.91,30.0,0,3,1,5,tak,salon,17.2,5,4229.0,2.79,nie,0
+NT4-01019,2027-01-15,31,M,Pomorskie,duże miasto,24 miesiące,49,121.34,43.7,0,2,0,4,nie,telefon,2.3,10,13305.0,0.91,nie,0
+NT4-01020,2027-01-15,64,K,Małopolskie,małe miasto,24 miesiące,9,57.31,66.3,0,0,0,3,tak,online,15.0,1,5915.0,0.97,nie,0
+NT4-01021,2027-01-15,59,M,Mazowieckie,duże miasto,12 miesięcy,18,105.94,60.8,0,0,1,4,tak,partner,12.1,2,4702.0,2.25,nie,0
+NT4-01022,2027-01-15,62,M,Pomorskie,wieś,24 miesiące,51,89.03,38.6,1,4,1,3,nie,online,3.6,15,10666.0,0.83,nie,0
+NT4-01023,2027-01-15,57,inna/nie podano,Śląskie,małe miasto,12 miesięcy,8,144.78,53.7,1,0,0,4,nie,salon,8.4,5,6341.0,2.28,nie,0
+NT4-01024,2027-01-15,48,M,Dolnośląskie,wieś,miesięczna,19,98.49,45.3,1,1,0,3,nie,salon,27.2,3,5998.0,1.64,nie,0
+NT4-01025,2027-01-15,52,K,Mazowieckie,duże miasto,miesięczna,120,121.43,26.4,0,1,0,3,nie,salon,0.0,24,6920.0,1.75,nie,0
+NT4-01026,2027-01-15,34,K,Małopolskie,małe miasto,24 miesiące,10,84.96,79.5,0,3,0,3,nie,salon,16.0,6,10910.0,0.78,nie,0
+NT4-01027,2027-01-15,49,K,Dolnośląskie,średnie miasto,miesięczna,54,73.78,49.5,1,0,1,2,tak,telefon,17.6,10,10495.0,0.7,tak,1
+NT4-01028,2027-01-15,29,M,Dolnośląskie,średnie miasto,12 miesięcy,21,164.76,17.0,0,4,0,3,nie,online,24.0,7,13527.0,1.22,tak,1
+NT4-01029,2027-01-15,45,K,Małopolskie,duże miasto,24 miesiące,41,144.02,33.9,0,0,1,3,nie,partner,11.5,6,9530.0,1.51,nie,0
+NT4-01030,2027-01-15,28,K,Małopolskie,średnie miasto,miesięczna,16,68.04,33.3,0,1,0,2,tak,salon,2.7,0,9795.0,0.69,nie,0
+NT4-01031,2027-01-15,51,M,Mazowieckie,duże miasto,24 miesiące,40,73.37,77.2,2,4,0,2,nie,online,25.7,2,5781.0,1.27,nie,0
+NT4-01032,2027-01-15,43,inna/nie podano,Śląskie,małe miasto,miesięczna,11,116.4,40.5,0,5,0,2,tak,online,15.0,4,3130.0,3.72,nie,0
+NT4-01033,2027-01-15,53,M,Mazowieckie,małe miasto,24 miesiące,120,102.13,36.5,5,1,1,4,tak,online,22.9,3,11942.0,0.86,nie,0
+NT4-01034,2027-01-15,49,K,Małopolskie,średnie miasto,miesięczna,93,123.98,35.5,1,1,1,3,nie,salon,3.8,7,9828.0,1.26,tak,1
+NT4-01035,2027-01-15,48,K,Pomorskie,wieś,24 miesiące,54,107.59,35.5,0,5,0,5,nie,salon,8.2,23,8332.0,1.29,nie,0
+NT4-01036,2027-01-15,38,M,Śląskie,średnie miasto,miesięczna,48,124.97,53.3,1,1,2,4,nie,online,14.2,18,12025.0,1.04,nie,0
+NT4-01037,2027-01-15,44,K,Dolnośląskie,średnie miasto,12 miesięcy,79,111.67,81.0,1,2,0,1,tak,online,2.8,4,4217.0,2.65,nie,0
+NT4-01038,2027-01-15,22,M,Małopolskie,duże miasto,12 miesięcy,42,80.02,39.3,3,0,0,5,tak,online,28.4,6,8938.0,0.9,nie,0
+NT4-01039,2027-01-15,46,K,Dolnośląskie,wieś,12 miesięcy,52,146.16,30.9,2,4,0,3,nie,telefon,24.9,5,3669.0,3.98,nie,0
+NT4-01040,2027-01-15,55,K,Dolnośląskie,wieś,12 miesięcy,52,55.84,74.9,1,1,0,4,nie,online,8.3,0,4376.0,1.28,nie,0
+NT4-01041,2027-01-15,56,K,Małopolskie,wieś,24 miesiące,29,58.62,14.5,1,6,0,3,nie,salon,0.0,0,3667.0,1.6,nie,0
+NT4-01042,2027-01-15,48,M,Dolnośląskie,średnie miasto,12 miesięcy,14,94.54,65.6,1,2,0,3,nie,online,9.0,10,9526.0,0.99,tak,1
+NT4-01043,2027-01-15,39,M,Mazowieckie,wieś,miesięczna,31,123.64,45.9,0,3,0,4,tak,online,8.3,24,8698.0,1.42,tak,1
+NT4-01044,2027-01-15,55,K,Wielkopolskie,wieś,12 miesięcy,75,94.76,63.0,0,1,0,3,tak,partner,17.2,8,5479.0,1.73,nie,0
+NT4-01045,2027-01-15,32,K,Mazowieckie,wieś,12 miesięcy,60,49.81,42.7,0,1,0,3,nie,online,17.0,20,9641.0,0.52,nie,0
+NT4-01046,2027-01-15,49,K,Wielkopolskie,średnie miasto,12 miesięcy,39,35.0,65.6,0,0,0,4,tak,salon,6.8,1,4726.0,0.74,nie,0
+NT4-01047,2027-01-15,29,K,Dolnośląskie,średnie miasto,miesięczna,20,54.89,56.6,1,1,0,5,nie,telefon,10.7,16,3296.0,1.67,tak,1
+NT4-01048,2027-01-15,32,M,Mazowieckie,małe miasto,12 miesięcy,16,111.66,29.7,0,0,0,4,tak,online,9.1,24,10434.0,1.07,nie,0
+NT4-01049,2027-01-15,52,M,Pomorskie,średnie miasto,12 miesięcy,45,45.42,44.2,0,2,1,3,nie,telefon,22.6,5,4101.0,1.11,nie,0
+NT4-01050,2027-01-15,46,M,Pomorskie,średnie miasto,miesięczna,31,75.3,34.8,0,3,1,3,tak,online,16.6,45,13021.0,0.58,tak,1
+NT4-01051,2027-01-15,45,K,Wielkopolskie,duże miasto,12 miesięcy,20,130.11,41.6,0,2,0,3,nie,online,7.8,27,6749.0,1.93,nie,0
+NT4-01052,2027-01-15,34,K,Wielkopolskie,małe miasto,miesięczna,60,106.66,60.8,0,2,0,4,tak,online,7.8,38,6853.0,1.56,tak,1
+NT4-01053,2027-01-15,53,M,Małopolskie,średnie miasto,12 miesięcy,8,111.68,52.9,0,3,2,4,nie,online,9.0,39,8980.0,1.24,nie,0
+NT4-01054,2027-01-15,60,K,Pomorskie,duże miasto,12 miesięcy,55,96.9,47.7,0,2,1,3,tak,online,1.3,10,5372.0,1.8,nie,0
+NT4-01055,2027-01-15,36,M,Mazowieckie,duże miasto,miesięczna,82,98.24,52.3,1,1,0,5,tak,online,8.1,60,4798.0,2.05,nie,0
+NT4-01056,2027-01-15,39,M,Małopolskie,duże miasto,miesięczna,53,97.22,72.5,0,1,0,5,tak,partner,11.1,22,2500.0,3.89,nie,0
+NT4-01057,2027-01-15,75,M,Pomorskie,średnie miasto,12 miesięcy,114,89.05,17.6,0,3,0,2,tak,salon,20.5,9,8190.0,1.09,nie,0
+NT4-01058,2027-01-15,33,K,Mazowieckie,średnie miasto,miesięczna,94,65.69,37.8,0,0,1,3,tak,online,9.0,6,3039.0,2.16,nie,0
+NT4-01059,2027-01-15,34,K,Małopolskie,małe miasto,12 miesięcy,29,53.26,11.5,0,3,1,4,tak,online,16.6,19,10363.0,0.51,tak,1
+NT4-01060,2027-01-15,51,K,Mazowieckie,wieś,24 miesiące,19,69.21,42.6,0,2,1,2,nie,online,1.3,30,2515.0,2.75,nie,0
+NT4-01061,2027-01-15,25,K,Mazowieckie,małe miasto,24 miesiące,13,104.1,48.1,0,2,0,4,nie,online,9.7,12,5709.0,1.82,nie,0
+NT4-01062,2027-01-15,46,M,Dolnośląskie,wieś,miesięczna,22,91.02,52.9,1,0,1,5,nie,partner,1.8,5,10086.0,0.9,nie,0
+NT4-01063,2027-01-15,25,K,Pomorskie,wieś,miesięczna,21,91.49,44.7,1,1,0,3,tak,salon,0.2,31,5519.0,1.66,nie,0
+NT4-01064,2027-01-15,49,M,Dolnośląskie,średnie miasto,miesięczna,19,104.63,47.3,2,1,0,3,nie,salon,13.8,32,6087.0,1.72,nie,0
+NT4-01065,2027-01-15,29,M,Małopolskie,średnie miasto,miesięczna,20,77.45,36.8,0,2,3,1,tak,partner,9.2,11,2500.0,3.1,tak,1
+NT4-01066,2027-01-15,27,M,Dolnośląskie,średnie miasto,12 miesięcy,7,64.03,58.7,2,0,0,4,tak,online,26.0,3,10332.0,0.62,nie,0
+NT4-01067,2027-01-15,37,M,Wielkopolskie,średnie miasto,miesięczna,19,54.52,43.1,0,0,0,3,tak,online,4.5,5,12336.0,0.44,nie,0
+NT4-01068,2027-01-15,52,K,Mazowieckie,duże miasto,miesięczna,52,111.1,31.9,1,0,0,4,nie,salon,1.4,19,12925.0,0.86,tak,1
+NT4-01069,2027-01-15,47,M,Dolnośląskie,małe miasto,24 miesiące,15,121.57,55.4,0,3,0,4,nie,online,23.3,29,7618.0,1.6,nie,0
+NT4-01070,2027-01-15,44,M,Wielkopolskie,duże miasto,miesięczna,21,106.07,25.7,0,2,2,3,nie,telefon,15.4,44,9042.0,1.17,nie,0
+NT4-01071,2027-01-15,29,M,Małopolskie,małe miasto,24 miesiące,44,89.65,53.4,0,4,0,1,tak,partner,28.2,10,7108.0,1.26,nie,0
+NT4-01072,2027-01-15,24,K,Śląskie,małe miasto,12 miesięcy,15,75.94,38.8,0,3,1,3,nie,online,10.2,20,7584.0,1.0,nie,0
+NT4-01073,2027-01-15,48,M,Dolnośląskie,średnie miasto,miesięczna,84,117.69,61.1,1,2,0,3,tak,telefon,0.0,24,8284.0,1.42,tak,1
+NT4-01074,2027-01-15,33,K,Pomorskie,duże miasto,24 miesiące,36,59.59,37.0,1,2,1,3,tak,salon,17.9,6,6897.0,0.86,nie,0
+NT4-01075,2027-01-15,46,K,Małopolskie,duże miasto,miesięczna,44,96.62,28.0,0,0,1,4,nie,partner,0.0,7,4085.0,2.37,nie,0
+NT4-01076,2027-01-15,35,M,Mazowieckie,duże miasto,24 miesiące,71,90.09,33.1,1,1,0,3,nie,salon,15.0,4,7585.0,1.19,nie,0
+NT4-01077,2027-01-15,22,M,Śląskie,wieś,24 miesiące,12,112.81,30.6,1,3,1,4,tak,online,14.3,39,6033.0,1.87,tak,1
+NT4-01078,2027-01-15,46,M,Wielkopolskie,średnie miasto,12 miesięcy,81,84.73,52.4,0,4,3,2,nie,online,16.0,7,5187.0,1.63,tak,1
+NT4-01079,2027-01-15,60,K,Dolnośląskie,duże miasto,miesięczna,26,119.69,8.5,0,2,0,4,nie,telefon,13.9,27,4911.0,2.44,nie,0
+NT4-01080,2027-01-15,46,M,Wielkopolskie,średnie miasto,miesięczna,58,150.5,28.9,0,3,0,4,nie,partner,0.7,4,4627.0,3.25,nie,0
+NT4-01081,2027-01-15,40,K,Dolnośląskie,średnie miasto,miesięczna,16,43.96,56.3,0,1,1,3,tak,telefon,0.0,8,6535.0,0.67,nie,0
+NT4-01082,2027-01-15,37,K,Pomorskie,wieś,miesięczna,14,132.46,69.8,1,2,0,2,tak,salon,8.8,8,3129.0,4.23,nie,0
+NT4-01083,2027-01-15,52,M,Pomorskie,małe miasto,miesięczna,63,138.15,76.5,1,1,0,2,tak,salon,10.5,35,3017.0,4.58,nie,0
+NT4-01084,2027-01-15,43,K,Dolnośląskie,średnie miasto,miesięczna,44,66.98,48.6,0,2,1,3,tak,salon,13.5,4,3077.0,2.18,nie,0
+NT4-01085,2027-01-15,49,K,Śląskie,średnie miasto,12 miesięcy,75,84.69,64.6,0,0,0,3,tak,online,8.8,5,5459.0,1.55,nie,0
+NT4-01086,2027-01-15,44,K,Wielkopolskie,małe miasto,miesięczna,45,95.09,79.9,0,0,2,1,tak,partner,15.2,18,4055.0,2.35,tak,1
+NT4-01087,2027-01-15,49,K,Śląskie,średnie miasto,12 miesięcy,42,99.69,44.4,0,2,0,2,nie,salon,1.7,9,6617.0,1.51,nie,0
+NT4-01088,2027-01-15,35,K,Dolnośląskie,duże miasto,miesięczna,26,101.89,52.8,0,1,1,3,tak,online,9.3,46,8805.0,1.16,nie,0
+NT4-01089,2027-01-15,40,M,Mazowieckie,średnie miasto,24 miesiące,54,109.91,38.2,0,4,0,3,tak,salon,25.7,23,3310.0,3.32,nie,0
+NT4-01090,2027-01-15,37,M,Śląskie,średnie miasto,12 miesięcy,38,97.44,14.2,0,2,0,5,nie,salon,7.6,7,5109.0,1.91,nie,0
+NT4-01091,2027-01-15,37,M,Wielkopolskie,średnie miasto,12 miesięcy,67,130.44,20.1,0,1,0,5,nie,salon,5.9,4,3875.0,3.37,nie,0
+NT4-01092,2027-01-15,49,K,Wielkopolskie,średnie miasto,miesięczna,120,133.92,82.0,1,2,0,5,nie,online,1.9,4,2500.0,5.36,nie,0
+NT4-01093,2027-01-15,54,K,Pomorskie,małe miasto,12 miesięcy,29,51.99,46.9,3,2,0,3,tak,online,4.2,5,4468.0,1.16,nie,0
+NT4-01094,2027-01-15,56,M,Mazowieckie,małe miasto,24 miesiące,15,73.87,51.8,1,0,0,2,tak,partner,28.2,12,4212.0,1.75,nie,0
+NT4-01095,2027-01-15,35,K,Małopolskie,duże miasto,24 miesiące,34,96.8,77.1,0,1,1,3,tak,online,18.9,12,6321.0,1.53,nie,0
+NT4-01096,2027-01-15,21,K,Mazowieckie,małe miasto,miesięczna,15,146.49,16.1,0,5,1,4,nie,online,12.2,8,7591.0,1.93,nie,0
+NT4-01097,2027-01-15,37,M,Mazowieckie,średnie miasto,12 miesięcy,3,94.62,32.5,0,1,0,3,nie,online,19.1,32,11707.0,0.81,nie,0
+NT4-01098,2027-01-15,48,M,Dolnośląskie,małe miasto,miesięczna,97,99.89,40.7,1,1,1,3,nie,partner,19.6,7,12129.0,0.82,nie,0
+NT4-01099,2027-01-15,33,K,Pomorskie,średnie miasto,miesięczna,33,92.12,92.4,2,2,1,4,nie,salon,3.1,7,5128.0,1.8,nie,0
+NT4-01100,2027-01-15,71,K,Mazowieckie,średnie miasto,miesięczna,13,105.64,19.9,0,4,0,2,nie,salon,16.4,2,16937.0,0.62,nie,0
+NT4-01101,2027-01-15,36,K,Pomorskie,duże miasto,miesięczna,21,36.63,15.7,1,1,1,5,nie,online,8.9,9,4815.0,0.76,tak,1
+NT4-01102,2027-01-15,55,M,Pomorskie,wieś,12 miesięcy,16,129.28,86.3,0,2,1,2,nie,online,0.0,16,5770.0,2.24,nie,0
+NT4-01103,2027-01-15,52,K,Wielkopolskie,duże miasto,miesięczna,26,87.36,41.6,0,0,0,3,tak,online,9.4,0,5022.0,1.74,nie,0
+NT4-01104,2027-01-15,50,K,Pomorskie,duże miasto,12 miesięcy,25,75.91,8.3,0,1,0,3,nie,salon,25.2,10,6418.0,1.18,nie,0
+NT4-01105,2027-01-15,25,M,Pomorskie,wieś,12 miesięcy,33,70.33,52.0,0,3,0,3,tak,online,7.9,3,5075.0,1.39,nie,0
+NT4-01106,2027-01-15,39,M,Mazowieckie,małe miasto,24 miesiące,38,89.8,33.6,0,2,0,4,nie,salon,18.4,1,10125.0,0.89,nie,0
+NT4-01107,2027-01-15,59,K,Śląskie,wieś,miesięczna,19,157.66,31.8,2,0,0,4,tak,salon,12.8,1,9190.0,1.72,tak,1
+NT4-01108,2027-01-15,50,M,Śląskie,małe miasto,12 miesięcy,18,108.88,65.0,1,6,1,4,nie,partner,13.4,2,2803.0,3.88,nie,0
+NT4-01109,2027-01-15,42,K,Śląskie,średnie miasto,24 miesiące,27,122.39,50.9,0,2,1,4,tak,partner,16.0,10,7699.0,1.59,nie,0
+NT4-01110,2027-01-15,45,M,Mazowieckie,duże miasto,24 miesiące,52,88.72,58.8,1,3,0,3,nie,salon,0.0,18,8656.0,1.02,nie,0
+NT4-01111,2027-01-15,45,M,Dolnośląskie,małe miasto,miesięczna,20,105.75,50.6,1,1,2,4,nie,partner,16.1,6,5364.0,1.97,nie,0
+NT4-01112,2027-01-15,34,M,Mazowieckie,duże miasto,miesięczna,27,128.26,45.4,0,0,0,5,nie,online,1.0,1,11071.0,1.16,nie,0
+NT4-01113,2027-01-15,31,M,Małopolskie,średnie miasto,miesięczna,4,98.94,51.8,1,3,0,5,tak,online,9.0,1,4546.0,2.18,nie,0
+NT4-01114,2027-01-15,46,K,Śląskie,wieś,miesięczna,39,93.39,70.4,0,0,0,5,tak,partner,32.5,8,4863.0,1.92,nie,0
+NT4-01115,2027-01-15,78,K,Dolnośląskie,duże miasto,miesięczna,32,52.74,58.2,0,2,1,4,nie,partner,16.3,17,7999.0,0.66,nie,0
+NT4-01116,2027-01-15,28,K,Pomorskie,duże miasto,12 miesięcy,45,75.11,25.3,0,1,1,5,tak,telefon,21.0,8,6931.0,1.08,nie,0
+NT4-01117,2027-01-15,47,M,Wielkopolskie,duże miasto,24 miesiące,35,88.3,40.1,0,4,1,3,tak,online,19.3,3,4158.0,2.12,nie,0
+NT4-01118,2027-01-15,32,K,Małopolskie,średnie miasto,miesięczna,16,120.77,37.8,3,1,0,4,nie,salon,15.5,11,5903.0,2.05,tak,1
+NT4-01119,2027-01-15,54,M,Małopolskie,wieś,miesięczna,22,109.6,33.4,0,2,2,3,nie,partner,19.3,8,9639.0,1.14,nie,0
+NT4-01120,2027-01-15,50,M,Śląskie,duże miasto,miesięczna,47,44.81,55.9,0,1,0,5,tak,partner,10.0,3,7616.0,0.59,nie,0
+NT4-01121,2027-01-15,55,M,Pomorskie,wieś,24 miesiące,38,74.22,69.7,1,3,0,3,tak,partner,5.7,3,8093.0,0.92,nie,0
+NT4-01122,2027-01-15,68,M,Dolnośląskie,duże miasto,12 miesięcy,36,105.0,61.3,1,2,1,4,nie,salon,11.1,23,6650.0,1.58,nie,0
+NT4-01123,2027-01-15,57,M,Mazowieckie,duże miasto,12 miesięcy,22,78.31,82.8,0,1,0,5,nie,telefon,4.4,6,6177.0,1.27,nie,0
+NT4-01124,2027-01-15,33,M,Mazowieckie,średnie miasto,24 miesiące,38,103.2,66.0,0,1,1,5,nie,salon,0.5,3,7376.0,1.4,nie,0
+NT4-01125,2027-01-15,46,M,Pomorskie,duże miasto,miesięczna,84,72.08,90.8,1,1,0,3,nie,salon,16.9,37,2541.0,2.84,nie,0
+NT4-01126,2027-01-15,31,K,Pomorskie,duże miasto,24 miesiące,60,138.89,47.4,1,3,0,3,tak,telefon,10.4,6,6805.0,2.04,nie,0
+NT4-01127,2027-01-15,41,inna/nie podano,Wielkopolskie,duże miasto,12 miesięcy,38,84.42,70.3,1,0,0,4,tak,salon,22.8,1,6365.0,1.33,nie,0
+NT4-01128,2027-01-15,37,M,Dolnośląskie,duże miasto,24 miesiące,78,84.96,60.0,1,2,0,3,nie,partner,9.9,1,13353.0,0.64,nie,0
+NT4-01129,2027-01-15,42,M,Pomorskie,średnie miasto,12 miesięcy,41,35.0,75.1,2,0,3,4,tak,partner,6.1,8,6393.0,0.55,nie,0
+NT4-01130,2027-01-15,33,inna/nie podano,Mazowieckie,duże miasto,miesięczna,56,120.02,2.1,0,2,0,3,tak,telefon,22.0,36,7183.0,1.67,tak,1
+NT4-01131,2027-01-15,48,M,Mazowieckie,małe miasto,12 miesięcy,36,102.37,43.6,0,0,1,4,nie,online,19.5,22,3466.0,2.95,tak,1
+NT4-01132,2027-01-15,31,K,Śląskie,średnie miasto,miesięczna,50,121.18,37.7,0,3,0,3,nie,salon,9.6,13,4137.0,2.93,nie,0
+NT4-01133,2027-01-15,23,K,Wielkopolskie,średnie miasto,12 miesięcy,66,67.06,47.0,1,2,1,4,nie,online,17.3,12,4264.0,1.57,nie,0
+NT4-01134,2027-01-15,50,K,Pomorskie,małe miasto,24 miesiące,57,122.08,89.1,1,0,1,2,nie,partner,9.7,12,5665.0,2.15,nie,0
+NT4-01135,2027-01-15,46,M,Mazowieckie,małe miasto,12 miesięcy,70,61.9,71.9,1,0,0,5,nie,salon,14.9,1,7565.0,0.82,nie,0
+NT4-01136,2027-01-15,55,M,Pomorskie,wieś,12 miesięcy,26,80.45,25.2,0,2,1,3,nie,salon,13.5,9,6153.0,1.31,nie,0
+NT4-01137,2027-01-15,29,K,Pomorskie,małe miasto,24 miesiące,39,175.52,66.3,1,2,0,2,nie,online,15.9,36,2500.0,7.02,tak,1
+NT4-01138,2027-01-15,53,K,Mazowieckie,małe miasto,12 miesięcy,13,106.43,50.9,1,2,1,5,tak,online,4.5,12,5887.0,1.81,tak,1
+NT4-01139,2027-01-15,53,M,Dolnośląskie,średnie miasto,miesięczna,120,79.16,13.9,0,1,1,3,tak,salon,0.5,56,7365.0,1.07,nie,0
+NT4-01140,2027-01-15,48,M,Dolnośląskie,średnie miasto,12 miesięcy,14,96.17,47.8,0,1,0,5,tak,online,23.7,1,5075.0,1.89,nie,0
+NT4-01141,2027-01-15,33,M,Małopolskie,średnie miasto,12 miesięcy,23,76.53,46.7,3,1,0,4,tak,salon,0.5,0,8199.0,0.93,nie,0
+NT4-01142,2027-01-15,64,K,Dolnośląskie,średnie miasto,miesięczna,120,142.51,40.8,4,4,0,4,tak,salon,2.7,8,5364.0,2.66,nie,0
+NT4-01143,2027-01-15,28,M,Śląskie,małe miasto,24 miesiące,69,79.39,25.5,0,1,1,4,tak,online,17.6,6,6897.0,1.15,nie,0
+NT4-01144,2027-01-15,42,K,Małopolskie,średnie miasto,12 miesięcy,50,103.44,52.9,1,0,0,3,nie,online,32.0,10,9127.0,1.13,nie,0
+NT4-01145,2027-01-15,35,inna/nie podano,Dolnośląskie,wieś,24 miesiące,18,104.39,75.0,1,3,0,4,nie,salon,5.8,17,4739.0,2.2,nie,0
+NT4-01146,2027-01-15,38,M,Wielkopolskie,wieś,24 miesiące,59,101.28,65.7,0,4,1,2,nie,online,7.0,8,11976.0,0.85,tak,1
+NT4-01147,2027-01-15,46,M,Mazowieckie,duże miasto,12 miesięcy,37,35.0,3.5,0,3,1,5,tak,telefon,12.4,7,17489.0,0.2,nie,0
+NT4-01148,2027-01-15,41,K,Wielkopolskie,średnie miasto,12 miesięcy,4,114.81,43.4,2,4,0,4,tak,partner,7.8,13,11655.0,0.99,nie,0
+NT4-01149,2027-01-15,37,M,Mazowieckie,wieś,24 miesiące,34,97.32,27.0,0,4,1,4,tak,telefon,10.7,5,7498.0,1.3,nie,0
+NT4-01150,2027-01-15,45,K,Mazowieckie,małe miasto,miesięczna,7,139.15,57.9,1,1,1,4,nie,online,18.9,4,12761.0,1.09,tak,1
+NT4-01151,2027-01-15,58,M,Małopolskie,małe miasto,miesięczna,10,105.05,42.5,1,2,0,4,nie,partner,21.2,20,4396.0,2.39,nie,0
+NT4-01152,2027-01-15,48,M,Mazowieckie,małe miasto,miesięczna,42,121.95,71.9,0,2,0,3,nie,salon,9.5,8,10167.0,1.2,nie,0
+NT4-01153,2027-01-15,31,M,Pomorskie,wieś,24 miesiące,34,65.29,45.4,0,1,0,3,tak,partner,11.0,1,10688.0,0.61,nie,0
+NT4-01154,2027-01-15,34,K,Mazowieckie,duże miasto,12 miesięcy,19,84.66,25.0,0,5,0,3,nie,partner,9.7,19,12053.0,0.7,nie,0
+NT4-01155,2027-01-15,40,M,Pomorskie,duże miasto,miesięczna,92,123.9,58.9,0,7,0,3,nie,online,18.9,1,6526.0,1.9,nie,0
+NT4-01156,2027-01-15,32,M,Wielkopolskie,wieś,miesięczna,24,90.2,58.7,1,2,0,4,nie,online,1.9,16,6316.0,1.43,nie,0
+NT4-01157,2027-01-15,61,M,Małopolskie,wieś,24 miesiące,30,108.46,52.7,1,2,2,4,tak,online,20.5,13,6305.0,1.72,nie,0
+NT4-01158,2027-01-15,27,K,Mazowieckie,duże miasto,miesięczna,120,51.63,32.4,0,1,1,3,tak,salon,20.0,34,5822.0,0.89,tak,1
+NT4-01159,2027-01-15,34,K,Śląskie,średnie miasto,12 miesięcy,25,54.24,53.9,0,2,0,5,nie,online,1.2,3,9329.0,0.58,nie,0
+NT4-01160,2027-01-15,53,M,Mazowieckie,wieś,24 miesiące,81,117.13,53.5,1,1,0,3,tak,partner,28.0,1,6850.0,1.71,nie,0
+NT4-01161,2027-01-15,34,M,Śląskie,małe miasto,miesięczna,7,93.32,60.3,0,3,2,3,tak,online,13.4,36,3058.0,3.05,tak,1
+NT4-01162,2027-01-15,29,K,Dolnośląskie,duże miasto,miesięczna,44,158.19,66.6,1,5,3,4,tak,online,2.3,7,6067.0,2.61,tak,1
+NT4-01163,2027-01-15,51,M,Śląskie,wieś,12 miesięcy,41,53.23,69.0,1,1,0,2,tak,salon,15.8,10,9274.0,0.57,nie,0
+NT4-01164,2027-01-15,36,M,Mazowieckie,małe miasto,24 miesiące,20,106.59,89.7,0,1,0,3,nie,online,13.4,1,10037.0,1.06,nie,0
+NT4-01165,2027-01-15,42,K,Śląskie,duże miasto,24 miesiące,45,75.11,75.8,1,3,0,4,tak,online,15.7,15,3939.0,1.91,nie,0
+NT4-01166,2027-01-15,20,M,Małopolskie,średnie miasto,24 miesiące,41,112.37,41.6,1,0,2,5,tak,online,8.7,11,4751.0,2.37,nie,0
+NT4-01167,2027-01-15,45,K,Małopolskie,małe miasto,12 miesięcy,16,162.45,38.0,1,0,0,5,nie,telefon,15.0,1,7000.0,2.32,nie,0
+NT4-01168,2027-01-15,34,K,Śląskie,wieś,24 miesiące,72,132.07,37.8,0,1,1,3,tak,salon,15.5,5,8908.0,1.48,nie,0
+NT4-01169,2027-01-15,51,M,Mazowieckie,średnie miasto,12 miesięcy,34,141.12,44.3,2,0,1,3,nie,partner,7.2,16,13875.0,1.02,tak,1
+NT4-01170,2027-01-15,47,M,Wielkopolskie,małe miasto,12 miesięcy,12,103.63,67.2,0,2,2,4,tak,online,1.1,5,5679.0,1.82,nie,0
+NT4-01171,2027-01-15,34,M,Pomorskie,małe miasto,12 miesięcy,80,139.56,63.5,1,2,0,1,tak,salon,17.1,15,4504.0,3.1,nie,0
+NT4-01172,2027-01-15,27,M,Wielkopolskie,średnie miasto,miesięczna,16,125.13,55.8,1,3,0,4,tak,salon,11.9,3,4801.0,2.61,nie,0
+NT4-01173,2027-01-15,44,K,Pomorskie,średnie miasto,miesięczna,72,115.71,28.8,1,1,0,5,nie,salon,11.8,4,6747.0,1.71,nie,0
+NT4-01174,2027-01-15,48,K,Wielkopolskie,duże miasto,24 miesiące,29,112.35,73.6,2,0,0,5,tak,salon,4.2,5,5865.0,1.92,nie,0
+NT4-01175,2027-01-15,24,M,Wielkopolskie,małe miasto,miesięczna,7,75.72,56.0,1,2,1,2,nie,online,4.7,7,7719.0,0.98,nie,0
+NT4-01176,2027-01-15,50,M,Wielkopolskie,małe miasto,miesięczna,25,110.94,52.3,0,0,0,5,nie,salon,0.7,15,6061.0,1.83,nie,0
+NT4-01177,2027-01-15,36,M,Małopolskie,małe miasto,12 miesięcy,22,113.93,35.0,1,5,1,4,tak,online,4.2,15,6768.0,1.68,tak,1
+NT4-01178,2027-01-15,49,K,Mazowieckie,duże miasto,12 miesięcy,20,57.26,2.0,1,3,1,3,tak,online,20.2,5,11459.0,0.5,nie,0
+NT4-01179,2027-01-15,50,K,Wielkopolskie,duże miasto,24 miesiące,21,65.07,102.9,0,3,0,3,nie,telefon,18.3,11,6227.0,1.04,nie,0
+NT4-01180,2027-01-15,68,M,Śląskie,średnie miasto,12 miesięcy,120,99.04,61.5,0,1,1,4,tak,salon,19.7,53,6696.0,1.48,nie,0
+NT4-01181,2027-01-15,40,K,Wielkopolskie,średnie miasto,12 miesięcy,106,38.75,59.8,1,0,2,3,nie,salon,13.3,25,19311.0,0.2,nie,0
+NT4-01182,2027-01-15,51,K,Wielkopolskie,wieś,12 miesięcy,27,107.96,37.7,0,6,1,3,nie,telefon,19.5,57,11408.0,0.95,tak,1
+NT4-01183,2027-01-15,18,K,Wielkopolskie,małe miasto,miesięczna,60,88.2,33.8,2,1,2,3,nie,online,12.9,5,5093.0,1.73,nie,0
+NT4-01184,2027-01-15,50,K,Śląskie,małe miasto,24 miesiące,28,70.44,61.7,1,0,0,3,nie,salon,30.2,5,4803.0,1.47,nie,0
+NT4-01185,2027-01-15,45,K,Pomorskie,średnie miasto,12 miesięcy,42,73.62,25.4,1,1,0,5,tak,salon,14.0,1,15027.0,0.49,nie,0
+NT4-01186,2027-01-15,50,K,Dolnośląskie,średnie miasto,miesięczna,18,101.46,49.9,0,3,0,4,nie,online,0.0,8,8389.0,1.21,nie,0
+NT4-01187,2027-01-15,60,M,Pomorskie,wieś,12 miesięcy,66,80.37,45.6,0,1,0,3,tak,partner,18.1,2,11492.0,0.7,nie,0
+NT4-01188,2027-01-15,47,M,Dolnośląskie,duże miasto,miesięczna,64,91.35,51.7,1,0,1,3,tak,salon,18.3,7,7746.0,1.18,nie,0
+NT4-01189,2027-01-15,45,M,Małopolskie,duże miasto,miesięczna,81,56.61,67.5,1,1,0,5,nie,telefon,12.9,17,4869.0,1.16,nie,0
+NT4-01190,2027-01-15,30,M,Wielkopolskie,wieś,24 miesiące,30,96.75,52.9,0,0,0,2,tak,online,12.1,27,6094.0,1.59,nie,0
+NT4-01191,2027-01-15,52,K,Pomorskie,duże miasto,12 miesięcy,51,138.12,61.2,0,2,0,5,nie,telefon,2.0,1,5571.0,2.48,nie,0
+NT4-01192,2027-01-15,37,K,Dolnośląskie,wieś,12 miesięcy,10,127.75,26.0,2,2,1,4,tak,online,7.3,28,7353.0,1.74,nie,0
+NT4-01193,2027-01-15,57,M,Dolnośląskie,małe miasto,12 miesięcy,52,143.78,43.4,1,0,0,5,nie,partner,12.5,23,7387.0,1.95,nie,0
+NT4-01194,2027-01-15,37,K,Mazowieckie,średnie miasto,24 miesiące,50,89.97,58.8,0,1,1,5,tak,online,16.4,77,11191.0,0.8,nie,0
+NT4-01195,2027-01-15,18,M,Dolnośląskie,małe miasto,miesięczna,35,80.41,50.0,0,3,0,4,tak,telefon,28.0,15,6589.0,1.22,nie,0
+NT4-01196,2027-01-15,32,M,Wielkopolskie,małe miasto,12 miesięcy,60,81.83,31.3,0,1,0,3,tak,partner,18.6,18,4700.0,1.74,nie,0
+NT4-01197,2027-01-15,68,M,Mazowieckie,małe miasto,miesięczna,49,98.55,42.6,1,1,1,3,tak,salon,1.5,17,5372.0,1.83,tak,1
+NT4-01198,2027-01-15,37,K,Mazowieckie,wieś,miesięczna,31,58.26,31.0,0,0,0,2,tak,partner,23.3,9,9168.0,0.64,nie,0
+NT4-01199,2027-01-15,73,K,Dolnośląskie,małe miasto,12 miesięcy,43,63.83,85.0,1,2,0,4,tak,salon,16.3,5,7021.0,0.91,nie,0
+NT4-01200,2027-01-15,49,M,Wielkopolskie,małe miasto,12 miesięcy,20,87.07,65.0,2,2,0,5,nie,online,14.1,4,4962.0,1.75,nie,0
